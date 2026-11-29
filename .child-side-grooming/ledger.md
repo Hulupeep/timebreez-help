@@ -4,12 +4,12 @@ Read first each night. Body of truth for specs is GitHub; this file tracks groom
 
 ## Standing rules for the nightly run (read before writing anything)
 - **PLAIN WORDS (Colm, 27 Nov 2026):** every question, decision or blocker put to Colm (summary, open questions in issues, this ledger) is explained in plain words with 1-3 short scenarios: an invented staff member or child, a time, a room, what happens if he says yes, what happens if he says no. Then the recommendation. Ids go after the explanation, in brackets, never instead of it.
-- **Living docs are split** (65k body limit); later parts win: CHILD-REG #1496, #1497, **#1601**, **#1668**; CHILD-REG part 5 **#1761**; CHILD-ARCH #1498, #1499, **#1602**, **#1669**, **#1762** (decisions up to D-122; #1762 body is FULL, next decisions go in a part 6; next free decision id D-123; next free FUND id FUND-078). Start a new part when a body nears 60k.
-- **Existing ADRs come first (27 Nov 2026):** before writing any D-row, the architect reads every docs/architecture/**/ADR-*.md on main (leave ADR-001..015, platform ADR-016..020: org isolation, thin channels, rule packs not code, migration numbers, closed periods). Each D-row names the ADR it applies or extends; a D-row that conflicts with an ADR is flagged, never silently decided. Nights 1-2 cited only ADR-003; night 3 began citing ADR-006..020. Back-check D-01..D-39 vs ADR-016..020 DONE night 4 (#1762 §Z, BC-01..BC-17). ADR candidates 027 (group aggregates), 028 (Hermes thin client), 029 (retention purge vs LEDGER-003), 030 (family money ledger): not yet written.
+- **Living docs are split** (65k body limit); later parts win: CHILD-REG #1496, #1497, **#1601**, **#1668**; CHILD-REG part 5 **#1761**; CHILD-ARCH #1498, #1499, **#1602**, **#1669**, **#1762** (#1762 FULL; part 6 = CHILD-ARCH #1794 (D-123..D-130, SEC-12..28) and CHILD-REG #1797; next free: D-131, SEC-29, IE-FUND-084, IE-MED-029, IE-CARE-012, ADR-031). Start a new part when a body nears 60k.
+- **Existing ADRs come first (27 Nov 2026):** before writing any D-row, the architect reads every docs/architecture/**/ADR-*.md on main (leave ADR-001..015, platform ADR-016..020: org isolation, thin channels, rule packs not code, migration numbers, closed periods). Each D-row names the ADR it applies or extends; a D-row that conflicts with an ADR is flagged, never silently decided. Nights 1-2 cited only ADR-003; night 3 began citing ADR-006..020. Back-check D-01..D-39 vs ADR-016..020 DONE night 4 (#1762 §Z, BC-01..BC-17). ADR-027..030 written night 5 as Proposed, PR #1795 (depends on PR #1745 for ADR-021..026); security amendments SEC-12..17 in #1794 must be folded into the ADR text before Accepted.
 - **D-09 confirmed by Colm, 27 Nov 2026:** staff room taps, step-outs and breaks are their own workforce record, separate from Paxton clock-ins.
 
 ## Artifacts
-- Pitch deck (Slides, private until Colm shares): https://claude.ai/artifact/VxYydcbQJaxs4hoBt6PPGD (rev 4, 28 Nov 2026, 14 slides; not yet checked by eye for text overflow on payments, parents, ask slides)
+- Pitch deck (Slides, private until Colm shares): https://claude.ai/artifact/VxYydcbQJaxs4hoBt6PPGD (rev 5, 29 Nov 2026, 14 slides; every slide rendered and checked for overflow night 5)
 - Mockup: Toddlers check-in tablet (#1455, #1461): https://claude.ai/artifact/Gf2ekv1LwxHTpc216WPj19
 - Mockup: Ratio proof report (#1471, #1502): https://claude.ai/artifact/3dWemvAYRM8YDEpwuF7VWB
 - Mockup: Pickup collector check (#1457): https://claude.ai/artifact/7wCVAAWt2Sq64y6vwfdmkq
@@ -48,9 +48,18 @@ Read first each night. Body of truth for specs is GitHub; this file tracks groom
 - Mockup: Shared Staff Counting (#1781): https://claude.ai/artifact/TzAXmz53JSGyotRkvgykMz
 - Mockup: Riverside Child Import (#1472): https://claude.ai/artifact/MNYFRFbDwyJ7zzb7vYEPnK
 - Mockup: Riverside Cut-over Day (#1783): https://claude.ai/artifact/B8KHKjLAWDLJAPZiKqakbh
-- Living docs: CHILD-REG #1496, CHILD-REG funding #1497, CHILD-REG part 3 #1601, CHILD-ARCH #1498, CHILD-ARCH part 2 #1499, CHILD-ARCH part 3 #1602, CHILD-REG part 4 #1668, CHILD-ARCH part 4 #1669, CHILD-REG part 5 #1761, CHILD-ARCH part 5 #1762
+- Mockup: Daily staff roster record (#1503): https://claude.ai/artifact/AaafuMwHS3W3WGUThrzraq
+- Mockup: Weekly roll book (#1460): https://claude.ai/artifact/TqePcMf2drctRZiRoBj8kF
+- Mockup: Late pickup escalation (#1462): https://claude.ai/artifact/7ffimqG2GWC8UnDjKg3G2T
+- Mockup: Visitor log (#1463): https://claude.ai/artifact/DDQ9vfKr28qJmRYBeazYuh
+- Mockup: Room headcount checks (#1597): https://claude.ai/artifact/3CT4p2hKst17JLMzibCo1r
+- Mockup: Room handover and close (#1596): https://claude.ai/artifact/LeGCwKaDhQSv2nmiDHquLQ
+- Mockup: Expected vs received subsidy (#1679): https://claude.ai/artifact/JznBwZD1xwAUmHxKFnqdhP
+- Mockup: Enrolments and booking patterns (#1670): https://claude.ai/artifact/XNxe7FeBT6Mh5tSNJKGeqh
+- Living docs: CHILD-REG #1496, CHILD-REG funding #1497, CHILD-REG part 3 #1601, CHILD-ARCH #1498, CHILD-ARCH part 2 #1499, CHILD-ARCH part 3 #1602, CHILD-REG part 4 #1668, CHILD-ARCH part 4 #1669, CHILD-REG part 5 #1761, CHILD-ARCH part 5 #1762, CHILD-ARCH part 6 #1794, CHILD-REG part 6 #1797
 
 ## Night log
+- 2026-11-29 (night 5): 10 agents. 30 rules sourced in CHILD-REG part 6 #1797 (IE-MED-016..028, IE-CARE-001..011, IE-FUND-078..083); FUND-052 effective date corrected (Budget 2027 says "from September", no year; no date for EUR 2.50). ADR-027..030 PR #1795 (docs, CI green, not merged). CHILD-ARCH part 6 #1794: D-123..D-130 (netting key settled = funding.crossScheme.nettingOrder D-129; ECCE expected subsidy D-130 amends D-51), security SEC-12..28. 5 stories spec:contracted: #1591 (split; unsourced emergency cases to new thin #1796), #1782, #1791, #1792, #1793 (last three new from gap audit). Still thin, all blocked on a person: #1672 (Hive sample / ncs.gov.ie unreachable from session), #1474 (Colm: Timebreez or Hubduck), #1766 #1771 #1772 (Q-B1), #1796 (reviewer). 8 mockups. Deck rev 5. Scope now nearly exhausted: next nights = mockups for the ~35 contracted stories without one, re-groom C-64 key names (#1670 #1671 #1677 #1679 to D-129 names), #1461 amend for school regime (#1791, SEC-23), #1593/#1595 cite STAFF-008/RAT-013, #1765 #1770 take SEC-17 and #1777 SEC-15, align care-log contract file name (feature_care_log.yml vs feature_child_care_log.yml), mockup palette must map to repo tb-brand blue (tokens.md), don't reuse the name Orla (seed data). Then light pass mode.
 - 2026-11-28 (night 4): 10 agents. 66 rules sourced in #1761 (FUND-066..077, PAY-001..007, CONS-001..007, TAX-001..002, PAR-012..018, SVC-001..008, STAFF-009..012, GDPR-022..028, AI-001..005, MIG-001..002, US-CA-ATT-001, 4 GB-ENG sketch rows). Decisions D-87..D-122 in #1762 + back-check BC-01..17; security SEC-01..05 fixed 5 unsafe D-rows (amendment block in #1762). 19 stories spec:contracted: #1770 #1773 #1774 #1775 #1776 #1678 (payments), #1763 #1764 #1765 #1767 #1768 #1769 (parent comms), #1777 #1778 #1779 (Hermes), #1780 #1781 (multi-site), #1472 #1783 (TeachKloud import). Thin: #1766 #1771 #1772 (Q-B1 merchant account), #1782 (ADR-027 + same company or two). 21 new issues (#1761-#1783). 19 mockups. Deck rev 4. Next nights: write ADR-027..030 as docs; #1591; #1672 (Hive sample); #1474; light re-check of ECCE 2026/27 agreement copy (E27 cites one #1497 says missing); NCS 2026 thresholds confirm on ncs.gov.ie (FUND-071).
 - 2026-11-27 (night 3): 10 agents. 52 rules sourced in #1668 (FUND-057..065, GDPR-006..021, PAR-001..011, LOG-001..005, SAFEG-001..006, GB-ENG sketch); decisions D-40..D-86 in #1669. 25 stories spec:contracted: funding #1670 #1671 #1673 #1674 #1675 #1676 #1677 #1679; care log #1680-#1685; parent comms #1686-#1693 #1694, plus #1578 and #1581 re-groomed. 27 new issues (#1668-#1694) + security #1697 (staff whatsapp-webhook fails open without secret, static reading). 7 mockups. Deck rev 3 (parent comms slide, edge join table; step-out slide removed). Still thin: #1672 (Q-F2 Hive sample), #1678 (Q-B5 VAT), #1474 (Timebreez vs Hubduck). Epic bodies #1447 #1448 #1450 #1451 #1453 #1454 updated; #1450 headline corrected per D-55. Next nights: CHILD-FUND-006 payments (Q-B1) + FUND-009, CHILD-PAR-004..006 and PAR-012 complaints, #1466, #1468, #1449 leftovers (#1591), #1595/#1470 once D-09 is answered.
 - 2026-11-26 (night 2): 10 agents. 47 IE rules sourced (now 163 IE), incl. school-age 1:12 (S.I. 575/2018), Tusla medication guidance (two-person check, parent signs on collection), sleep. 31 stories spec:contracted (#1458 #1459 #1462 #1463 #1464 #1503 #1577 #1504 #1507 #1510 #1512 #1579 #1580 #1582 #1583-#1590 #1592 #1593 #1594 #1596-#1600 #1469). 24 new issues (#1577-#1602). 8 mockups. Deck rev 2. Living docs split: #1601, #1602. Still thin: #1470 #1578 #1581 #1591 #1595. Next nights: #1451 (funding stories CHILD-FUND-001..009 from #1497 netting rules), #1450 (care log, incidents: LOG-001..007; rules now in #1601 INC), #1453 (parent comms, CHILD-PAR-010 first), #1466, #1468; also CHILD-ENR-001 enrolments (D-39), CHILD-GDPR rights rules for #1581.
@@ -71,10 +80,10 @@ Read first each night. Body of truth for specs is GitHub; this file tracks groom
 | #1457 | CHILD-ATT-003: Collector checks at pickup: photos, authorised list, one-time codes | spec:contracted | 2026-11-25 | https://claude.ai/artifact/7wCVAAWt2Sq64y6vwfdmkq | - |
 | #1458 | CHILD-ATT-004: Child absences: staff-marked, parent-reported (portal) and auto no-show, wi | spec:contracted | 2026-11-26 | https://claude.ai/artifact/8yZ2xWu8hzCPwkr1hNTjqq | - |
 | #1459 | CHILD-ATT-005: Room moves, outings and school runs as attendance segments | spec:contracted | 2026-11-26 | - | - |
-| #1460 | CHILD-ATT-006: Weekly attendance register (roll book) export: times, recorder, absences | spec:contracted | 2026-11-25 | - | - |
+| #1460 | CHILD-ATT-006: Weekly attendance register (roll book) export: times, recorder, absences | spec:contracted | 2026-11-29 | https://claude.ai/artifact/TqePcMf2drctRZiRoBj8kF | - |
 | #1461 | CHILD-ATT-007: Live ratio feed from staff-confirmed child attendance and real staff presen | spec:contracted | 2026-11-25 | https://claude.ai/artifact/Gf2ekv1LwxHTpc216WPj19 | - |
-| #1462 | CHILD-ATT-008: Late pickup escalation in guardian contact order, with the staffing consequ | spec:contracted | 2026-11-26 | - | - |
-| #1463 | CHILD-ATT-009: Visitor log: approved entry, pack-driven register fields and logged 1-year  | spec:contracted | 2026-11-26 | - | - |
+| #1462 | CHILD-ATT-008: Late pickup escalation in guardian contact order, with the staffing consequ | spec:contracted | 2026-11-29 | https://claude.ai/artifact/7ffimqG2GWC8UnDjKg3G2T | - |
+| #1463 | CHILD-ATT-009: Visitor log: approved entry, pack-driven register fields and logged 1-year  | spec:contracted | 2026-11-29 | https://claude.ai/artifact/DDQ9vfKr28qJmRYBeazYuh | - |
 | #1464 | CHILD-ATT-010: Emergency roll call: one tap, offline list of everyone on site, accounted-f | spec:contracted | 2026-11-26 | https://claude.ai/artifact/3RFSn75y9a6ZwyzBtd5cs9 | - |
 | #1466 | EPIC: Child-side H: Hermes chief-of-staff agent for crèche admins (optional, MCP-connected | spec:thin | 2026-11-28 | - | - |
 | #1468 | EPIC: Multi-location and multi-organisation tenancy (shared staff, site isolation, group r | spec:thin | 2026-11-28 | - | - |
@@ -83,11 +92,11 @@ Read first each night. Body of truth for specs is GitHub; this file tracks groom
 | #1471 | CHILD-ATT-011: Ratio proof report for any room and time window | spec:contracted | 2026-11-25 | https://claude.ai/artifact/3dWemvAYRM8YDEpwuF7VWB | - |
 | #1472 | CHILD-MIG-001a: Staged child import for the move off TeachKloud: signed-off mapping report | spec:contracted | 2026-11-28 | https://claude.ai/artifact/MNYFRFbDwyJ7zzb7vYEPnK | - |
 | #1473 | CHILD-P0: TeachKloud exit test with Sandra (discovery, no code) | spec:thin | - | - | - |
-| #1474 | CHILD-LOG-006: Safety checklists and policy acknowledgement | spec:thin | 2026-11-27 | - | Colm: build in Timebreez or via Hubduck |
+| #1474 | CHILD-LOG-006: Safety checklists and policy acknowledgement | spec:thin | 2026-11-29 | - | Colm: Timebreez or Hubduck (recommend record in Timebreez, Hubduck thin client) |
 | #1500 | CHILD-ATT-000: Append-only `child_attendance_events`, legacy `child_attendance` backfill a | spec:contracted | 2026-11-25 | - | - |
 | #1501 | CHILD-ATT-002b: Manager review queue for held attendance events (clock drift, conflicts, g | spec:contracted | 2026-11-25 | - | - |
 | #1502 | CHILD-ATT-007b: Persisted 15-minute ratio slots and the room ratio timeline (with revision | spec:contracted | 2026-11-25 | https://claude.ai/artifact/3dWemvAYRM8YDEpwuF7VWB | - |
-| #1503 | CHILD-ATT-011b: Staff roster record export per area per day (QRF3 Reg 11 CR3; S.I. 221/201 | spec:contracted | 2026-11-26 | - | - |
+| #1503 | CHILD-ATT-011b: Staff roster record export per area per day (QRF3 Reg 11 CR3; S.I. 221/201 | spec:contracted | 2026-11-29 | https://claude.ai/artifact/AaafuMwHS3W3WGUThrzraq | - |
 | #1504 | CHILD-SEC-002: Enrolled, revocable room tablets and kiosks (device keys, device API, quick | spec:contracted | 2026-11-26 | https://claude.ai/artifact/2wYQgngUYeSBQ8BFmowo5z | - |
 | #1505 | CHILD-GDPR-001: Consent register, lawful basis per data class and processor register (pare | spec:contracted | 2026-11-25 | - | - |
 | #1506 | CHILD-GDPR-002: Retention classes from the pack, a single logged purge, and "left" status  | spec:contracted | 2026-11-25 | - | - |
@@ -112,13 +121,13 @@ Read first each night. Body of truth for specs is GitHub; this file tracks groom
 | #1588 | CHILD-DIET-004: Kitchen view: menu x children present x conflicts, per-dish allergen decla | spec:contracted | 2026-11-26 | https://claude.ai/artifact/4XjvvcTGQTgBw3j9YXHDMT | - |
 | #1589 | CHILD-DIET-005a: Medication consent per medicine (portal only), medicine receipt check and | spec:contracted | 2026-11-26 | - | - |
 | #1590 | CHILD-DIET-005b: Medication administration record with pack-driven two-person check and pa | spec:contracted | 2026-11-26 | https://claude.ai/artifact/D6tvstcbqtSDXzxur2KeR6 | - |
-| #1591 | CHILD-DIET-005c: Emergency administration, offline medication recording and school-age sel | spec:thin | 2026-11-26 | - | Q-H3 emergency administration basis, Q-H4 offline medication recording |
+| #1591 | CHILD-DIET-005c: Emergency administration, offline medication recording and school-age sel | spec:contracted | 2026-11-29 | - | unsourced emergency cases moved to #1796 |
 | #1592 | CHILD-DIET-006: Child record completeness check from the pack's required fields | spec:contracted | 2026-11-26 | - | - |
 | #1593 | CHILD-STAFF-001: Ratio-countable staff facts: category, qualification, first aid, person-i | spec:contracted | 2026-11-26 | - | - |
 | #1594 | CHILD-TT-001: "My room now" on the room tablet: children in/expected/absent, staff in the  | spec:contracted | 2026-11-26 | https://claude.ai/artifact/6twbYHGmAPPAijbv7xuEBm | - |
 | #1595 | CHILD-TT-002: Step-out and break guard on the room tablet: ratio effect, pack checks, cove | spec:contracted | 2026-11-27 | https://claude.ai/artifact/6twbYHGmAPPAijbv7xuEBm | - |
-| #1596 | CHILD-TT-003: Room handover checklist and end-of-day room close (everyone accounted for) | spec:contracted | 2026-11-26 | - | - |
-| #1597 | CHILD-TT-004: Scheduled room headcount checks with drift alerts and recorded missed checks | spec:contracted | 2026-11-26 | - | - |
+| #1596 | CHILD-TT-003: Room handover checklist and end-of-day room close (everyone accounted for) | spec:contracted | 2026-11-29 | https://claude.ai/artifact/LeGCwKaDhQSv2nmiDHquLQ | - |
+| #1597 | CHILD-TT-004: Scheduled room headcount checks with drift alerts and recorded missed checks | spec:contracted | 2026-11-29 | https://claude.ai/artifact/3CT4p2hKst17JLMzibCo1r | - |
 | #1598 | CHILD-TT-005a: Shared room tablet operator mode: staff PIN/fob unlock, switch, auto-lock,  | spec:contracted | 2026-11-26 | - | - |
 | #1599 | CHILD-TT-005b: Minimal encrypted room tablet caches and wipe evidence (incl. the emergency | spec:contracted | 2026-11-26 | - | - |
 | #1600 | CHILD-TT-006b: Room balance cost effect and morning notice to the person in charge | spec:contracted | 2026-11-26 | https://claude.ai/artifact/383wzXDGzHno5tqLdA8oGr | - |
@@ -126,16 +135,16 @@ Read first each night. Body of truth for specs is GitHub; this file tracks groom
 | #1602 | CHILD-ARCH (part 3): health data, room tablet tools, devices and night-2 decisions | doc | 2026-11-26 | - | - |
 | #1668 | CHILD-REG (part 4): IE funding 2026/27 updates, GDPR rights, parent comms and care log rul | doc | 2026-11-27 | - | - |
 | #1669 | CHILD-ARCH (part 4): funding ledger, care log, parent comms data model and security (night | doc | 2026-11-27 | - | - |
-| #1670 | CHILD-ENR-001: Enrolments, weekly booking patterns and exceptions, checked against the liv | spec:contracted | 2026-11-27 | - | - |
+| #1670 | CHILD-ENR-001: Enrolments, weekly booking patterns and exceptions, checked against the liv | spec:contracted | 2026-11-29 | https://claude.ai/artifact/XNxe7FeBT6Mh5tSNJKGeqh | - |
 | #1671 | CHILD-FUND-001: Funding registrations copied from the funder award, with overlap and award | spec:contracted | 2026-11-27 | - | - |
-| #1672 | CHILD-FUND-002: Funder export import and reconcile (read-only towards the funder; IE Hive  | spec:thin | 2026-11-27 | - | Q-F2: sample Hive export (Sandra) |
+| #1672 | CHILD-FUND-002: Funder export import and reconcile (read-only towards the funder; IE Hive  | spec:thin | 2026-11-29 | - | Q-F2 Hive sample or read Hive guides (ncs.gov.ie unreachable from session) |
 | #1673 | CHILD-FUND-003: Monday funder worklist from the roll book, with the days and recorders beh | spec:contracted | 2026-11-27 | https://claude.ai/artifact/NtnD5Nh5mRAnmgEgLutLKY | - |
 | #1674 | CHILD-FUND-004: Programme year, service calendar, readiness checklist and AIM supports (ro | spec:contracted | 2026-11-27 | - | - |
 | #1675 | CHILD-FUND-005a: Fee schedules with sourced cap, fee-freeze and notice checks before publi | spec:contracted | 2026-11-27 | - | - |
 | #1676 | CHILD-FUND-008: Universal payer model: family and agency payers, guardian members and per- | spec:contracted | 2026-11-27 | - | - |
 | #1677 | CHILD-FUND-005b: Billing preview with ECCE and NCS netted per line and the rule shown on e | spec:contracted | 2026-11-27 | https://claude.ai/artifact/GYQccBfVV4eS2K7vBEdxee | - |
 | #1678 | CHILD-FUND-005c: Hash-checked invoice run, gap-free numbering and self-explaining invoice  | spec:contracted | 2026-11-28 | https://claude.ai/artifact/U3aGrsZLo6uPWtECE9aesJ | - |
-| #1679 | CHILD-FUND-007: Expected vs received subsidy with each variance explained from recorded ev | spec:contracted | 2026-11-27 | - | - |
+| #1679 | CHILD-FUND-007: Expected vs received subsidy with each variance explained from recorded ev | spec:contracted | 2026-11-29 | https://claude.ai/artifact/JznBwZD1xwAUmHxKFnqdhP | - |
 | #1680 | CHILD-LOG-001: Quick-entry care log per child or whole room on the room tablet (meals, bot | spec:contracted | 2026-11-27 | https://claude.ai/artifact/XCjP5XC314tKi2CdiLaGfD | - |
 | #1681 | CHILD-LOG-002a: Accident and incident record with coded body map, witnesses and first-aide | spec:contracted | 2026-11-27 | https://claude.ai/artifact/APSnMwcygu5TSJHJiHxswu | - |
 | #1682 | CHILD-LOG-002b: Incident shared with parents and acknowledged at pickup (never blocks chec | spec:contracted | 2026-11-27 | https://claude.ai/artifact/APSnMwcygu5TSJHJiHxswu | - |
@@ -173,8 +182,14 @@ Read first each night. Body of truth for specs is GitHub; this file tracks groom
 | #1779 | CHILD-COS-006: Hermes drafts that a named person approves: exact payload, run once in the  | spec:contracted | 2026-11-28 | https://claude.ai/artifact/Wf28G4rqAAzaBozkJM3BwG | - |
 | #1780 | CHILD-TEN-001: Services under one organisation: registration per premises, deadlines from  | spec:contracted | 2026-11-28 | https://claude.ai/artifact/CMSLBA2kdF9RT4fNGNFEEz | - |
 | #1781 | CHILD-TEN-002: Shared staff counted per site: latest room tap on an enrolled device, vetti | spec:contracted | 2026-11-28 | https://claude.ai/artifact/TzAXmz53JSGyotRkvgykMz | - |
-| #1782 | CHILD-TEN-003: Group reports as guarded totals: sharing agreement per organisation, group  | spec:thin | 2026-11-28 | - | ADR-027 + same company or two (Q-T2, C-55) |
+| #1782 | CHILD-TEN-003: Group reports as guarded totals: sharing agreement per organisation, group  | spec:contracted | 2026-11-29 | - | build after ADR-027 Accepted (PR #1795) |
 | #1783 | CHILD-MIG-001b: Cut-over day, rehearsal that never counts, first-week head-count check, le | spec:contracted | 2026-11-28 | https://claude.ai/artifact/B8KHKjLAWDLJAPZiKqakbh | - |
+| #1791 | CHILD-POL-006: IE school-age service pack content: school enrolment decides the regime | spec:contracted | 2026-11-29 | - | - |
+| #1792 | CHILD-FUND-010: Parent childcare terms that meet consumer law | spec:contracted | 2026-11-29 | - | - |
+| #1793 | CHILD-FUND-011: Service closures from the pack: 4 weeks' notice, Force Majeure | spec:contracted | 2026-11-29 | - | - |
+| #1794 | CHILD-ARCH (part 6): ADR-027..030, D-123..D-130, SEC-12..28 | doc | 2026-11-29 | - | - |
+| #1796 | CHILD-DIET-005d: emergency dose with no valid consent, later countersignature, centre stock medicine | spec:thin | 2026-11-29 | - | reviewer: Tusla acceptance of no-consent label and late countersign |
+| #1797 | CHILD-REG (part 6): IE emergency medication, care duties, 2026/27 funding re-check | doc | 2026-11-29 | - | - |
 
 ## Cross-night open questions
 - Pam's day-to-day role (not on record; ask Colm).
@@ -193,3 +208,5 @@ Read first each night. Body of truth for specs is GitHub; this file tracks groom
 - ADRs (27 Nov, Colm "adrs now"): child-side ADR-021..026 live in timebreez docs/architecture/child/ with static CI ratchets (scripts/adr/childChecks.ts), PR #1745 (#1742). New child decisions that are load-bearing go in an ADR, not only a D-row. Next free ADR: 027.
 
 - Night 4: is the university crèche the same company as the first or a separate one (#1468, #1782)? Can one person be in charge of both? Who reviews payment, contract and VAT rules (an accountant and a solicitor)? Which LLM vendor would Hermes use and where does it process data? Absence/closure charging terms (solicitor). Current Tusla complaints process (2017 SOP vs current page).
+
+- Night 5: when does the NCS EUR 2.50 rate start and does it cover children above senior infants (Budget 2027 text silent)? Is SSST a Core Funding Partner Service (fee cap EUR 280 to 250 matters to the deck)? Tusla acceptance of an emergency dose with no valid consent, and of a later countersignature (#1796).
