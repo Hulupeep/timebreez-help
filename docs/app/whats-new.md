@@ -10,6 +10,11 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 30 November 2026
+
+- **Timetastic import:** booking dates now match the day written in the file, whatever time zone your computer is in. Before, a booking starting at midnight in Irish summer time could land a day early. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#will-the-booking-dates-match-timetastic)
+- **My Leave:** on a computer set to a time zone west of UTC, such as North America, upcoming and past bookings showed one day early and the countdown was a day short. They now show on their own days. [My Leave]({{ site.baseurl }}/docs/app/my-leave/)
+
 ## 28 November 2026
 
 - **Light or dark:** a **Theme** switch at the bottom of the sidebar (and under **Appearance** on the staff app's Settings tab) picks **Light**, **Dark** or **System**. It is saved on that device. The Dashboard, Roster, Leave Requests, Leave check and the staff app's Home are done in dark so far. [Light or dark]({{ site.baseurl }}/docs/app/general/#light-or-dark)
