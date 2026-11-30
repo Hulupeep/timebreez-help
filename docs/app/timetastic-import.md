@@ -127,6 +127,10 @@ The row is blocked by a question nobody has answered yet, so there is nothing to
 
 **Day length.** If the row needs a day length, it lists each booking stated in days that needs one, with its date and figure. If the person's opening balance was confirmed in hours, it says so: an hours balance records no day length. Check those figures in Timetastic first. A booking cannot deduct more days than it spans, so a figure like that is not in days. Adding a day length to a confirmed opening balance is not built yet, so this row blocks sign-off until it is.
 
+### Will the booking dates match Timetastic?
+
+Yes. A date in the file such as `2024-06-10 00:00:00` is read as the day written, 10 June, whatever time zone your computer is in. Before 30 November 2026 a date written that way could land a day early during Irish summer time, so check summer bookings in a batch imported before then.
+
 ### I uploaded the file again and it says Live organization. Is that right?
 
 Check it. A re-upload can default to Live organization. For practice batches choose **Existing rehearsal** and pick the rehearsal you made for your first batch.
