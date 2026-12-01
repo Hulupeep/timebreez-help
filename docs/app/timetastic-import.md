@@ -97,6 +97,14 @@ Each part shows in the person's balance history, with the minutes moved and the 
 
 It only accepts people who are in the uploaded file, spelled as in Timetastic. Write the full Timetastic name, not a nickname.
 
+### How do I say nobody has any?
+
+For part-time day lengths, carry-over, and service and discretionary days, write a plain "no" in your own words, for example "none", "No service days", "We have none", "NA", "nil" or "0". You can put it on more than one line, such as "No service days" and "No discretionary days". The sheet plays it back, for example "So: there are no service or discretionary days this year.", with a **Confirm: not applicable** button.
+
+A short answer is read as you type, so the playback and **Confirm** appear straight away. For anything else, press **Read my answer**. If it still can't be read, the sheet lists what is wrong and ends with: If nobody has any, answer "none".
+
+A line that names someone in the file or holds a figure other than 0 is not read as "nobody". **Example.** "None except Mary Murphy, 2 days" is not read as nobody, because it names Mary Murphy and holds a figure.
+
 ### The export has no carry-over. Where does it come from?
 
 From you. Timetastic's export holds the organisation's carry-over cap, not what each person carried. List each person who carries leave over on the rules sheet.

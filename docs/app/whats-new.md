@@ -10,6 +10,10 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 1 December 2026
+
+- **Timetastic import, rules sheet:** a plain "no" in your own words, such as "No service days", "We have none", "NA" or "nil", now answers the rule as not applicable, even over two lines. Before, it was refused as "not a person in the file". A short answer shows its **Confirm** as you type, without pressing **Read my answer**. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#how-do-i-say-nobody-has-any)
+
 ## 30 November 2026
 
 - **Timetastic import:** booking dates now match the day written in the file, whatever time zone your computer is in. Before, a booking starting at midnight in Irish summer time could land a day early. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#will-the-booking-dates-match-timetastic)
