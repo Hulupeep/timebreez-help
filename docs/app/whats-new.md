@@ -10,6 +10,17 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 2 December 2026
+
+- **Timetastic import, rules sheet:** a minus carry-over, such as "Minus 36 hours", now keeps its sign and is played back as "carries minus 36 hours". Before, it was stored as plus. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#someone-carries-over-a-minus-figure-how-do-i-write-it)
+- **Timetastic import, rules sheet:** when **Confirm** is refused, the reason shows under the button, starting **Not saved:**. Before, it only showed at the top of the page. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#i-pressed-confirm-and-nothing-seemed-to-happen)
+- **Timetastic import, leave stage:** the leave import gets more time to run, and if it still runs out, the message says nothing was posted and no balance changed. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#the-leave-import-says-it-took-longer-than-the-database-allows)
+- **Audit Trail:** the From and To date boxes show your own calendar day. Before, in Irish summer time, From could show the day before and a picked day jumped back one.
+
+## 1 December 2026
+
+- **Timetastic import, rules sheet:** a plain "no" in your own words, such as "No service days", "We have none", "NA" or "nil", now answers the rule as not applicable, even over two lines. Before, it was refused as "not a person in the file". A short answer shows its **Confirm** as you type, without pressing **Read my answer**. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#how-do-i-say-nobody-has-any)
+
 ## 30 November 2026
 
 - **Timetastic import:** booking dates now match the day written in the file, whatever time zone your computer is in. Before, a booking starting at midnight in Irish summer time could land a day early. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#will-the-booking-dates-match-timetastic)

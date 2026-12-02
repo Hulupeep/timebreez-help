@@ -97,9 +97,31 @@ Each part shows in the person's balance history, with the minutes moved and the 
 
 It only accepts people who are in the uploaded file, spelled as in Timetastic. Write the full Timetastic name, not a nickname.
 
+### How do I say nobody has any?
+
+For part-time day lengths, carry-over, and service and discretionary days, write a plain "no" in your own words, for example "none", "No service days", "We have none", "NA", "nil" or "0". You can put it on more than one line, such as "No service days" and "No discretionary days". The sheet plays it back, for example "So: there are no service or discretionary days this year.", with a **Confirm: not applicable** button.
+
+A short answer is read as you type, so the playback and **Confirm** appear straight away. For anything else, press **Read my answer**. If it still can't be read, the sheet lists what is wrong and ends with: If nobody has any, answer "none".
+
+A line that names someone in the file or holds a figure other than 0 is not read as "nobody". **Example.** "None except Mary Murphy, 2 days" is not read as nobody, because it names Mary Murphy and holds a figure.
+
 ### The export has no carry-over. Where does it come from?
 
 From you. Timetastic's export holds the organisation's carry-over cap, not what each person carried. List each person who carries leave over on the rules sheet.
+
+### Someone carries over a minus figure. How do I write it?
+
+Write the minus with the figure: "Mary Murphy: Minus 36 hours", "Mary Murphy -36 hours" or "Mary Murphy, negative 2 days". The sheet plays it back with the word minus, for example "So: Mary Murphy carries minus 36 hours.", so you can check the sign before you press **Confirm**. Her opening balance then starts 36 hours lower.
+
+A dash with a space after it, as in "Mary Murphy - 2 days", only separates the name from the figure, so that is read as plus 2 days. Service and discretionary days cannot be below zero; a minus figure there is refused in words.
+
+### I pressed Confirm and nothing seemed to happen
+
+If the answer was not saved, the reason now shows straight under the **Confirm** button, starting **Not saved:**. For example, only an admin of the organisation can change its import rules.
+
+### The leave import says it took longer than the database allows
+
+Running the leave import has a time limit. If it runs past it, it stops and posts nothing: no booking is charged and no balance changes. The message says so, and that pressing the button again straight away will stop the same way. It is a limit on our side, not a problem with your file.
 
 ### Why is someone one minute over?
 
