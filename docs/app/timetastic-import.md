@@ -109,6 +109,20 @@ A line that names someone in the file or holds a figure other than 0 is not read
 
 From you. Timetastic's export holds the organisation's carry-over cap, not what each person carried. List each person who carries leave over on the rules sheet.
 
+### Someone carries over a minus figure. How do I write it?
+
+Write the minus with the figure: "Mary Murphy: Minus 36 hours", "Mary Murphy -36 hours" or "Mary Murphy, negative 2 days". The sheet plays it back with the word minus, for example "So: Mary Murphy carries minus 36 hours.", so you can check the sign before you press **Confirm**. Her opening balance then starts 36 hours lower.
+
+A dash with a space after it, as in "Mary Murphy - 2 days", only separates the name from the figure, so that is read as plus 2 days. Service and discretionary days cannot be below zero; a minus figure there is refused in words.
+
+### I pressed Confirm and nothing seemed to happen
+
+If the answer was not saved, the reason now shows straight under the **Confirm** button, starting **Not saved:**. For example, only an admin of the organisation can change its import rules.
+
+### The leave import says it took longer than the database allows
+
+Running the leave import has a time limit. If it runs past it, it stops and posts nothing: no booking is charged and no balance changes. The message says so, and that pressing the button again straight away will stop the same way. It is a limit on our side, not a problem with your file.
+
 ### Why is someone one minute over?
 
 Two half days rounded up to 248 minutes cost 496 minutes, one more than a 495-minute day. That follows from the half-day rule you chose.
