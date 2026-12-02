@@ -12,16 +12,35 @@ Changes to the app that you will notice, newest first.
 
 ## 2 December 2026
 
+- **Who's off, for staff:** **Staff can see who is off** (Settings, Wallchart, off unless you turn it on) now covers everything staff see. With it off, a staff booking no longer lists colleagues who are also off. Find Cover and the other cover lists are for managers and admins only. [Wallchart]({{ site.baseurl }}/docs/app/wallchart/#what-staff-see)
+- **Room leaders (EYLs):** a manager can have **Can approve leave** unticked. They run the rota but don't approve or decline leave, anywhere. [Employees]({{ site.baseurl }}/docs/app/employees/#room-leaders-who-dont-approve-leave)
+- **Timetastic import, stage 2:** **Change** a recorded figure before you confirm someone, set-aside people included. After confirming, **Correct** a figure with a reason until the batch is signed off. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#i-typed-a-figure-wrong-on-stage-2-how-do-i-fix-it)
+- **Rota messages on Telegram:** each person can get their own day each morning and their own week on Sunday. Off until an admin turns it on in Settings, Messaging. [Settings]({{ site.baseurl }}/docs/app/settings/#rota-messages-on-telegram)
+- **Telegram, business questions:** admins can ask the bot "who isn't in?" or "are the rooms right?". Off for every organisation until support turns it on. [My Settings and Telegram]({{ site.baseurl }}/docs/app/my-settings/#asking-the-bot-about-the-business)
+- **Leave after the day:** drag across past days on the wall, or send `/off 26 nov annual` in Telegram, up to 60 days back. [Wallchart]({{ site.baseurl }}/docs/app/wallchart/#leave-someone-already-took)
+- **My Leave, for admins and managers:** now the same view staff have, one card per allowance. Before, it added every leave type into one total.
+- **Demo:** pick **Mary Quinn, Payroll** to try the weekly payroll job, with a step card for each demo person. Switch user now works from the staff app too. [The demo]({{ site.baseurl }}/docs/app/general/#the-demo-try-it-as-the-person-you-are-at-work)
+- **Demo:** the Sunshine demo now has Irish leave types (statutory sick pay of 5 days, maternity, paternity, parent's, force majeure, domestic violence, carer's and medical care leave) and hourly rates, so the payroll tour runs to the end.
+- **Timetastic import, rules sheet:** a minus carry-over, such as "Minus 36 hours", now keeps its sign and is played back as "carries minus 36 hours". Before, it was stored as plus. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#someone-carries-over-a-minus-figure-how-do-i-write-it)
+- **Timetastic import, rules sheet:** when **Confirm** is refused, the reason shows under the button, starting **Not saved:**. Before, it only showed at the top of the page. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#i-pressed-confirm-and-nothing-seemed-to-happen)
+- **Timetastic import, leave stage:** the leave import gets more time to run, and if it still runs out, the message says nothing was posted and no balance changed. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#the-leave-import-says-it-took-longer-than-the-database-allows)
+- **Audit Trail:** the From and To date boxes show your own calendar day. Before, in Irish summer time, From could show the day before and a picked day jumped back one.
+
+### On the way (not live yet)
+
+These are built and waiting to go live. They are described here so you know what is coming.
+
 - **Payroll, roster pay:** four steps instead of three. The new step 2, **Check each person's hours**, says what to do when a line is wrong. [Payroll]({{ site.baseurl }}/docs/app/payroll/#when-pay-follows-the-roster-four-steps)
 - **Payroll:** the hours column says what the hours are. It reads **Rostered hours** while the week is open, **Approved hours** once the manager closed it (with who and when, not clocked), and **Worked hours** from clock records. Before, it read Scheduled Hours. [Payroll]({{ site.baseurl }}/docs/app/payroll/#rostered-approved-or-worked-hours)
 - **Payroll:** each line has **Fix hours**. It opens the Roster for that person and week, with **Back to Payroll**. [Payroll]({{ site.baseurl }}/docs/app/payroll/#fix-a-wrong-line)
 - **Payroll:** once the manager closes the week again after a change, step 1 goes green. Before, it stayed red for good.
 - **Payroll:** with gross pay off, the Total Gross Pay card reads **Not worked out**. Before, it said "No pay rates set" even when rates were set.
-- **Demo:** the Sunshine demo now has Irish leave types (statutory sick pay of 5 days, maternity, paternity, parent's, force majeure, domestic violence, carer's and medical care leave) and hourly rates, so the payroll tour runs to the end. On a phone, the guide card folds out of the way.
-- **Timetastic import, rules sheet:** a minus carry-over, such as "Minus 36 hours", now keeps its sign and is played back as "carries minus 36 hours". Before, it was stored as plus. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#someone-carries-over-a-minus-figure-how-do-i-write-it)
-- **Timetastic import, rules sheet:** when **Confirm** is refused, the reason shows under the button, starting **Not saved:**. Before, it only showed at the top of the page. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#i-pressed-confirm-and-nothing-seemed-to-happen)
-- **Timetastic import, leave stage:** the leave import gets more time to run, and if it still runs out, the message says nothing was posted and no balance changed. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#the-leave-import-says-it-took-longer-than-the-database-allows)
-- **Audit Trail:** the From and To date boxes show your own calendar day. Before, in Irish summer time, From could show the day before and a picked day jumped back one.
+- **Help panel on Payroll:** the side Help panel says which of the four steps you are on and what to press next, and answers "Is a line wrong?" and "Why is Download greyed out?".
+- **Cancelling approved leave:** before you confirm, it shows what cancelling changes, such as the balance and the roster. To change a booking, cancel it and book it again.
+- **Sick leave and other no-approval types:** book straight away and show on the roster at once. Approving leave names which shift is now empty, with **Find cover**.
+- **Pay for room leaders:** a **Can see pay and payroll** box, so a room leader can run the rota without seeing pay.
+- **Staff app, Team:** follows **Staff can see who is off** and says why it is empty.
+- **Demo:** Irish language labels switched off.
 
 ## 1 December 2026
 

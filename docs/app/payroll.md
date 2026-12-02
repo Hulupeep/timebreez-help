@@ -90,6 +90,8 @@ The export from the quick actions on Employees is stopped the same way.
 
 ## When pay follows the roster: four steps
 
+> **On the way, not live yet.** This section describes the next update to the Payroll page.
+
 If your organisation is paid from the roster, the page reads "Send this week's hours to your payroll system" and opens with **This week's pay, in four steps**. Each step turns green with a tick when it is done.
 
 1. **Roster week closed.** Says whether the manager has closed the week. If not, it says the manager presses **Close week** on the Roster, with **Open the Roster**. If shifts changed after it closed, it lists them, and the step stays red until the manager closes the week again.
@@ -100,6 +102,8 @@ If your organisation is paid from the roster, the page reads "Send this week's h
 There is no certify step for roster pay, and roster-paid weeks are always closed off by hand: the automatic close-off setting is not shown. Below the steps, **Check before you import** holds the other checks.
 
 ## Rostered, approved or worked hours
+
+> **On the way, not live yet.** This section describes the next update to the Payroll page.
 
 The hours column and the total card are named by where the hours come from:
 
@@ -113,6 +117,8 @@ The hours column and the total card are named by where the hours come from:
 
 ## Fix a wrong line
 
+> **On the way, not live yet.** This section describes the next update to the Payroll page.
+
 Each line has **Fix hours** (on a phone, under the name). It opens the Roster for that week with that person picked out, and a **Back to Payroll** bar at the top.
 
 1. The week is closed, so press **Reopen week** and say why, for example "Aoife left at 1pm on Tuesday".
@@ -121,6 +127,24 @@ Each line has **Fix hours** (on a phone, under the name). It opens the Roster fo
 4. Press **Back to Payroll**. The line shows the new hours, and step 1 lists who reopened the week and why.
 
 If a shift was changed while the week was closed, step 1 goes red and lists the change. Once the manager closes the week again, step 1 goes green: the change was accepted. It stays listed under the week as a change accepted when the week was closed again.
+
+## Help panel on the side
+
+> **On the way, not live yet.**
+
+Open **Help** on the Payroll page and the side panel walks you through the week. It reads the page as it is, says which of the four steps you are on, and what to press next. It never works out a figure itself.
+
+| Where you are | The panel says |
+|---|---|
+| The roster week is not closed | Step 1 of 4: the manager presses **Close week** on the Roster. Wait before you download |
+| A shift changed after the week closed | Stays on step 1, says how many changes wait, and explains why step 1 is red |
+| Closed, nothing changed since | Step 2 of 4: check each line, press **Fix hours** on a wrong one, then **Download pay file (CSV)** |
+| You downloaded the file | Step 4 of 4: import it, then press **Mark done: imported and paid** |
+| The week is marked done | All four steps done |
+
+You can also press a question: **Is a line wrong?**, **What do Rostered, Approved and Worked hours mean?**, **Why is Download greyed out?** or **Why is step 1 red?**
+
+**Example.** It is Monday. Mary Murphy closed last week's roster on Friday. You open Payroll and Help: the panel says "Step 2 of 4: Check each person's hours" and "The hours are Approved hours". Aoife's line looks short, so you press **Is a line wrong?**, then **Someone left early or swapped a shift**, and it tells you to press **Fix hours** on her line.
 
 ## Is the roster week closed?
 

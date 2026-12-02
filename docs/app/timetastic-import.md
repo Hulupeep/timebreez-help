@@ -109,6 +109,19 @@ A line that names someone in the file or holds a figure other than 0 is not read
 
 From you. Timetastic's export holds the organisation's carry-over cap, not what each person carried. List each person who carries leave over on the rules sheet.
 
+### I typed a figure wrong on stage 2. How do I fix it?
+
+It depends on whether you have pressed **Confirm** for that person yet.
+
+| Where you are | What to press |
+|---|---|
+| Not confirmed yet | **Change** on the wrong row. It shows the figure now recorded, and you type the new one with its unit and where it came from. **Cancel** keeps the old figure |
+| Set aside | The boxes are back for set-aside people too. "Recording a figure takes Mary Murphy off the set-aside list. You still confirm them separately." |
+| Confirmed, batch not signed off | Open **Why this number** and press **Correct** on the wrong row. Type the new figure, its unit and a reason (you must give one). The old figure is kept with who, when and why, and the difference is added as a new line |
+| Batch signed off | No change is possible here: "this batch is signed off, so its opening balances cannot be corrected". Use [Correcting a balance]({{ site.baseurl }}/docs/app/employees/#correcting-a-balance) on the person's page |
+
+**Example.** You confirmed Mary Murphy with carry-over 0, but her sheet says 5 days. The batch isn't signed off yet. Open **Why this number**, press **Correct** on the carry-over row, type 5 days and the reason "typed 0 by mistake", and press **Correct**. Her balance goes up by 5 days, and the history still shows the 0.
+
 ### Someone carries over a minus figure. How do I write it?
 
 Write the minus with the figure: "Mary Murphy: Minus 36 hours", "Mary Murphy -36 hours" or "Mary Murphy, negative 2 days". The sheet plays it back with the word minus, for example "So: Mary Murphy carries minus 36 hours.", so you can check the sign before you press **Confirm**. Her opening balance then starts 36 hours lower.

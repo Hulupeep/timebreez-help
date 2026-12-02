@@ -127,6 +127,19 @@ Choose which messaging apps your team uses. Sharing the rota, cover requests and
 
 Slack and Teams show **Needs webhook link** until a link is saved, then **Ready**. Saved links are never shown to staff.
 
+### Rota messages on Telegram
+
+Timebreez can send each person their **own** rota on Telegram. It is **off** until an admin turns it on here.
+
+- **Daily**, at the time you set: for example "Today you're on Toddlers, 08:00–17:00" or "You're on Sick Leave today".
+- **Weekly**, on the day and time you set: the coming Monday to Sunday, one line per day with the room and hours, their own leave, or "off".
+
+Press **Save rota messages**. Each person gets only their own shifts and leave, never anyone else's. It only goes to people who have [linked Telegram]({{ site.baseurl }}/docs/app/my-settings/#link-telegram), and people with nothing on that day or week get no message. If Telegram is switched off above, nothing goes out.
+
+Times are your organisation's local time. A message goes out within 15 minutes of the time, and not at all if more than 3 hours have passed, so switching it on in the afternoon starts tomorrow.
+
+**Example.** You tick Weekly, Sunday, 18:00. On Sunday at about 6pm Aoife gets "Mon: Toddlers 08:00–17:00, Tue: off, Wed: Annual Leave ...". Mary Murphy hasn't linked Telegram, so she gets nothing until she does.
+
 ## Scheduler
 
 ### Close week

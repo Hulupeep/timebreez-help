@@ -54,6 +54,14 @@ You can also just write, for example "sick today", "off tomorrow", "how many day
 
 If the bot says "Link your Telegram first", do the steps above again.
 
+### Asking the bot about the business
+
+Timebreez can let admins ask the bot about the business in a private chat, for example "are the rooms right?", "who isn't in?", "certs expiring?" or "staff cost this week". Answers are totals only, never a child's name, and end with the time they were read, for example "Timebreez · 09:12". It can offer to move someone between rooms, with **Go** or **No thanks**.
+
+Staff can still only ask about themselves: their shifts, balance and requests, or "running 10 mins late". If a staff member asks a business question, the bot says "That's one for" and names your admins, and reads nothing. It only works in a private chat with the bot, never in a group.
+
+This is **off** for every organisation until Timebreez support turns it on for you. While it is off, the bot answers exactly as above.
+
 ## Alerts for admins
 
 If you are an admin with Telegram linked, the bot tells you when:

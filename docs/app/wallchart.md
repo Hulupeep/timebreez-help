@@ -50,3 +50,17 @@ This depends on **Staff can see who is off** in [Settings]({{ site.baseurl }}/do
 - **On:** staff see everyone's row, with a grey **Off** block on the days a colleague is away. They never see the type of leave or the reason. Their own row is in full colour, and they can click or drag on it to book.
 
 With **Anonymous Mode** also on, staff see "Someone - Time Off" instead of names.
+
+The same setting decides what staff see everywhere else, not only on the wall:
+
+- **Booking leave.** With it off, the "also off on these days" list on a staff member's booking is empty. With it on, it names who is off and on which day, with the type shown only as **Off**. Managers and admins always see the full list.
+- **Team Leave** on the staff app's Leave tab only shows when it is on.
+- **Cover tools** (Find Cover, available cover staff, who is off duty) are for managers and admins only. A staff login can't use them to see who is off or a colleague's phone number.
+
+**Example.** Your setting is off. Aoife books Friday off. Her form doesn't say that Mary Murphy is also off Friday. Her manager, approving it, sees both names.
+
+## Leave someone already took
+
+You can record leave after the day. On the wall, a manager clicks or drags across the past days on the person's row and books it as usual. In Telegram, staff write the date, for example `/off 25 nov sick`. A day and month with no year counts as this year if it is up to 60 days back; further back than that, the bot reads it as next year, so add the year.
+
+**Example.** On Monday 30 November, Mary Murphy realises she never booked last Thursday. She sends `/off 26 nov annual`, checks the card, and presses **Confirm**.
