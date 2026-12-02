@@ -67,3 +67,20 @@ So far the Dashboard, Roster, Leave Requests, Leave check and the staff app's Ho
 ## Need More Help?
 
 Contact your manager or system administrator for assistance with organization-specific questions.
+
+## The demo: try it as the person you are at work
+
+In the Sunshine demo, press your name in the sidebar (on a phone, **Switch user** in the top bar) and pick who to be. Each person gets a step card: who you are, step n of m, one thing to do, and **Go there**. Steps tick themselves when you do the real thing. **Hide these tips** removes the card; **Start again** brings it back.
+
+| Pick | You are | Lands on | Try |
+|---|---|---|---|
+| **Helen Murphy** | The admin | Leave Requests | Approve a leave request, close last week's roster, then hand over to payroll |
+| **Joanne Brady** | A manager | Leave Requests | The same three steps, as a manager |
+| **Mary Quinn, Payroll** | The payroll person | Payroll, on last week | Step 1 is already green ("Closed by Helen Murphy"). Check each person's hours, download the pay file, mark the week done |
+| **Neve Collins** or **Kathy Walsh** | Staff | My Leave | Ask for time off, see it waiting, then switch to Helen to approve it |
+
+From the staff app you can switch straight back to Helen, so you can approve what you just asked for.
+
+The demo uses Irish leave types: Annual Leave (20 days each), Sick Leave (statutory sick pay, up to 5 days), Maternity, Paternity, Parent's, Force Majeure, Domestic Violence, Carer's and Medical Care leave. Everyone has an hourly rate, so the payroll steps run to the end. The demo resets every day, and the payroll week is made ready again for the next visitor.
+
+**Example.** You do payroll. Pick **Mary Quinn, Payroll**. The card says "You are Mary Quinn, responsible for payroll at Sunshine". Press **Go there**, read down the hours, press **Download pay file (CSV)**, then **Mark done: imported and paid**. The card ticks each step and ends with "That is the weekly payroll job".

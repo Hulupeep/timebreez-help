@@ -28,6 +28,8 @@ Each request is a card. The card shows what the leave takes from the person's al
 
 **How was this worked out?** opens the full calculation: the days, the hours the person was scheduled, and any public holidays or closure days in the booking. Use it when you want to check a figure. It is never a required step.
 
+A manager whose **Can approve leave** box is unticked (a room leader) sees the card without **Approve** or **Deny**, and the line "You don't approve leave. An admin can change this on your Employees record." See [Room leaders who don't approve leave]({{ site.baseurl }}/docs/app/employees/#room-leaders-who-dont-approve-leave).
+
 If approving would leave a room short of staff, the Approve button is amber or red. You are shown which days are short. To go ahead you press **Approve Anyway** and give a reason. The reason is kept in the audit log.
 
 If the figure changes between the card loading and your press (someone edited the person's terms or the rota), nothing is approved. The card shows the new figure and you press Approve again.

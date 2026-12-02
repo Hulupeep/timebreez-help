@@ -37,6 +37,14 @@ The **Works No.** is the person's employee number in your payroll system, for ex
 
 An admin can tick **AI Agent (robot or test login)** on a person's record. They use the app at their access level, but are never counted, put on the rota, paid, shown on the leave wall or sent notifications. The list shows them with a badge and a line such as **+ 2 AI Agents (not counted)**. They do not count towards your plan's seats.
 
+### Room leaders who don't approve leave
+
+A room leader (EYL) is set up as a **Manager**, with **Can approve leave** unticked. Only an admin sees this box, in **Edit Employee**, and only when the role is Manager. It is ticked for every manager unless you untick it.
+
+With it unticked, the person keeps everything else a manager has: they run the rota, close the week and see who is off. They don't get "new leave request" alerts, and leave cards show them "You don't approve leave. An admin can change this on your Employees record." instead of **Approve** and **Deny**. That holds everywhere: the app, the staff app and Telegram.
+
+**Example.** Mary Murphy leads the Toddlers room. You make her a Manager and untick **Can approve leave**. She builds the Toddlers rota and closes the week on Friday. When Aoife asks for Friday off, the request goes to the admins, not to Mary.
+
 ### Notes
 
 Admins see a **Notes (admins only)** box on Create and Edit Employee. Notes are never shown to the person or to colleagues.
