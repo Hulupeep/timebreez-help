@@ -12,7 +12,7 @@ permalink: /docs/app/payroll/
 
 ## What it does
 
-Shows, for one pay period, each person's hours and leave, lists the exceptions to resolve, and lets you download the figures. Gross pay is only worked out if you choose it in [Settings]({{ site.baseurl }}/docs/app/settings/), **Gross pay in the payroll file**, and never for salaried staff.
+Shows, for one pay period, each person's hours and leave, lists the exceptions to resolve, and lets you download the figures. Gross pay is only worked out if you choose it in [Settings]({{ site.baseurl }}/docs/app/settings/), **Gross pay in the payroll file**, and never for salaried staff. With it off, the **Total Gross Pay** card reads **Not worked out**: your payroll system works out pay from the hours.
 
 ## Breaks and public holidays
 
@@ -88,15 +88,39 @@ These stop **Certify & Export** and **Download draft CSV** until they are fixed.
 
 The export from the quick actions on Employees is stopped the same way.
 
-## When pay follows the roster: three steps
+## When pay follows the roster: four steps
 
-If your organisation is paid from the roster, the page reads "Send this week's hours to your payroll system" and opens with **This week's pay, in three steps**. Each step turns green with a tick when it is done.
+If your organisation is paid from the roster, the page reads "Send this week's hours to your payroll system" and opens with **This week's pay, in four steps**. Each step turns green with a tick when it is done.
 
-1. **Roster week closed.** Says whether the manager has closed the week. If not, it says the manager presses **Close week** on the Roster, with **Open the Roster**. If shifts changed after it closed, it lists them.
-2. **Download the pay file and import it.** Press **Download pay file (CSV)** and import it into your payroll system. Until the roster week is closed, the note says hours may still change. If something stops the file, it says "Not yet:" and why.
-3. **Mark the week done once it is imported and paid.** The same [close-off](#close-off-the-pay-week) as below.
+1. **Roster week closed.** Says whether the manager has closed the week. If not, it says the manager presses **Close week** on the Roster, with **Open the Roster**. If shifts changed after it closed, it lists them, and the step stays red until the manager closes the week again.
+2. **Check each person's hours.** **Go to the list** takes you to the table: one line per person, with their hours and any leave. If a line is wrong, see [Fix a wrong line](#fix-a-wrong-line).
+3. **Download the pay file and import it.** Press **Download pay file (CSV)** and import it into your payroll system. Until the roster week is closed, the note says hours may still change. If something stops the file, it says "Not yet:" and why.
+4. **Mark the week done once it is imported and paid.** The same [close-off](#close-off-the-pay-week) as below.
 
 There is no certify step for roster pay, and roster-paid weeks are always closed off by hand: the automatic close-off setting is not shown. Below the steps, **Check before you import** holds the other checks.
+
+## Rostered, approved or worked hours
+
+The hours column and the total card are named by where the hours come from:
+
+| Name | Means |
+|---|---|
+| **Rostered hours** | The roster for this week is not closed, so these may still change. Nothing was clocked |
+| **Approved hours** | Rostered hours the manager confirmed by closing the week. The line under them says who closed it and when, for example "Approved hours: rostered hours confirmed when Mary Murphy closed the week on Fri 11 Dec. Not clocked." |
+| **Worked hours** | Hours from clock-in and clock-out records |
+
+**Example.** Mary Murphy closes the roster for the week of 7 Dec on Friday. On Monday, payroll opens the page: the column reads **Approved hours**, and Aoife's line shows 39.0. That is what Aoife was rostered for and Mary confirmed, not what a clock measured.
+
+## Fix a wrong line
+
+Each line has **Fix hours** (on a phone, under the name). It opens the Roster for that week with that person picked out, and a **Back to Payroll** bar at the top.
+
+1. The week is closed, so press **Reopen week** and say why, for example "Aoife left at 1pm on Tuesday".
+2. Change the shift.
+3. Press **Close week**.
+4. Press **Back to Payroll**. The line shows the new hours, and step 1 lists who reopened the week and why.
+
+If a shift was changed while the week was closed, step 1 goes red and lists the change. Once the manager closes the week again, step 1 goes green: the change was accepted. It stays listed under the week as a change accepted when the week was closed again.
 
 ## Is the roster week closed?
 
@@ -108,7 +132,7 @@ The first box on the page says whether the manager has closed the roster for tha
 | Green, **Closed automatically** | Nobody closed it, so it closed itself at midnight on Monday (only if your admin turned that on) |
 | Amber, **Not closed yet** | The manager has not closed it yet. The roster may still change. Wait before you download |
 | Amber, **Reopened by ... : reason** | The manager is changing it. Wait until it is closed again |
-| Red, **N shift changes made while the week was closed** | Something changed after it closed, for example a leave approval. Each change is listed with who, when, the person and the day. The hours below already include it; check those people before you download |
+| Red, **N shift changes made while the week was closed** | Something changed after it closed, for example a leave approval. Each change is listed with who, when, the person and the day. The hours below already include it. Ask the manager to check them and press **Close week** again; then it goes green |
 
 Every earlier reopen is listed under a closed week too, with its reason. See [Close the week]({{ site.baseurl }}/docs/app/roster/#close-the-week).
 
@@ -117,7 +141,7 @@ Every earlier reopen is listed under a closed week too, with its reason. See [Cl
 1. Pick the pay period with the arrows.
 2. Check the roster week is **Closed** (the first box).
 3. Work down the **Before you export** box: read the amber draft line at its foot and clear any red box.
-4. Check the **Payroll Table** line by line: scheduled hours, actual hours and leave. Tick **Approved** for each person once their line is right.
+4. Check the **Payroll Table** line by line: rostered, approved or worked hours (see [above](#rostered-approved-or-worked-hours)), actual hours and leave. Tick **Approved** for each person once their line is right.
 5. Resolve anything listed under the **Checks** tab (it used to be called Reconciliation Gate). Its badge reads **All clear**, **N to resolve**, or **Days with no data**.
 6. Press **Download draft CSV**.
 7. Once the file is imported into your payroll system and staff are paid, press **Mark done: imported and paid**. See [Close off the pay week](#close-off-the-pay-week).
