@@ -10,6 +10,10 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 3 December 2026
+
+- **Invites:** a person you added by hand, manager or admin included, can now be invited. Press **Invite Employee** and enter the email on their record; the invite joins them to that record with its role. [Employees]({{ site.baseurl }}/docs/app/employees/#someone-you-added-by-hand)
+
 ## 2 December 2026
 
 - **Who's off, for staff:** **Staff can see who is off** (Settings, Wallchart, off unless you turn it on) now covers everything staff see. With it off, a staff booking no longer lists colleagues who are also off. Find Cover and the other cover lists are for managers and admins only. [Wallchart]({{ site.baseurl }}/docs/app/wallchart/#what-staff-see)

@@ -72,6 +72,17 @@ Timebreez does not email invites yet. You send the link yourself.
 
 If the email already has a pending invite, you are told to copy its link from Pending Invitations instead.
 
+### Someone you added by hand
+
+You added Mary with **+ Add Employee** and she has no login yet. Invite her the same way: press **Invite Employee** and enter the email on her record. Timebreez makes the invite for her existing record, so no second Mary appears. When she opens the link and joins, her login is connected to that record, with its leave and history.
+
+- The invite carries the role on her record (employee, manager or admin), not the role you pick in the pop-up.
+- Only an admin can invite someone whose record is an admin.
+- Managers and admins added by hand must join through an invite. Signing in with Google and pressing **Join** works for employees only, so nobody gets manager power just because their email matches.
+- You changed someone's email on their record? That does not give them a login. Send an invite to the new address.
+
+If the pop-up says the person **is already on your staff list and already has a Timebreez sign-in**, there is nothing to send. They sign in with that email. If the wrong account is on the record, see [The login on a record](#the-login-on-a-record).
+
 ### What the person sees
 
 The link opens **Join your team on Timebreez**.
