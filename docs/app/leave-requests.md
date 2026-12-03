@@ -110,7 +110,16 @@ Above the list, **Carry-over requests** shows the organisation's rule, requests 
 Because leave is pay. Timebreez shows you the figure it will deduct and records that you looked at it before you approve.
 
 **Can I cancel leave that is already approved?**
-Yes. The days go back on the person's balance.
+Yes. Press **Cancel leave** on the approved card. Before anything changes, the card shows what cancelling does, from the figures Timebreez recorded:
+
+- how much leave goes back, and the balance for that leave year before and after, for example "Annual Leave left goes from 12 days to 14 days";
+- how many rota shifts come back, so payroll counts those days as worked. If none come back, it asks you to check the person's hours on the roster;
+- if a pay week is already closed, that payroll will show it as changed after close, so correct it in your payroll system too.
+
+Press **Cancel Mary's leave** to go ahead, or **Keep it**. If nothing was taken off a balance, it says nothing is given back.
+
+**How do I change approved leave to other dates or another type?**
+Cancel it, then book the right days again (drag across them on the [Wallchart]({{ site.baseurl }}/docs/app/wallchart/)) and approve them.
 
 **Where do I import balances from a spreadsheet?**
 Use the [Timetastic import]({{ site.baseurl }}/docs/app/timetastic-import/) instead. It checks every balance against Timetastic before you sign it off.
