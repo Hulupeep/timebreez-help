@@ -16,6 +16,10 @@ Changes to the app that you will notice, newest first.
 
 ## 2 December 2026
 
+- **Cancelling approved leave:** **Cancel leave** now shows what cancelling changes before you confirm: leave given back, the balance before and after, shifts that come back on the roster, and any closed pay week. To change a booking, cancel it and book it again. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#common-questions)
+- **Room leaders and pay:** a manager can have **Can see pay and payroll** unticked, so a room leader runs the rota without seeing Payroll or anyone's pay rate. [Employees]({{ site.baseurl }}/docs/app/employees/#room-leaders-who-dont-see-pay)
+- **Child check-ins:** checking a child into a room no longer fails, and a room that goes over its ratio raises the ratio alarm again, using the room's own ratio.
+- **Booking leave, "also off":** on a computer set to a time zone west of UTC, the day headings in the "also off" list showed the day before. They now show the right day.
 - **Who's off, for staff:** **Staff can see who is off** (Settings, Wallchart, off unless you turn it on) now covers everything staff see. With it off, a staff booking no longer lists colleagues who are also off. Find Cover and the other cover lists are for managers and admins only. [Wallchart]({{ site.baseurl }}/docs/app/wallchart/#what-staff-see)
 - **Room leaders (EYLs):** a manager can have **Can approve leave** unticked. They run the rota but don't approve or decline leave, anywhere. [Employees]({{ site.baseurl }}/docs/app/employees/#room-leaders-who-dont-approve-leave)
 - **Timetastic import, stage 2:** **Change** a recorded figure before you confirm someone, set-aside people included. After confirming, **Correct** a figure with a reason until the batch is signed off. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#i-typed-a-figure-wrong-on-stage-2-how-do-i-fix-it)
@@ -40,9 +44,7 @@ These are built and waiting to go live. They are described here so you know what
 - **Payroll:** once the manager closes the week again after a change, step 1 goes green. Before, it stayed red for good.
 - **Payroll:** with gross pay off, the Total Gross Pay card reads **Not worked out**. Before, it said "No pay rates set" even when rates were set.
 - **Help panel on Payroll:** the side Help panel says which of the four steps you are on and what to press next, and answers "Is a line wrong?" and "Why is Download greyed out?".
-- **Cancelling approved leave:** before you confirm, it shows what cancelling changes, such as the balance and the roster. To change a booking, cancel it and book it again.
 - **Sick leave and other no-approval types:** book straight away and show on the roster at once. Approving leave names which shift is now empty, with **Find cover**.
-- **Pay for room leaders:** a **Can see pay and payroll** box, so a room leader can run the rota without seeing pay.
 - **Staff app, Team:** follows **Staff can see who is off** and says why it is empty.
 - **Demo:** Irish language labels switched off.
 

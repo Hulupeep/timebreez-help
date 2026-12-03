@@ -45,6 +45,14 @@ With it unticked, the person keeps everything else a manager has: they run the r
 
 **Example.** Mary Murphy leads the Toddlers room. You make her a Manager and untick **Can approve leave**. She builds the Toddlers rota and closes the week on Friday. When Aoife asks for Friday off, the request goes to the admins, not to Mary.
 
+### Room leaders who don't see pay
+
+A manager can also have **Can see pay and payroll** unticked. Only an admin sees this box, in **Edit Employee**, and only when the role is Manager. It is ticked unless you untick it. Admins always see pay.
+
+With it unticked, the person doesn't see Payroll, pay records or anyone's pay rate. The **Payroll** tab is gone from people's pages and the rate is hidden on employment terms. If they try to open pay anyway, they see "You are not set up to see pay. An admin can change this on your Employees record." They still see their own pay.
+
+**Example.** Mary Murphy leads the Toddlers room. You untick **Can see pay and payroll**. She still builds the Toddlers rota, but opening Aoife's page shows no Payroll tab and no hourly rate.
+
 ### Notes
 
 Admins see a **Notes (admins only)** box on Create and Edit Employee. Notes are never shown to the person or to colleagues.
@@ -106,7 +114,7 @@ The link opens **Join your team on Timebreez**.
 
 ## A person's page
 
-Click a name to open their page. Tabs: **Schedule**, **Leave**, **Compliance**, and for admins and managers **Payroll** and **History**.
+Click a name to open their page. Tabs: **Schedule**, **Leave**, **Compliance**, and for admins and managers **Payroll** and **History**. A manager with **Can see pay and payroll** unticked gets no **Payroll** tab.
 
 ### The login on a record
 
