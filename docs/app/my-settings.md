@@ -39,7 +39,7 @@ Message the bot directly, not in a group. Type **/** in the chat to see the list
 | `/sick` | Off sick today, one tap to confirm. `/sick tomorrow` or `/sick am` work too |
 | `/bal` | Your balances. Shown in hours if your allowance is in hours, otherwise in days |
 | `/status` | Your requests and whether they are waiting for a decision, approved, declined or cancelled. A declined request shows the reason |
-| `/cancel` | Lists leave you can cancel. Pick one, then **Yes, cancel it** or **Keep it**. The bot says how much went back and what you now have left |
+| `/cancel` | Lists leave you can cancel: upcoming leave first, then past requests nobody has decided yet. Pick one, then **Yes, cancel it** (or **Yes, withdraw it** for a past request) or **Keep it**. The bot says how much went back and what you now have left. See [Cancelling leave on Telegram](#cancelling-leave-on-telegram) |
 | `/carry` | Your unused days, the carry-over limit and any request. `/carry 2` asks to carry 2, `/carry withdraw` takes back a waiting request. [Carry-over]({{ site.baseurl }}/docs/app/carry-over/) |
 | `/whosout` | Managers only: who is off today. `/whosout week` shows the next 7 days |
 | `/demo` | A practice run before you use the bot for real, with **My shifts**, **Time off**, **Off sick** and **My balance** buttons. Every screen is the real one, but nothing reaches your manager, the rota or payroll. Each reply starts with "DEMO, nothing is booked." After a practice booking, **Skip ahead: your manager approves** shows the approval message. Works before you link Telegram (with made-up data). To type in the demo, put `/demo` first, for example `/demo off fri`. `/practice` and `/tour` do the same |
@@ -48,7 +48,25 @@ Message the bot directly, not in a group. Type **/** in the chat to see the list
 
 Before anything is booked, the bot shows a card: the leave type and day, what it uses in words (for example "Uses: 2 days (16h)", "doesn't come off your allowance", or "days to be confirmed by your manager" when it can't be worked out yet, never 0), and your balance now and after. Both balance figures come from Timebreez itself, the same as the app. If the request would take more than you have, or the leave year isn't open yet, the card says so with a ⚠️ line and what to do. Press **Confirm** to send it to your manager. For a single day you can switch between **Full day**, **Morning only** and **Afternoon only**. **Different type** and **Cancel** are there too. If the dates are locked for that leave type, the card says so and has no Confirm.
 
-If the dates clash with leave you already asked for or have, the bot names that request and offers **Cancel that leave** or **Keep it**. Nothing new is booked either way: once the other leave is cancelled, send `/off` again. **Public Holiday** is not offered as a leave type: public holidays come from your organisation's holiday calendar.
+If the dates clash with leave you already asked for or have, the bot names that request and offers **Cancel that leave** or **Keep it**. If you can't cancel that leave yourself, the bot says why and who to ask instead, with no button. Nothing new is booked either way: once the other leave is cancelled, send `/off` again. **Public Holiday** is not offered as a leave type: public holidays come from your organisation's holiday calendar.
+
+A leave type that needs no approval, such as Sick Leave in most organisations, is booked as soon as you press **Confirm**. The bot replies **Booked** instead of **Requested**, and says your manager has been told and it is on the rota.
+
+### Cancelling leave on Telegram
+
+The bot only offers a cancel that Timebreez will accept. When it can't, it says why and who to ask.
+
+| Your leave | What you can do |
+|---|---|
+| Not decided yet, dates still to come | Cancel it |
+| Not decided yet, dates already passed | Withdraw it. The bot says "Nothing has come off your allowance for it, so you can withdraw it." |
+| Approved, ends after today | Cancel it |
+| Approved, ends today or already ended | Only a manager can change it. The bot says, for example, "Ask Mary Murphy to cancel it in Timebreez." |
+| Already cancelled, or declined | Nothing to cancel |
+
+"Today" is your organisation's own day, not the server's.
+
+**Example.** Mary Murphy asked for Annual Leave on 26 November and nobody decided it. On 4 December she sends `/cancel`. The request is listed after her upcoming leave. She presses it, the bot asks "Withdraw Annual Leave …?", and she presses **Yes, withdraw it**.
 
 You can also just write, for example "sick today", "off tomorrow", "how many days have I got" or "am I working fri", and the bot treats it like the command.
 

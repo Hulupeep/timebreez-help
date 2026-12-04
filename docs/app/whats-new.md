@@ -10,6 +10,14 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 4 December 2026
+
+- **Sick leave and other no-approval types:** a leave type with **Requires approval** off is booked as soon as it is asked for and goes on the rota. Managers still see it at the top of Leave Requests under **Booked automatically**, with the shift it emptied and **Got it**. Telegram says **Booked**. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#leave-that-books-itself)
+- **Timetastic import:** leave types it creates now start with **Requires approval** on. [Leave Types]({{ site.baseurl }}/docs/app/leave-types/#requires-approval)
+- **Approving leave:** after you approve, the page names each rostered shift that is now empty, with **Find cover on Telegram** and **Open rota**. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#after-you-approve-fill-the-empty-shift)
+- **Roster:** a leave request waiting for a decision is flagged on the person's shift straight away, for example "Sick Leave · asked 07:10 · waiting for approval". By Room says how many have asked off. [Roster]({{ site.baseurl }}/docs/app/roster/#someone-has-asked-for-a-day-off)
+- **Telegram, cancelling leave:** staff can withdraw a request for past dates that nobody decided. When the bot can't cancel something, it says why and who to ask, instead of "That leave can't be cancelled here". [My Settings and Telegram]({{ site.baseurl }}/docs/app/my-settings/#cancelling-leave-on-telegram)
+
 ## 3 December 2026
 
 - **Invites:** a person you added by hand, manager or admin included, can now be invited. Press **Invite Employee** and enter the email on their record; the invite joins them to that record with its role. [Employees]({{ site.baseurl }}/docs/app/employees/#someone-you-added-by-hand)
@@ -44,7 +52,6 @@ These are built and waiting to go live. They are described here so you know what
 - **Payroll:** once the manager closes the week again after a change, step 1 goes green. Before, it stayed red for good.
 - **Payroll:** with gross pay off, the Total Gross Pay card reads **Not worked out**. Before, it said "No pay rates set" even when rates were set.
 - **Help panel on Payroll:** the side Help panel says which of the four steps you are on and what to press next, and answers "Is a line wrong?" and "Why is Download greyed out?".
-- **Sick leave and other no-approval types:** book straight away and show on the roster at once. Approving leave names which shift is now empty, with **Find cover**.
 - **Staff app, Team:** follows **Staff can see who is off** and says why it is empty.
 - **Demo:** Irish language labels switched off.
 

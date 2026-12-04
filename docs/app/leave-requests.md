@@ -36,6 +36,26 @@ If the figure changes between the card loading and your press (someone edited th
 
 **Example.** Mary Murphy books Monday to Wednesday. She is rostered 8h 15m (495 minutes) each day. The card says the leave takes 3 days, 24h 45m. You press Approve and her balance drops by 1,485 minutes.
 
+## Leave that books itself
+
+A leave type with **Requires approval** off (usually Sick Leave) needs no decision. When someone asks for it, Timebreez books it straight away and puts it on the rota. A type that comes off an allowance still has to pass the balance check; if it doesn't, it stays pending for you to decide.
+
+Managers and admins still see it first. It shows at the top of the page under **Booked automatically (N)**, with no Approve or Deny:
+
+- "Mary Murphy is off: Sick Leave, Thu 10 Dec."
+- "Booked automatically 10 Dec 2026 07:10. This type needs no approval, so nobody approved it."
+- the shifts it took off the rota, each with **Find cover on Telegram** and **Open rota** (see [After you approve](#after-you-approve-fill-the-empty-shift));
+- **Got it**, which moves the card to Approved. It also moves there by itself after the last day of the leave.
+
+To undo one, use **Cancel leave** on the approved card. The manager's Telegram message says **Leave booked** instead of Leave request, with no Approve or Decline, and names any shift that is now empty.
+
+## After you approve: fill the empty shift
+
+Approving leave in a week that is already rostered takes the person's shifts on those days off the rota. Under the approved message the page now says so, for example "Mary Murphy was rostered that day, so that shift is now off the rota. Fill it:", and lists each shift, such as "Baby Room, Thu 10 Dec 08:00-16:00 is now empty."
+
+- **Find cover on Telegram** asks free staff to take the shift, the same way as [Someone leaves early or doesn't turn up]({{ site.baseurl }}/docs/app/roster/#someone-leaves-early-or-doesnt-turn-up). The message they get says "Someone is off that day." The result shows under the button.
+- **Open rota** opens that week on the Roster, By Room.
+
 ## Leave for someone with no employment terms
 
 **Employment terms** are a person's contract details in Timebreez: the date they start from, their employment status, how many days a week they work and how many hours a day. You set them on the person's card on the **Staff** page. Timebreez uses them to work out exactly what each day of leave costs.

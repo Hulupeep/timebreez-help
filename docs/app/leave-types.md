@@ -29,6 +29,12 @@ Different leave types can have different rules. Track them separately for accura
 5. Configure if it **deducts from entitlement**
 6. **Save** the leave type
 
+## Requires approval
+
+With **Requires approval** on, a manager approves each request. With it off, requests are booked straight away and managers are told. The booking still goes through the normal checks: a type that comes off an allowance must have the balance, or it stays pending for a manager. See [Leave that books itself]({{ site.baseurl }}/docs/app/leave-requests/#leave-that-books-itself).
+
+Leave types made by the [Timetastic import]({{ site.baseurl }}/docs/app/timetastic-import/) start with **Requires approval** on. Turn it off only for types such as Sick Leave that you want booked without a decision.
+
 ## Paid or unpaid: confirm each type
 
 A leave type the [Timetastic import]({{ site.baseurl }}/docs/app/timetastic-import/) creates is **unpaid** until a person says otherwise, and nobody has confirmed it yet. In the list it shows an amber line: "Nobody has confirmed whether this leave is paid", with **Paid** and **Unpaid** buttons.

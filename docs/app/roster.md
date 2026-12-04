@@ -129,6 +129,15 @@ A room that is **Not set** is not counted as compliant, and the banner says how 
 
 To take someone off a day, press the **×** on their chip, or drag the chip onto the **Drop here to take Mary Murphy off** strip that shows while you drag. A person can't be moved onto a day they already work.
 
+## Someone has asked for a day off
+
+A leave request that is waiting for a decision shows on the roster straight away. The person stays on the rota until it is approved.
+
+- **By Staff:** a dashed flag above the shift, in the leave type's colour, for example "Sick Leave · asked 07:10 · waiting for approval". Requests from an earlier day show the date instead of the time.
+- **By Room:** the person's chip has a small dashed tag such as "Sick Leave?", and the cell says, for example, "1 asked off, waiting for approval". They are still counted in the room's staff, so if it is approved the room is short by that many.
+
+Approve or decline it on [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/). Approving takes the shift off the rota, and the page then tells you which shift is empty, with **Find cover on Telegram**. A type that needs no approval skips the flag: it is booked and goes on the rota as leave at once.
+
 ## Locked cells
 
 | Cell | Why it is locked |
