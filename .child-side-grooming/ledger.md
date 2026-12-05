@@ -227,9 +227,9 @@ Read first each night. Body of truth for specs is GitHub; this file tracks groom
 | #1794 | CHILD-ARCH (part 6): ADR-027..030, D-123..D-130, SEC-12..28 | doc | 2026-12-02 | - | - |
 | #1796 | CHILD-DIET-005d: emergency dose with no valid consent, later countersignature, centre stock medicine | spec:thin | 2026-11-29 | - | reviewer: Tusla acceptance of no-consent label and late countersign |
 | #1797 | CHILD-REG (part 6): IE emergency medication, care duties, 2026/27 funding re-check | doc | 2026-11-29 | - | - |
-| #1850 | CHILD-REG (part 7): IE watch items and night-8 source re-check | doc | 2026-12-02 | - | - |
-| #1925 | CHILD-DIET-007: Safety briefing for a serious allergy or care plan, acknowledged by the staff responsible now, escalated by centre setting (no AI) | spec:contracted | 2026-12-04 | https://claude.ai/artifact/Sg2rspoTSGbJQXCXaR1z9U | nit: testids for Telegram prompt, rota unavailable, no person in charge, handed-over closure |
-| #1926 | CHILD-PLACE-001: Confirmed vacancy to one approved place offer, centre's own waitlist rules, expiry, one live offer per slot | spec:thin | 2026-12-04 | https://claude.ai/artifact/QunkQ7Vd9uuHbLvU8k6vbx | waitlist order (siblings first or date joined); may Hermes draft offers (rec. no); nit: offer expiry 15 Jan after start 11 Jan, 12 vs 11 Jan, testids Hermes line + retention |
+| #1850 | CHILD-REG (part 7): IE watch items and night-8..11 source re-checks, IE-WATCH-002 | doc | 2026-12-05 | - | - |
+| #1925 | CHILD-DIET-007: Safety briefing for a serious allergy or care plan, acknowledged by the staff responsible now, escalated by centre setting (no AI) | spec:contracted | 2026-12-05 | https://claude.ai/artifact/Sg2rspoTSGbJQXCXaR1z9U | - |
+| #1926 | CHILD-PLACE-001: Confirmed vacancy to one approved place offer, centre's own waitlist rules, expiry, one live offer per slot | spec:thin | 2026-12-05 | https://claude.ai/artifact/QunkQ7Vd9uuHbLvU8k6vbx | only blocker: reconcile with Hulupeep/tabstax#1509 (outside run access); SSST waitlist order + retention are centre settings that refuse real use until set; Hermes builds as no |
 
 ## Cross-night open questions
 - Pam's day-to-day role (not on record; ask Colm).
@@ -252,3 +252,6 @@ Read first each night. Body of truth for specs is GitHub; this file tracks groom
 - Night 5: when does the NCS EUR 2.50 rate start and does it cover children above senior infants (Budget 2027 text silent)? Is SSST a Core Funding Partner Service (fee cap EUR 280 to 250 matters to the deck)? Tusla acceptance of an emergency dose with no valid consent, and of a later countersignature (#1796).
 
 - Night 10: waitlist order for #1926 (siblings first, or date joined first; centre setting either way). May Hermes draft place offers (recommend no: AI-004, #1779)?
+
+- Night 11 (5 Dec 2026, light pass): staff-side go-live moved to Mon 14 Dec (training Thu 10 Dec, #1193); deck rev 11 updates 5 slides. New CHILD-REG-IE-WATCH-002 in #1850 (services to publish admissions policies, DCDE action plan) wired into #1926. #1926 date and testid nits fixed; #1925 testid nits fixed. IE-WATCH-001 still unpublished. Next free: IE-WATCH-003. Child issue bodies still say "go-live Mon 7 Dec" in their post-go-live line: harmless, fix when next touched.
+- Night 11 open: may #1926 be contracted without reading Hulupeep/tabstax#1509 (Colm: add repo access or say ignore it)?
