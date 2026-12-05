@@ -105,6 +105,10 @@ A short answer is read as you type, so the playback and **Confirm** appear strai
 
 A line that names someone in the file or holds a figure other than 0 is not read as "nobody". **Example.** "None except Mary Murphy, 2 days" is not read as nobody, because it names Mary Murphy and holds a figure.
 
+### The export shows no allowance for someone
+
+If a person's allowance cell in the export is empty, or holds only spaces, the review says the figure is not in the export and gives you a box to type it. Only a written 0 counts as an allowance of 0.
+
 ### The export has no carry-over. Where does it come from?
 
 From you. Timetastic's export holds the organisation's carry-over cap, not what each person carried. List each person who carries leave over on the rules sheet.

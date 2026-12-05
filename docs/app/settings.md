@@ -140,6 +140,14 @@ Times are your organisation's local time. A message goes out within 15 minutes o
 
 **Example.** You tick Weekly, Sunday, 18:00. On Sunday at about 6pm Aoife gets "Mon: Toddlers 08:00–17:00, Tue: off, Wed: Annual Leave ...". Mary Murphy hasn't linked Telegram, so she gets nothing until she does.
 
+## Operating Hours
+
+### Special dates
+
+Public holidays, one-off closures and days with altered hours. Press **Add Date**, pick the date, choose **Public Holiday**, **Closure** or **Altered Hours**, give it a name, and add it. The list shows every date from 1 January this year on, so a closure for next January stays listed after you add it.
+
+Each date can have one special date. If you add a date that already has one, you are told, for example, "2 January 2027 already has a special date. Remove it from the list first, or pick another date." Only managers and admins can add them.
+
 ## Scheduler
 
 ### Close week

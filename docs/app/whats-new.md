@@ -10,6 +10,19 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 5 December 2026
+
+- **Night shifts:** a shift can now end the next morning, for example 20:00 to 08:00. It counts as 12 hours on Payroll, the staff app and the export, and the next-morning clock-out is matched to it. Before, it could not be saved. [Roster]({{ site.baseurl }}/docs/app/roster/#night-shifts)
+- **Leave types, Only a manager can cancel:** tick it for leave you book for everyone, like a closure day. Staff can see it but can't cancel it, on the web or Telegram. [Leave Types]({{ site.baseurl }}/docs/app/leave-types/#only-a-manager-can-cancel)
+- **Staff app, cancelling a pending request:** **Cancel Request** now works and says **Request cancelled**, so you can book the same dates again. Before, the request stayed and blocked the dates. [Staff App]({{ site.baseurl }}/docs/app/staff-app/#leave)
+- **Staff app, Team:** shows only when **Staff can see who is off** is on, is called **Who's working**, and says why when it is empty or can't load. [Staff App]({{ site.baseurl }}/docs/app/staff-app/#team)
+- **Staff app:** the name at the bottom of the sidebar is the name on your staff record, not your Google name.
+- **Special dates:** a closure added for next year stays on the list after you save it, and a refused date says why, for example that the date already has one. [Settings]({{ site.baseurl }}/docs/app/settings/#special-dates)
+- **Booking leave across the October clock change:** a booking such as 19 to 30 October now counts 12 days, not 13.
+- **Timetastic import:** an allowance cell that holds only spaces is read as empty, so the review asks you for the figure instead of showing 0. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#the-export-shows-no-allowance-for-someone)
+- **Staff import (CSV):** a file that is refused, for example one already imported, now says "This file was not imported" and why. Before, it said "Completed with Errors" with no reason.
+- **Demo:** the leave card counts each person in a room once, the roster shows demo contract hours, and the pages are all in English.
+
 ## 4 December 2026
 
 - **Sick leave and other no-approval types:** a leave type with **Requires approval** off is booked as soon as it is asked for and goes on the rota. Managers still see it at the top of Leave Requests under **Booked automatically**, with the shift it emptied and **Got it**. Telegram says **Booked**. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#leave-that-books-itself)
@@ -52,8 +65,6 @@ These are built and waiting to go live. They are described here so you know what
 - **Payroll:** once the manager closes the week again after a change, step 1 goes green. Before, it stayed red for good.
 - **Payroll:** with gross pay off, the Total Gross Pay card reads **Not worked out**. Before, it said "No pay rates set" even when rates were set.
 - **Help panel on Payroll:** the side Help panel says which of the four steps you are on and what to press next, and answers "Is a line wrong?" and "Why is Download greyed out?".
-- **Staff app, Team:** follows **Staff can see who is off** and says why it is empty.
-- **Demo:** Irish language labels switched off.
 
 ## 1 December 2026
 
