@@ -68,6 +68,10 @@ A type that other types come out of keeps its own balance. When someone books it
 
 **Who can book it** is **Everyone**, **Managers and admins** or **Admins only**. Others can't pick it in the app, in the staff app or on Telegram. An admin can still book it for anyone.
 
+## Only a manager can cancel
+
+Tick **Only a manager can cancel** for leave you book for everyone, like a closure day. Staff still see it, but they can't cancel it in the app, the staff app or on Telegram. If they try, they are told, for example, "That Service Closure can only be cancelled by a manager. Ask Mary Murphy to cancel it in Timebreez." Admins and managers can still cancel it. It is off for every type until you tick it.
+
 ## Can be booked on locked dates
 
 When managers lock dates on the [Wallchart]({{ site.baseurl }}/docs/app/wallchart/#lock-dates), staff can't book leave on them. Tick **Can be booked on locked dates** on a type for leave nobody can plan, like sick leave: staff can still book that type on locked days. Every other check still applies. It is off for every type until you tick it.
