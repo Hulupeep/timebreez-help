@@ -258,3 +258,9 @@ Read first each night. Body of truth for specs is GitHub; this file tracks groom
 
 - Night 12 (6 Dec 2026, light pass): no pack value change. New CHILD-REG-IE-WATCH-003 in #1850 (DCDE consultation covers 2016 ELC regs + workforce rules, closed Oct 2025, no draft). Tusla newest notice still CSR-RN14.3; IE-WATCH-001 still unpublished. Deck unchanged (rev 11): nothing changed that alters the pitch. No Colm answers since night 11. Next free: IE-WATCH-004.
 - 6 Dec 2026 (Colm reply): #1926 promoted to spec:contracted. Hermes never drafts place offers; tabstax#1509 dropped.
+
+## PRIORITY UNTIL THU 10 DEC 2026: SSST walk-through (Colm, 6 Dec)
+Colm is at SSST Thu 10 Dec (training 12:30). SSST will likely adopt the child side once the staff side works; Colm wants the child side validated with Sandra, Mella and Pam BEFORE build ("better plan than for Timebreez"). Nightly job stays nightly.
+- Walk-through deck (validation, not the pitch): https://claude.ai/artifact/N1AcBdo1aHUbfyhwAXNex9 — 16 slides, 13 day-in-the-life moments, each a mockup screenshot + "we need your answer" questions. Feedback sheet: /mnt/project-files/child-side/thursday-10-dec/feedback-sheet.md
+- Nights 13-15 (7-9 Dec): refine THIS deck first (clearer screenshots of the key state, plain words, no question SSST already answered: check #1193 and sandra-mella-preanswers), consider moments not yet in it (absence reported by a parent #1458/#1578, emergency roll call #1464, late pick-up #1462, allergy briefing #1925), keep the feedback sheet in step. Pitch deck VxYydcbQJaxs4hoBt6PPGD second.
+- Build wave 0 (feedback-independent) proposed to Colm 6 Dec: #1507, #1508, #1509, #1511, #1504; then ratio core #1502, #1461, #1471 engine. Nothing child-side merges to main before staff go-live 14 Dec (main auto-applies migrations to live).
