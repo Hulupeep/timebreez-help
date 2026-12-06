@@ -227,7 +227,7 @@ Read first each night. Body of truth for specs is GitHub; this file tracks groom
 | #1794 | CHILD-ARCH (part 6): ADR-027..030, D-123..D-130, SEC-12..28 | doc | 2026-12-02 | - | - |
 | #1796 | CHILD-DIET-005d: emergency dose with no valid consent, later countersignature, centre stock medicine | spec:thin | 2026-11-29 | - | reviewer: Tusla acceptance of no-consent label and late countersign |
 | #1797 | CHILD-REG (part 6): IE emergency medication, care duties, 2026/27 funding re-check | doc | 2026-11-29 | - | - |
-| #1850 | CHILD-REG (part 7): IE watch items and night-8..11 source re-checks, IE-WATCH-002 | doc | 2026-12-05 | - | - |
+| #1850 | CHILD-REG (part 7): IE watch items and night-8..12 source re-checks, IE-WATCH-003 | doc | 2026-12-06 | - | - |
 | #1925 | CHILD-DIET-007: Safety briefing for a serious allergy or care plan, acknowledged by the staff responsible now, escalated by centre setting (no AI) | spec:contracted | 2026-12-05 | https://claude.ai/artifact/Sg2rspoTSGbJQXCXaR1z9U | - |
 | #1926 | CHILD-PLACE-001: Confirmed vacancy to one approved place offer, centre's own waitlist rules, expiry, one live offer per slot | spec:thin | 2026-12-05 | https://claude.ai/artifact/QunkQ7Vd9uuHbLvU8k6vbx | only blocker: reconcile with Hulupeep/tabstax#1509 (outside run access); SSST waitlist order + retention are centre settings that refuse real use until set; Hermes builds as no |
 
@@ -255,3 +255,5 @@ Read first each night. Body of truth for specs is GitHub; this file tracks groom
 
 - Night 11 (5 Dec 2026, light pass): staff-side go-live moved to Mon 14 Dec (training Thu 10 Dec, #1193); deck rev 11 updates 5 slides. New CHILD-REG-IE-WATCH-002 in #1850 (services to publish admissions policies, DCDE action plan) wired into #1926. #1926 date and testid nits fixed; #1925 testid nits fixed. IE-WATCH-001 still unpublished. Next free: IE-WATCH-003. Child issue bodies still say "go-live Mon 7 Dec" in their post-go-live line: harmless, fix when next touched.
 - Night 11 open: may #1926 be contracted without reading Hulupeep/tabstax#1509 (Colm: add repo access or say ignore it)?
+
+- Night 12 (6 Dec 2026, light pass): no pack value change. New CHILD-REG-IE-WATCH-003 in #1850 (DCDE consultation covers 2016 ELC regs + workforce rules, closed Oct 2025, no draft). Tusla newest notice still CSR-RN14.3; IE-WATCH-001 still unpublished. Deck unchanged (rev 11): nothing changed that alters the pitch. No Colm answers since night 11. Next free: IE-WATCH-004.
