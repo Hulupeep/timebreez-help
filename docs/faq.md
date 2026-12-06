@@ -323,7 +323,7 @@ Yes. Go to **Settings > Users** to add additional admin users with different per
 
 ### How does billing work?
 
-Timebreez is billed monthly or annually based on your centre size. Contact your account representative for specific pricing.
+Timebreez is billed monthly or yearly. Current prices are on the [pricing page](https://www.timebreez.com/pricing). Your own plan, and how to change it, is on [Billing]({{ site.baseurl }}/docs/app/billing/).
 
 ### How do I get an invoice?
 
