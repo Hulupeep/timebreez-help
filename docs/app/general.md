@@ -84,3 +84,7 @@ From the staff app you can switch straight back to Helen, so you can approve wha
 The demo uses Irish leave types: Annual Leave (20 days each), Sick Leave (statutory sick pay, up to 5 days), Maternity, Paternity, Parent's, Force Majeure, Domestic Violence, Carer's and Medical Care leave. Everyone has an hourly rate, so the payroll steps run to the end. The demo resets every day, and the payroll week is made ready again for the next visitor.
 
 **Example.** You do payroll. Pick **Mary Quinn, Payroll**. The card says "You are Mary Quinn, responsible for payroll at Sunshine". Press **Go there**, read down the hours, press **Download pay file (CSV)**, then **Mark done: imported and paid**. The card ticks each step and ends with "That is the weekly payroll job".
+
+## Page not found
+
+A link to a page that doesn't exist, for example a mistyped address, opens **Page not found**. It says nothing lives at that address and that the link may be mistyped or the page may have moved. **Go to the homepage** takes you to the start, or to your own home screen if you're signed in. The page shows no account information.

@@ -10,6 +10,19 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 6 December 2026
+
+New help pages for screens that had none:
+
+- **Leave check:** what the red and amber flags mean, ticking leaves, and the daily reminder. [Leave check]({{ site.baseurl }}/docs/app/leave-check/)
+- **Open next leave year:** copying allowances into next year and confirming them. [Open next leave year]({{ site.baseurl }}/docs/app/leave-years/)
+- **Attendance:** the Today at the door board, the clock log and Who's In. [Attendance]({{ site.baseurl }}/docs/app/attendance/)
+- **Paxton Setup:** readers, matching Net2 people, badge cards and the connector. [Paxton Setup]({{ site.baseurl }}/docs/app/paxton-discovery/)
+- **Staff cost:** where the week's rota may cost more than it needs to. [Staff cost]({{ site.baseurl }}/docs/app/staff-cost/)
+- **Audit Trail:** the timeline of door swipes, presence changes and escalations. [Audit Trail]({{ site.baseurl }}/docs/app/audit-trail/)
+- **Import Staff (CSV):** adding many staff from a file. [Import Staff]({{ site.baseurl }}/docs/app/import-staff/)
+- **Signing in and joining:** invites, sign-in links and codes, and what each error means. [Signing in]({{ site.baseurl }}/docs/app/signing-in/)
+
 ## 5 December 2026
 
 - **Night shifts:** a shift can now end the next morning, for example 20:00 to 08:00. It counts as 12 hours on Payroll, the staff app and the export, and the next-morning clock-out is matched to it. Before, it could not be saved. [Roster]({{ site.baseurl }}/docs/app/roster/#night-shifts)
