@@ -52,13 +52,15 @@ Every figure comes from Timebreez itself, the same as your manager sees.
 
 Leave types that don't come out of an allowance (for example Sick Leave or Unpaid Leave) get no card. They are listed once under **Other leave you can book**. That list also names types that come out of another allowance, and any allowance you should have but that has nothing on file yet: ask your manager about those.
 
-Once next year is open, a line under the card shows next year's balance, for example "2027: 20 days left (carry-over added at year end)". Leave you book in next year comes off that, not this year's balance. You can cancel a pending request with **Cancel Request**, and its hours come off "awaiting approval" on the card straight away. Cancelling leave that is already approved puts the time back on your balance: "Approved leave cancelled — balance credited back".
+Once next year is open, a line under the card shows next year's balance, for example "2027: 20 days left (carry-over added at year end)". Leave you book in next year comes off that, not this year's balance. You can cancel a pending request with **Cancel Request**: it says **Request cancelled**, and you can book the same dates again straight away. Its hours come off "awaiting approval" on the card straight away. Cancelling leave that is already approved puts the time back on your balance: "Approved leave cancelled — balance credited back". If a cancel is refused, for example on a closure day only a manager can cancel, the page shows the reason.
 
 Prefer your phone's chat app? [Link Telegram]({{ site.baseurl }}/docs/app/my-settings/) and send `/off` with a date.
 
 ## Team
 
-Who is on each day, room by room. Use the arrows or pick a date.
+**Who's working**: colleagues on the rota for the day, room by room, with start and finish times. Use the arrows to change day.
+
+Team only shows when your manager has turned on **Staff can see who is off**. If they haven't, the page says "Your manager has not switched this on" and offers **See my shifts**. If nobody is on the rota that day, it says so; the rota may not be published yet. If the list can't load, it says that, with **Try again**, instead of showing an empty day.
 
 ## Settings
 

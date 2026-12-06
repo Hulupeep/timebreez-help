@@ -62,6 +62,7 @@ The bot only offers a cancel that Timebreez will accept. When it can't, it says 
 | Not decided yet, dates already passed | Withdraw it. The bot says "Nothing has come off your allowance for it, so you can withdraw it." |
 | Approved, ends after today | Cancel it |
 | Approved, ends today or already ended | Only a manager can change it. The bot says, for example, "Ask Mary Murphy to cancel it in Timebreez." |
+| A type set to **Only a manager can cancel**, such as a closure day | Only a manager can cancel it. The bot names who to ask. |
 | Already cancelled, or declined | Nothing to cancel |
 
 "Today" is your organisation's own day, not the server's.

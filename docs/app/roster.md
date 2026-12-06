@@ -38,6 +38,10 @@ Move between weeks with the arrows. On any other week, **Back to this week** tak
 
 There is no Publish button. A shift shows in the person's [My Schedule]({{ site.baseurl }}/docs/app/my-schedule/) as soon as you create it. When the week is over and the roster matches what really happened, [close the week](#close-the-week).
 
+### Night shifts
+
+A shift can run past midnight. Set an end time earlier than the start, for example 20:00 to 08:00, and the card says "Ends the next day. 12h shift." It counts as 12 hours on Payroll, the staff app, the Excel export and hours earned. The next-morning clock-out is matched to it, so it isn't shown as a missing clock-out. A start and end at the same time is refused: "Start and end times are the same. Change one of them."
+
 **Autofill** shows how many gaps the week has. Pressing it opens a preview of proposed assignments for understaffed rooms; nothing changes until you apply them.
 
 ```mermaid
