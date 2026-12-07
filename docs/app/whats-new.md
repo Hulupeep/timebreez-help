@@ -10,6 +10,11 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 7 December 2026
+
+- **Help button:** on Leave check, Open next leave year, Attendance, Staff cost, Import Staff, Audit Trail and Paxton Setup, Help now opens that screen's own page on this site, not the general help. [Leave check]({{ site.baseurl }}/docs/app/leave-check/)
+- **Audit Trail, in-app help:** no longer says you can export the timeline or that it shows cover breaches and manual overrides, because it doesn't. [Audit Trail]({{ site.baseurl }}/docs/app/audit-trail/)
+
 ## 6 December 2026
 
 New help pages for screens that had none:
