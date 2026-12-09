@@ -10,6 +10,13 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 9 December 2026
+
+- **Childcare module:** a new **Childcare** setting switches the child side on or off for your organisation, with a reason. Children, Headcount, the Kiosk and the red ratio banner now show only when it is on. [Settings]({{ site.baseurl }}/docs/app/settings/#childcare)
+- **Country rules for childcare:** with the module on, admins pick which country's rules (policy pack) the child checks use and from what date. Until then, ratio checks say "no pack" instead of a verdict. [Settings]({{ site.baseurl }}/docs/app/settings/#childcare)
+- **Room tablets:** managers can enrol a shared tablet for a room with a one-time code, and switch it off or report it lost in one tap. [Room tablets]({{ site.baseurl }}/docs/app/settings/#room-tablets)
+- **Room tablet PIN:** a new tab in My Settings where staff set the 6-digit PIN they use on room tablets. [My Settings]({{ site.baseurl }}/docs/app/my-settings/#room-tablet-pin)
+
 ## 7 December 2026
 
 - **Help button:** on Leave check, Open next leave year, Attendance, Staff cost, Import Staff, Audit Trail and Paxton Setup, Help now opens that screen's own page on this site, not the general help. [Leave check]({{ site.baseurl }}/docs/app/leave-check/)

@@ -18,7 +18,7 @@ On a computer, the settings are listed in a column on the left, grouped by the j
 | **Pay** | Pay Rules |
 | **Rota and rooms** | Rooms, Operating Hours, Scheduler, Staffing Rules, Programs (only when you have more than one), Attendance |
 | **Staff and messages** | Credentials, Messaging, Org Notifications |
-| **How Timebreez looks** | Vocabulary, Navigation, Features, Simple Mode |
+| **How Timebreez looks** | Vocabulary, Navigation, Features, Childcare, Simple Mode |
 | **My settings** | My Notifications, Calendar |
 
 Managers and admins see every group. Staff see only **My settings**. Rooms is named the way your organisation calls them, for example **Rooms**.
@@ -166,3 +166,26 @@ Admins choose which parts of the app appear in the menu. **Leave Management** is
 | **Insights (analytics, staff care)** | Analytics, Staff Care |
 
 Live floor and Insights are on for every organisation until an admin switches them off. Switching a feature off removes it from the menu, and its screens say "This screen is switched off for your organisation". Nothing is deleted. Switch it back on here and everything is as it was.
+
+## Childcare
+
+**Childcare** switches the child side of Timebreez on or off for your organisation: the **Children** and **Headcount** menu items, the **Kiosk**, the red ratio banner on the Dashboard and Control Desk, and the **Room tablet PIN** tab in My Settings. A business that doesn't run childcare never sees them.
+
+The card shows **Childcare module: on** or **off**, and why: **Default from business type: childcare** (on by default when your business type is childcare), or **Set by an admin** with the reason they gave. If your business type is childcare but the module is off, it asks **turn on the childcare module?**
+
+Only admins can switch it. Press **Switch on** or **Switch off**, type why (for example "staff crèche opens"), and press it again to confirm. Switching off hides the child screens; no child record is deleted. Anyone else sees **Ask an admin to turn on the childcare module.**, and a child screen opened while the module is off says **Childcare module is off for this organisation**.
+
+When the module is on, three more cards appear:
+
+- **Country rules (policy pack):** which country's rules Timebreez uses for ratios and other child checks, with its version and the date it applies from. Until one is chosen it says **No child policy pack selected**, and ratio checks show "no pack" rather than a verdict. An admin picks one under **Use a pack**, sets **Applies from** and presses **Select pack**. The Irish pack is marked **Rules sourced, not yet reviewed by a named reviewer**. Any stricter house rule your centre has, for example 1 adult to 4 toddlers where the pack says 1 to 5, is listed with who approved it and why. A rule looser than the pack is refused.
+- **Room tablets:** shared tablets for a room. They hold no one's login; staff confirm each action with their own [room tablet PIN]({{ site.baseurl }}/docs/app/my-settings/#room-tablet-pin). See below.
+- **Centre settings:** your centre's own timings, each marked **centre setting** (not regulation), such as **Flag a child as not arrived after** and **Lock quick PIN after wrong tries**.
+
+### Room tablets
+
+To add one, under **Enrol a tablet** choose what it is (**Room tablet**, **Parent kiosk**, **Reception** or **Kitchen**), the room, and a name such as "Toddlers tablet", then press **Get an enrolment code**. You get a 10-character code that works once, and the card says until when. On the tablet, open `/child-device/enrol` (no login needed), type the code under **Set up this tablet**, and it is tied to that room.
+
+Each tablet shows **Active**, **Revoked** or **Reported lost**, and when it was last seen. If a tablet goes missing, press **Report lost**, type a reason (for example "left on the bus") and press **Report lost and switch off**. **Revoke** switches off a tablet you no longer use. If a switched-off tablet calls in later, the card says so, that nothing was stored, and whether it has wiped itself, and offers **Reset … PIN** for each person who used it.
+
+For now a tablet can be enrolled and switched off. Recording check-ins from a room tablet comes in a later update.
+

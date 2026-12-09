@@ -10,7 +10,7 @@ permalink: /docs/app/my-settings/
 
 **Who uses it:** everyone. In the menu: **My Settings**.
 
-My Settings has three tabs: **Notifications**, **Calendar** and **Messaging**. **Messaging** lists the messaging apps your organisation uses (an admin chooses them in [Settings, Messaging]({{ site.baseurl }}/docs/app/settings/#messaging)). On **Notifications**, the column for Telegram is called **Messaging app**.
+My Settings has three tabs: **Notifications**, **Calendar** and **Messaging**, plus **Room tablet PIN** where your organisation has the childcare module on. **Messaging** lists the messaging apps your organisation uses (an admin chooses them in [Settings, Messaging]({{ site.baseurl }}/docs/app/settings/#messaging)). On **Notifications**, the column for Telegram is called **Messaging app**.
 
 ## Link Telegram
 
@@ -109,3 +109,10 @@ Admins and managers also get an email for each new request, unless they switched
 ## Calendar
 
 The **Calendar** tab gives you a feed address. Add it to Google Calendar, Outlook or Apple Calendar and your shifts and approved leave appear there automatically.
+
+## Room tablet PIN
+
+Only where your organisation has the [childcare module]({{ site.baseurl }}/docs/app/settings/#childcare) on. Shared room tablets hold no one's login, so you confirm what you do on one with your own 6-digit PIN. It is not your login password.
+
+Type 6 digits and save. Obvious ones such as 111111 or 123456 are refused. Once set, the tab says **Your PIN is set. You can change it here.** Too many wrong tries locks it (your centre sets how many); a manager can reset it.
+
