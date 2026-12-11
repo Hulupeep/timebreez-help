@@ -18,7 +18,7 @@ Shows your shift today, or "No shift scheduled today", your leave balance, and q
 
 ## Schedule
 
-Your shifts for the week. Use the arrows to go to the previous or next week, or press **This Week**.
+Your shifts for the week. Use the arrows to go to the previous or next week, or press **This Week**. **Add** on a shift downloads it as a calendar file you can open in your phone's calendar.
 
 ## Leave
 

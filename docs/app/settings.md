@@ -165,4 +165,16 @@ Admins choose which parts of the app appear in the menu. **Leave Management** is
 | **Live floor (rooms, check-in, attendance)** | Control Desk, Headcount, Reality Panel, Compliance, Children, Attendance, Ops Inbox, and the reconciliation screens |
 | **Insights (analytics, staff care)** | Analytics, Staff Care |
 
+**Children** and **Headcount** also need the childcare module on (see [Childcare](#childcare)).
+
 Live floor and Insights are on for every organisation until an admin switches them off. Switching a feature off removes it from the menu, and its screens say "This screen is switched off for your organisation". Nothing is deleted. Switch it back on here and everything is as it was.
+
+## Childcare
+
+**Childcare module: on** or **off**. It decides whether the child screens, such as **Children** and **Headcount**, are in the menu. The line under it says where the setting came from: the default for your business type, or the admin who set it and why. To change it, press **Switch on** or **Switch off**, type why, and confirm.
+
+When it is on, three more parts show:
+
+- **Country rules (policy pack):** the country rules your ratios are checked against. Pick one under **Use a pack**, choose the date it applies from, and press **Select pack**. It says whether a named reviewer has checked the rules, and lists any house rule that is stricter than the pack, with who approved it and why. With no pack, ratio checks show "no pack".
+- **Room tablets:** shared tablets for a room, or a parent kiosk. A tablet holds nobody's login; staff confirm each action with their [room tablet PIN]({{ site.baseurl }}/docs/app/my-settings/#room-tablet-pin). To add one, choose its use and room and press **Get an enrolment code**. The code works once, for a set number of minutes. On the tablet, open `/child-device/enrol`, type the code and press **Enrol**. If a tablet is lost, press **Report lost**, or **Revoke** to switch it off, and give a reason. If a switched-off tablet tries to sync, nothing is stored and you are shown whose PINs to reset.
+- **Centre settings:** for example how long a tablet check-in has to be confirmed, when a child counts as not arrived, and how many wrong PIN tries lock it.

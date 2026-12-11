@@ -17,6 +17,8 @@ Your manager invites you from [Employees]({{ site.baseurl }}/docs/app/employees/
 - **Continue with Google** if the invited address is a Google account.
 - Or type the email your manager invited and press **Send me a sign-in link**. Open the email that arrives. It brings you back to finish joining. It can take a few minutes, so look in Spam or Promotions too. **Send the link again** sends a new one. Always use the newest email, because older links stop working.
 
+After you join, Timebreez opens your team's staff home, even if you also run a workspace of your own.
+
 If you're already signed in on that phone or computer, the page says who the invite is for and who you are signed in as. Only press **Join with this account?** if the invite was sent to your address. Otherwise press **Use a different account**.
 
 ### When an invite won't work
@@ -24,7 +26,7 @@ If you're already signed in on that phone or computer, the page says who the inv
 | Message | What to do |
 |---|---|
 | This invite link does not work any more: it has expired, been used, or been revoked. | Ask your manager for a new invite. |
-| That is not the email address this invite was sent to. | Use the address your manager invited, or ask them to send the invite to the address you use. |
+| That is not the email address this invite was sent to. | Sign in with the address your manager invited. If the invite has the wrong address, ask your manager to correct the email on your staff record and send you a fresh invite. |
 | … is already joined to this organisation as Mary Murphy, not as the person this invite is for. | You are signed in as someone else. Press **Use a different account** and sign in with the invited email. |
 | The person this invite is for has already joined Timebreez with a different account. | Sign in with that account, or ask your manager to check the staff list. |
 | … has not been confirmed yet. | Press **Use a different account**, sign in with the emailed link, then open the invite again. |

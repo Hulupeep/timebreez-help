@@ -109,3 +109,9 @@ Admins and managers also get an email for each new request, unless they switched
 ## Calendar
 
 The **Calendar** tab gives you a feed address. Add it to Google Calendar, Outlook or Apple Calendar and your shifts and approved leave appear there automatically.
+
+## Room tablet PIN
+
+This tab shows only when your organisation has the childcare module on (see [Settings, Childcare]({{ site.baseurl }}/docs/app/settings/#childcare)).
+
+Set a 6-digit PIN and press **Save PIN**. It can't be 111111 or 123456. It only confirms what you do on a shared room tablet, such as a check-in. It is not your login. If a manager reset your PIN, the tab says so and why, and you set a new one here.

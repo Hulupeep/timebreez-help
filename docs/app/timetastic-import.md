@@ -174,6 +174,10 @@ Yes. A date in the file such as `2024-06-10 00:00:00` is read as the day written
 
 Check it. A re-upload can default to Live organization. For practice batches choose **Existing rehearsal** and pick the rehearsal you made for your first batch.
 
+### The Scheduler is empty after a practice import. Where did my roster go?
+
+Nowhere. The practice import switched you into the practice copy, which has the same name but none of your live rooms or roster. While you are in it, every page shows a yellow bar: **You are in a practice copy of …**. Press **Switch to …** on that bar to go back to your live organisation. If there is no button, choose your live organisation from the organisation list.
+
 ## Tips
 
 - Practise on a rehearsal until a batch reaches sign-off with every row explained, then do the same on the live organisation.
