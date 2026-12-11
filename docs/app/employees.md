@@ -105,12 +105,24 @@ The link opens **Join your team on Timebreez**.
 | Message they may see | What to do |
 |---|---|
 | This invite link does not work any more | It expired, was used or was revoked. Send a new invite |
-| That is not the email address this invite was sent to | They enter the address you invited, or you send a new invite |
+| That is not the email address this invite was sent to | They enter the address you invited. If the invite has the wrong address, fix it as below |
 | ... is already a member of this organisation | They are signed in with an account that is already in. **Open your dashboard**, or **Use a different account** and sign in with the invited email |
 | ... is already joined to this organisation as Mary Murphy, not as the person this invite is for | That login is on another person's staff record. The invite stays pending until the invited person joins with their own account. **Join** is hidden, because it would fail the same way |
 | This invite was sent to ..., but that login is already attached to ...'s staff record | One login can only be on one staff record, so a new invite gives the same message. An admin disconnects the login from the wrong record (see [The login on a record](#the-login-on-a-record)), then the person opens the link again |
 | ... has not been confirmed yet | They press **Use a different account**, sign in with the emailed sign-in link, then open the invite again |
 | The person this invite is for has already joined Timebreez with a different account | They sign in with that account, or you check the staff list |
+
+### The invite has the wrong email address
+
+The page tells the person to ask you to correct the email on their staff record and send a fresh invite. Do it in the workplace that sent the invite, because someone can have a record in more than one workplace.
+
+1. Ask them which inbox they use.
+2. In **Pending Invitations**, revoke any active invite for them.
+3. Find their existing record, press **Edit**, correct **Email**, and press **Update Employee**. Using the existing record keeps their roster and leave history together.
+4. Press **Invite Employee**, enter the corrected address and their name, and create the invite. If that address is already used by someone else in your workplace, check with your admin first.
+5. Press **Copy link** and send it privately to that inbox. They open it and sign in with the same address.
+
+Once they join, Timebreez opens your workplace for them as staff. It no longer sets up an empty workplace of their own on the way.
 
 ## A person's page
 

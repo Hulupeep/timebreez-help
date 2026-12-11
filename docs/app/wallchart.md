@@ -20,6 +20,8 @@ The wall shows a **month** by default. Press **2 weeks** or **Week** to see less
 
 Bank holidays show on the wall and in each person's year. The wall has no Share button; to send the rota, use **Share** on the [Roster]({{ site.baseurl }}/docs/app/roster/#share-the-week).
 
+Above the wall, a line counts the people shown and the leave requests in the period. When you filter by room, both counts are for that room's people only.
+
 ## Book leave from the wall
 
 Click an empty day, or drag across several days, to book leave for those dates. The booking form opens with the dates filled in.
