@@ -10,6 +10,18 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 11 December 2026
+
+- **Practice copy warning:** after a Timetastic practice import, every page shows a yellow bar saying you are in a practice copy, with a **Switch to …** button back to your live organisation. Before, the Scheduler just looked empty. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/)
+- **Joining from an invite:** you now land on your team's staff home after joining, even if you also run a workspace of your own. If the invite has the wrong email, the page tells you to ask your manager to fix the email on your staff record and send a fresh invite. [Signing in]({{ site.baseurl }}/docs/app/signing-in/)
+- **Scheduler:** a shift you move, add or cancel shows in its new place straight away, in By Staff too, without refreshing the page. [Roster]({{ site.baseurl }}/docs/app/roster/)
+- **Staff Availability:** cancelled shifts no longer count towards someone's hours, so people on approved leave don't look full. [Roster]({{ site.baseurl }}/docs/app/roster/#availability)
+- **Request leave, This Friday:** on a Friday it now means today, not next week's Friday.
+- **Staff app, Add on a shift:** the calendar file it downloads now opens correctly in calendar apps. [Staff App]({{ site.baseurl }}/docs/app/staff-app/#schedule)
+- **Staff cost:** a night shift that ends the next morning now counts its hours. Before, it counted as 0. [Staff cost]({{ site.baseurl }}/docs/app/staff-cost/)
+- **Wallchart:** the leave count at the top follows the room filter and counts only people shown on the wall.
+- **Childcare module:** a new **Childcare** tab in Settings switches the child screens on or off, picks the country rules for ratios, and enrols shared room tablets. Staff set a **Room tablet PIN** in My Settings. [Settings]({{ site.baseurl }}/docs/app/settings/#childcare)
+
 ## 7 December 2026
 
 - **Help button:** on Leave check, Open next leave year, Attendance, Staff cost, Import Staff, Audit Trail and Paxton Setup, Help now opens that screen's own page on this site, not the general help. [Leave check]({{ site.baseurl }}/docs/app/leave-check/)

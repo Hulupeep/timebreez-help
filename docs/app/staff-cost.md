@@ -16,6 +16,8 @@ For one week of the rota, it shows how much rostered time may cost money you don
 
 **Why it exists:** wages are the biggest cost in a crèche or a café. Most extra cost hides in three places: more cover than the breaks need, more adults in a room than the ratio needs, and people paid past their contract. This page puts a figure on each one, so you can decide whether to change the rota.
 
+A night shift that ends the next morning, such as 20:00 to 08:00, counts as 12 hours on the day it starts.
+
 It is advice only. Nothing here changes the rota or pay.
 
 ## Reading the page

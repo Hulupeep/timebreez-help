@@ -170,7 +170,7 @@ Approving or cancelling leave now shows on the roster straight away, without rel
 
 ## Availability
 
-The **Staff Availability** panel lists who is free. Search by name, or press **Show Available Only**. Click a name to see that person's week.
+The **Staff Availability** panel lists who is free. Search by name, or press **Show Available Only**. Click a name to see that person's week. A cancelled shift does not count towards anyone's hours, so someone whose leave was approved (which cancels their shifts) no longer looks full.
 
 Each card shows **FT** or **PT**, worked out from the person's contracted hours against your full-time day in [Settings]({{ site.baseurl }}/docs/app/settings/#leave-calculation-rules) times 5. If Timebreez doesn't know, it shows **?**, never a guess. A QQI badge shows only when a qualification is recorded.
 
