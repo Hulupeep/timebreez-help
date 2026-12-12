@@ -9,7 +9,7 @@ the MCP product_help tool and the Teams bot. Guides come from _data/guides.yml;
 sections are every h2 of every page under /docs/app/. Built on each deploy, so
 it can never be older than the pages themselves.
 {%- endcomment -%}
-{%- assign docs = site.url | append: site.baseurl | append: '/docs/app' -%}
+{%- assign docs = site.public_base_url | append: '/docs/app' -%}
 {%- assign tag = '{{ site.baseurl }}' -%}
 {
   "version": 1,
@@ -72,7 +72,7 @@ it can never be older than the pages themselves.
       "topic": {{ topic | jsonify }},
       "title": {{ p.title | jsonify }},
       "heading": {{ heading | strip_html | strip | jsonify }},
-      "url": {{ site.url | append: site.baseurl | append: p.url | append: '#' | append: anchor | jsonify }},
+      "url": {{ site.public_base_url | append: p.url | append: '#' | append: anchor | jsonify }},
       "text": {{ text | jsonify }}
     }
   {%- endfor -%}

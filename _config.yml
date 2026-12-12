@@ -6,6 +6,10 @@ description: Staff scheduling and leave management made simple
 url: https://help.timebreez.com
 baseurl: ""
 
+# Where the site is actually served today. The app, MCP and Teams link here
+# (same as HELP_SITE_BASE_URL in the app). Used by help-index.json and llms.txt.
+public_base_url: https://hulupeep.github.io/timebreez-help
+
 # Theme configuration
 theme: just-the-docs
 color_scheme: timebreez
