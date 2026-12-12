@@ -79,7 +79,22 @@ For anything urgent on the day, such as a late pick-up or your child being unwel
 
 ## Bills
 
-**Bills** shows the bills your centre has issued to you, and what any subsidy covered, once your centre bills through Timebreez. Bills from before your centre moved to Timebreez are not shown here; ask the office for those.
+**Bills** shows the bills your centre has issued to you, once your centre bills through Timebreez. Tap a bill to see each line and what any subsidy covered. A bill shows what is still to pay, or **Paid**.
+
+If your centre takes payment online, an open bill has a *Pay (amount) now* button. It opens a secure payment page; afterwards you see "Thank you. Payment ... is on its way". A direct debit can take a few days to show as paid.
+
+Bills from before your centre moved to Timebreez are not shown here; ask the office for those.
+
+## Put it on your home screen
+
+It works like an app if you add it to your phone's home screen:
+
+- **iPhone (Safari):** open timebreez.com/portal, tap the Share button, then *Add to Home Screen*.
+- **Android (Chrome):** open timebreez.com/portal, tap the three-dot menu, then *Add to Home screen*.
+
+## Help and the welcome card
+
+The first time you sign in, a short welcome shows five things you can do. **Help** is at the bottom of the screen: tell it what you are trying to do and it shows the steps. If it can't help, it offers to message your child's room.
 
 ## Two parents, or separated families
 
