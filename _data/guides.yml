@@ -327,3 +327,77 @@
   appPath: /portal
   articlePath: /parent-app/#sign-a-form-or-answer-consents
   updatedAt: '2026-12-12'
+- id: parent-read-notice
+  title: Read a notice from the centre
+  phrases:
+  - notice
+  - closure
+  - centre closed
+  - announcement
+  - confirm I've seen
+  roles:
+  - parent
+  access: A signed-in parent or guardian.
+  steps:
+  - Select **Notices** at the bottom of the screen. A number means something unread.
+  - Open the notice. One marked **Urgent** is time-sensitive.
+  - If it asks you to, select **Confirm I've seen this** so the centre knows it reached you.
+  appPath: /portal/notices
+  articlePath: /parent-app/#notices
+  updatedAt: '2026-12-12'
+- id: parent-message-room
+  title: Message my child's room
+  phrases:
+  - message the room
+  - contact the room
+  - send a message
+  - talk to teacher
+  - message the office
+  roles:
+  - parent
+  access: A signed-in parent or guardian, where the centre has switched on messages.
+  steps:
+  - On **Home**, select **Message the room** on your child's card. Or select **Messages** and open a conversation.
+  - Type in **Message** and select **Send**.
+  note: For anything urgent on the day, such as a late pick-up or your child being unwell, phone the centre.
+  appPath: /portal/messages
+  articlePath: /parent-app/#messages
+  updatedAt: '2026-12-12'
+- id: parent-see-bill
+  title: See or pay a bill
+  phrases:
+  - bill
+  - invoice
+  - pay fees
+  - how much do I owe
+  - subsidy
+  - pay online
+  roles:
+  - parent
+  access: A signed-in parent or guardian who receives the centre's bills.
+  steps:
+  - Select **Bills** at the bottom of the screen.
+  - Tap a bill to see each line, what any subsidy covered and what is still to pay.
+  - If your centre takes payment online, select the Pay (amount) now button on an open bill.
+  note: Bills from before the centre moved to Timebreez are not shown. Ask the office for those.
+  appPath: /portal/bills
+  articlePath: /parent-app/#bills
+  updatedAt: '2026-12-12'
+- id: parent-home-screen
+  title: Add the parent app to my home screen
+  phrases:
+  - install app
+  - download app
+  - home screen
+  - app icon
+  - is there an app
+  roles:
+  - parent
+  access: Anyone with the parent app link.
+  steps:
+  - iPhone (Safari) - open timebreez.com/portal, tap Share, then Add to Home Screen.
+  - Android (Chrome) - open timebreez.com/portal, tap the three-dot menu, then Add to Home screen.
+  note: There is nothing to download from an app store.
+  appPath: /portal
+  articlePath: /parent-app/#put-it-on-your-home-screen
+  updatedAt: '2026-12-12'
