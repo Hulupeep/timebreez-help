@@ -1,0 +1,103 @@
+---
+layout: default
+title: Parent app (for families)
+parent: Page by page
+nav_order: 60
+permalink: /docs/app/parent-app/
+---
+
+# Parent app (for families)
+
+**Who uses it:** parents and guardians of children at a centre that uses Timebreez. It opens in your phone's browser at timebreez.com/portal. There is nothing to install and no password.
+
+Everything here is what your centre has chosen to share with you. If something below is missing for you, your centre has not switched it on, or it is not shared with you. Ask the office.
+
+## Signing in for the first time
+
+1. Your centre sends you an email from Timebreez with a sign-in link.
+2. Open it **on your phone** and tap the link. You are signed in.
+3. The link works for a limited time (3 days unless your centre sets another). If it has run out, ask the centre to send a new one.
+
+The email address is your key. Only the address your centre holds for you can sign in, so if you change email, tell the office first.
+
+**The email did not arrive?** Check spam, junk and promotions for an email from Timebreez. If it is not there, ask the office to check your address and send it again.
+
+## Signing in again later
+
+1. Go to timebreez.com/portal on your phone.
+2. Type your email and select **Email me a sign-in link**.
+3. Open the email on the same phone and tap the link.
+
+You will see "If this address is registered with a centre, a sign-in link is on its way" whether or not the address is known. That is on purpose: it keeps your address private. If nothing arrives, your centre may hold a different address for you.
+
+## Your home screen
+
+The bar along the bottom has **Home**, **Messages**, **Notices** and **Bills**. A number on Messages or Notices means something unread.
+
+**Home** shows a card for each child you can see. Each card says whether your child has arrived today, and has:
+
+- **Read today**: your child's day so far.
+- *Tell the room (name) won't be in*: report an absence.
+- **Message the room**: write to your child's room.
+- Any forms waiting for you to sign.
+
+## See your child's day
+
+Select **Read today** on your child's card. You see what the room recorded, in two parts:
+
+- **Your child**: meals, sleep, nappies or toileting and notes about your child.
+- **The room**: what the room did together today.
+
+Updates appear as the room records them, so early in the day there may be little to read. If something was not recorded, it is simply not shown. Nothing is guessed.
+
+## Tell the room your child won't be in
+
+1. On your child's card, select *Tell the room (name) won't be in*.
+2. Choose **Today** or **Days ahead**. For days ahead, set the **First day off** and **Last day off**.
+3. Under **Why?**, pick the reason.
+4. Select **Tell the room**.
+
+You see "Thanks. The room knows" straight away, and so does the room. If you see "Reporting an absence here isn't switched on yet", phone the room instead. If it says "That did not save", phone the room.
+
+## Sign a form or answer consents
+
+Forms waiting for you show on your child's card on **Home**.
+
+**A form:** read it, type your full name in **Type your full name to sign**, then select **I have read this form. Sign it**.
+
+**Consents** (for example photos or outings): answer each one yes or no, type your full name, then select **Sign my answers**. You can change any answer at any time: open the form again, change it, and select **Sign my changed answers**. The centre always uses your latest answer.
+
+## Notices
+
+**Notices** holds messages from the centre to families, such as closures. A notice marked **Urgent** is time-sensitive. If a notice asks you to, select **Confirm I've seen this** so the centre knows it reached you.
+
+## Messages
+
+**Messages** lists your conversations with the room and the office. Open one, type in **Message** and select **Send**. Select **All messages** to go back to the list.
+
+For anything urgent on the day, such as a late pick-up or your child being unwell, phone the centre. A message may not be read straight away.
+
+## Bills
+
+**Bills** shows the bills your centre has issued to you, and what any subsidy covered, once your centre bills through Timebreez. Bills from before your centre moved to Timebreez are not shown here; ask the office for those.
+
+## Two parents, or separated families
+
+Each parent or guardian has their own sign-in, with their own email. What each person can see is set by the centre for each child. If you cannot see a child you expected to see, ask the office: do not share your sign-in link.
+
+## Something is wrong
+
+| You see | What to do |
+|---|---|
+| The sign-in link says it is used up or expired | Go to timebreez.com/portal and select **Email me a sign-in link** |
+| No children on Home | The centre has not linked you yet. Ask the office |
+| A child's details are wrong | Tell the office. Only the centre can change them |
+| "Try again" on a screen | Check your signal, then select **Try again** |
+
+## Questions families ask
+
+**Is my child's information safe?** You only see children the centre has linked to you. Every screen is checked by the server each time you open it.
+
+**Do I have to use it?** No. The room records your child's day either way. The app lets you see it and tell the room things without phoning.
+
+**Will I get emails all the time?** No. You get the sign-in email, and any messages your centre chooses to send.

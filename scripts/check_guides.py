@@ -15,7 +15,7 @@ Exit 1 on any failure, so the nightly run does not publish a stale guide.
 import os, re, sys, yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ROLES = {'admin', 'manager', 'staff', 'payroll'}
+ROLES = {'admin', 'manager', 'staff', 'payroll', 'parent'}
 CONTEXT = {'role', 'rooms', 'week_close', 'leave_types', 'leave_approvers', 'payroll_system', 'messaging'}
 SKIP = ('__tests__', '.test.', '/src/lib/helpContent.ts', '/features/demo/', '/e2e/')
 # Words that are bold for emphasis in a step but are not one label on screen.
