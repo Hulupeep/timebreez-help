@@ -1,0 +1,81 @@
+---
+layout: null
+permalink: /help-index.json
+sitemap: false
+---
+{%- comment -%}
+Machine-readable help (Hulupeep/timebreez#1175). Read by the app help service,
+the MCP product_help tool and the Teams bot. Guides come from _data/guides.yml;
+sections are every h2 of every page under /docs/app/. Built on each deploy, so
+it can never be older than the pages themselves.
+{%- endcomment -%}
+{%- assign docs = site.public_base_url | append: '/docs/app' -%}
+{%- assign tag = '{{ site.baseurl }}' -%}
+{
+  "version": 1,
+  "generatedAt": {{ site.time | date_to_xmlschema | jsonify }},
+  "checkedAgainstSha": {{ site.data.nightly.last_main_sha | jsonify }},
+  "checkedOn": {{ site.data.nightly.last_run | jsonify }},
+  "appUrl": "https://www.timebreez.com",
+  "docsUrl": {{ docs | jsonify }},
+  "guides": [
+{%- for g in site.data.guides %}
+    {
+      "id": {{ g.id | jsonify }},
+      "title": {{ g.title | jsonify }},
+      "phrases": {{ g.phrases | jsonify }},
+      "roles": {{ g.roles | jsonify }},
+      "access": {{ g.access | jsonify }},
+      "steps": {{ g.steps | jsonify }},
+      {%- if g.note %}
+      "note": {{ g.note | jsonify }},
+      {%- endif %}
+      {%- if g.appPath %}
+      "appPath": {{ g.appPath | jsonify }},
+      {%- endif %}
+      {%- if g.context %}
+      "context": {{ g.context | jsonify }},
+      {%- endif %}
+      {%- if g.action %}
+      "action": {{ g.action | jsonify }},
+      {%- endif %}
+      "articlePath": {{ g.articlePath | jsonify }},
+      "articleUrl": {{ docs | append: g.articlePath | jsonify }},
+      "updatedAt": {{ g.updatedAt | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+{%- endfor %}
+  ],
+  "sections": [
+{%- assign pages = site.pages | where_exp: "p", "p.url contains '/docs/app/'" | sort: "url" -%}
+{%- assign first = true -%}
+{%- for p in pages -%}
+  {%- assign topic = p.url | remove: '/docs/app/' | remove: '/' -%}
+  {%- if topic == '' or topic == 'whats-new' -%}{%- continue -%}{%- endif -%}
+  {%- assign html = p.content | replace: tag, site.baseurl | markdownify -%}
+  {%- assign parts = html | split: '<h2' -%}
+  {%- for part in parts -%}
+    {%- if forloop.first -%}
+      {%- assign anchor = '' -%}
+      {%- assign heading = p.title -%}
+      {%- assign body = part -%}
+    {%- else -%}
+      {%- assign anchor = part | split: 'id="' | last | split: '"' | first -%}
+      {%- assign heading = part | split: '</h2>' | first | split: '>' | last -%}
+      {%- assign body = part | split: '</h2>' | last -%}
+    {%- endif -%}
+    {%- assign text = body | strip_html | strip_newlines | split: ' ' | join: ' ' -%}
+    {%- if text == '' -%}{%- continue -%}{%- endif -%}
+    {%- unless first -%},{%- endunless -%}
+    {%- assign first = false %}
+    {
+      "id": {{ topic | append: '#' | append: anchor | jsonify }},
+      "topic": {{ topic | jsonify }},
+      "title": {{ p.title | jsonify }},
+      "heading": {{ heading | strip_html | strip | jsonify }},
+      "url": {{ site.public_base_url | append: p.url | append: '#' | append: anchor | jsonify }},
+      "text": {{ text | jsonify }}
+    }
+  {%- endfor -%}
+{%- endfor %}
+  ]
+}
