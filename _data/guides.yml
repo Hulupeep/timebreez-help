@@ -5,7 +5,7 @@
 # Rules:
 # - Write steps from the code on timebreez main. **Bold** = the exact label on screen.
 # - articlePath is under /docs/app and must exist on this site.
-# - roles: admin, manager, staff, payroll. A hint only: the server re-checks.
+# - roles: admin, manager, staff, payroll, parent. A hint only: the server re-checks.
 # - action: {tool: <chat_tool name>, args: [...]} ONLY when that tool is merged
 #   on timebreez main. It is what lets a bot offer "do it for me".
 # - context: which facts about the asker's own organisation make the answer
@@ -267,4 +267,63 @@
   context:
   - role
   articlePath: /timetastic-import/#how-to-use-it
+  updatedAt: '2026-12-12'
+- id: parent-sign-in
+  title: Sign in to the parent app
+  phrases:
+  - parent sign in
+  - parent login
+  - sign in link expired
+  - didn't get the email
+  - how do I log in as a parent
+  - parent portal
+  roles:
+  - parent
+  access: A parent or guardian whose centre has invited them, using the email address the centre holds.
+  steps:
+  - Go to timebreez.com/portal on your phone.
+  - Type your email and select **Email me a sign-in link**.
+  - Open the email on the same phone and tap the link.
+  note: If nothing arrives, check spam, then ask the centre which email address they hold for you. Only that address can sign in.
+  appPath: /portal/sign-in
+  articlePath: /parent-app/#signing-in-again-later
+  updatedAt: '2026-12-12'
+- id: parent-report-absence
+  title: Tell the room my child won't be in
+  phrases:
+  - report absence
+  - child sick
+  - child off today
+  - not coming in
+  - holiday days off
+  - absent
+  roles:
+  - parent
+  access: A signed-in parent or guardian, where the centre has switched on absence reporting.
+  steps:
+  - On **Home**, find your child's card and select Tell the room (name) won't be in.
+  - Choose **Today** or **Days ahead**. For days ahead, set the **First day off** and **Last day off**.
+  - Under **Why?**, pick the reason, then select **Tell the room**.
+  note: If it says reporting is not switched on, or the absence did not save, phone the room.
+  appPath: /portal
+  articlePath: /parent-app/#tell-the-room-your-child-wont-be-in
+  updatedAt: '2026-12-12'
+- id: parent-sign-form
+  title: Sign a form or answer consents
+  phrases:
+  - sign form
+  - consent
+  - photo permission
+  - change my answer
+  - sign consents
+  roles:
+  - parent
+  access: A signed-in parent or guardian with a form waiting.
+  steps:
+  - On **Home**, open the form shown on your child's card.
+  - For consents, answer each item, type your full name and select **Sign my answers**.
+  - For other forms, type your name in **Type your full name to sign** and select **I have read this form. Sign it**.
+  note: You can change consent answers at any time with **Sign my changed answers**. The centre uses your latest answer.
+  appPath: /portal
+  articlePath: /parent-app/#sign-a-form-or-answer-consents
   updatedAt: '2026-12-12'
