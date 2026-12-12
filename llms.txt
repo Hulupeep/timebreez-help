@@ -1,0 +1,21 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# Timebreez Help
+
+> How to use Timebreez: staff scheduling, leave, payroll export and childcare rooms. Checked against the app each night.
+
+Machine-readable index (task guides with exact steps, plus every page section): {{ site.url }}{{ site.baseurl }}/help-index.json
+
+## Tasks
+{% for g in site.data.guides %}
+- [{{ g.title }}]({{ site.url }}{{ site.baseurl }}/docs/app{{ g.articlePath }}): {{ g.access }}
+{%- endfor %}
+
+## Pages
+{% assign pages = site.pages | where_exp: "p", "p.url contains '/docs/app/'" | sort: "url" %}
+{%- for p in pages %}
+- [{{ p.title }}]({{ site.url }}{{ site.baseurl }}{{ p.url }})
+{%- endfor %}

@@ -1,0 +1,270 @@
+# Task guides (Hulupeep/timebreez#1175).
+# The one source for "how do I..." answers in the app help service, the MCP
+# product_help tool and the Teams bot. Published as /help-index.json.
+#
+# Rules:
+# - Write steps from the code on timebreez main. **Bold** = the exact label on screen.
+# - articlePath is under /docs/app and must exist on this site.
+# - roles: admin, manager, staff, payroll. A hint only: the server re-checks.
+# - action: {tool: <chat_tool name>, args: [...]} ONLY when that tool is merged
+#   on timebreez main. It is what lets a bot offer "do it for me".
+# - context: which facts about the asker's own organisation make the answer
+#   better (role, rooms, week_close, leave_types, leave_approvers,
+#   payroll_system, messaging). Keys only. The server fills them in at answer
+#   time. NEVER put an organisation's name, people, rooms or settings here:
+#   this site is public.
+# - Change updatedAt when a guide's words change.
+# - Run: python3 scripts/check_guides.py <timebreez checkout>
+- id: add-room
+  title: Add a room
+  phrases:
+  - add room
+  - create room
+  - set up room
+  - build room
+  - adding room
+  - add classroom
+  - add work area
+  - set up rooms
+  roles:
+  - admin
+  - manager
+  access: Use a Timebreez admin or manager account in the right organisation.
+  steps:
+  - Open **Settings**. Under **Rota and rooms**, select **Rooms**.
+  - Select **Add Room**.
+  - Enter the **Room Name**. Set the **Room Type**, **Room Color**, **Capacity** or **Age Range** if they apply.
+  - Select **Create Room**. The room appears in the Rooms list.
+  note: If you do not see **Rooms**, check the active organisation and ask an admin to confirm your access. Your organisation may use another name for rooms.
+  appPath: /settings?tab=rooms
+  context:
+  - role
+  - rooms
+  articlePath: /roster/#before-the-first-week
+  updatedAt: '2026-12-12'
+- id: create-roster-shift
+  title: Create a roster shift
+  phrases:
+  - add shift
+  - create shift
+  - schedule staff
+  - build roster
+  - add someone to rota
+  - put someone on roster
+  - roster someone
+  roles:
+  - admin
+  - manager
+  access: Use a Timebreez admin or manager account.
+  steps:
+  - Open **Roster**, select the week, and switch to **By Staff**.
+  - Find the person and day, then select **+** in that cell.
+  - In **Create Shift**, check the room and enter the actual start and finish times.
+  - Select **Create Shift**, then check the new shift in the roster.
+  note: You need at least one room before a shift can be saved.
+  appPath: /scheduler
+  context:
+  - role
+  - rooms
+  - week_close
+  articlePath: /roster/#building-the-week
+  updatedAt: '2026-12-12'
+- id: copy-last-week-roster
+  title: Copy last week’s roster
+  phrases:
+  - copy rota
+  - copy roster
+  - copy last week
+  - fill from last week
+  - repeat last week
+  - reuse last week
+  - copy previous week
+  roles:
+  - admin
+  - manager
+  access: Use a Timebreez admin or manager account.
+  steps:
+  - Open **Roster** and select the week you want to fill.
+  - Select **Fill from Last Week** and review the preview.
+  - If the destination week already has shifts, choose **Add to existing shifts** or **Replace all existing shifts**. Check any dates the preview will leave out.
+  - Confirm, then review coverage warnings and adjust the roster.
+  appPath: /scheduler
+  context:
+  - role
+  - week_close
+  articlePath: /roster/#fill-from-last-week
+  updatedAt: '2026-12-12'
+- id: close-reopen-roster-week
+  title: Close or reopen a roster week
+  phrases:
+  - close week
+  - close roster
+  - close rota
+  - reopen week
+  - reopen roster
+  - lock roster week
+  - sign off roster
+  roles:
+  - admin
+  - manager
+  access: Use an account that can close or reopen the roster week.
+  steps:
+  - Open **Roster** and select the week you want to close.
+  - Check that the shifts match what people actually worked.
+  - Select **Close week**, then select **Close week** again to confirm.
+  - Check that the week says **Closed by** with a name and time. Payroll sees the same status.
+  note: To correct a closed week, select **Reopen**, give a reason, make the correction and close the week again.
+  appPath: /scheduler
+  context:
+  - role
+  - week_close
+  articlePath: /roster/#close-the-week
+  updatedAt: '2026-12-12'
+- id: invite-staff
+  title: Invite a staff member
+  phrases:
+  - invite employee
+  - invite staff
+  - invite someone
+  - invite colleague
+  - send staff invite
+  - invite team member
+  - give staff login
+  roles:
+  - admin
+  - manager
+  access: Use an account that can invite staff to the organisation.
+  steps:
+  - Open **Employees**, then select **Invite Employee**.
+  - Enter the person’s email address and role and create the invite.
+  - Select **Copy link** and share it with the person you invited.
+  - They open the link and join using the email address you entered.
+  note: If the invite already exists, use **Pending Invitations** to copy its link again.
+  appPath: /employees
+  context:
+  - role
+  articlePath: /employees/#inviting-someone
+  updatedAt: '2026-12-12'
+- id: request-time-off
+  title: Request time off
+  phrases:
+  - book time off
+  - request time off
+  - book leave
+  - request leave
+  - ask for leave
+  - book holiday
+  - request holiday
+  - apply for leave
+  - submit leave request
+  roles:
+  - staff
+  - manager
+  - admin
+  - payroll
+  access: Use your own Timebreez staff account.
+  steps:
+  - Open the **Timebreez staff app**. From **Today** or **Leave**, select **Book time off**.
+  - Pick your **Start Date**, **End Date** and **Leave Type**.
+  - Add a note if useful, then select **Submit Request**.
+  - Open **My Requests** on the **Leave** tab to check the status.
+  context:
+  - leave_types
+  - leave_approvers
+  articlePath: /staff-app/#leave
+  updatedAt: '2026-12-12'
+- id: approve-leave
+  title: Approve a leave request
+  phrases:
+  - approve leave
+  - approve time off
+  - approve holiday
+  - decide leave request
+  - review leave request
+  - approve staff leave
+  roles:
+  - admin
+  - manager
+  access: Use an account with permission to approve leave.
+  steps:
+  - Open **Leave Requests** and find the pending request.
+  - Review the dates, how much leave the request uses and any coverage warning.
+  - Select **Approve** when those details are correct.
+  - If the app warns about short staffing, review the affected days. Use **Approve Anyway** and record a reason only if you intend to approve despite the warning.
+  appPath: /leave-requests
+  context:
+  - role
+  - leave_approvers
+  articlePath: /leave-requests/#approving-a-request
+  updatedAt: '2026-12-12'
+- id: roster-payroll-export
+  title: Prepare and export roster-based payroll
+  phrases:
+  - export payroll
+  - download payroll
+  - run payroll
+  - prepare payroll
+  - export pay file
+  - send hours to payroll
+  - export to collsoft
+  - close payroll
+  roles:
+  - admin
+  - payroll
+  access: Use an account with payroll access. These steps apply when your organisation pays from the roster.
+  steps:
+  - Open **Payroll** and select the week. The page shows **This week's pay, in three steps**.
+  - 'Step 1, **Roster week closed**: if it is not green, the manager closes the week on the Roster. **Open the Roster** takes you there.'
+  - 'Step 2: check each person''s line below, select **Download pay file (CSV)** and import the file into your payroll system.'
+  - 'Step 3: after the file is imported and staff are paid, select **Mark done: imported and paid**.'
+  note: If a line is wrong, fix the shift on the Roster, close the week again, then download the file again. If the button says **Not yet**, the reason is beside it.
+  appPath: /payroll
+  context:
+  - role
+  - week_close
+  - payroll_system
+  articlePath: /payroll/
+  updatedAt: '2026-12-12'
+- id: connect-telegram
+  title: Connect Telegram
+  phrases:
+  - connect telegram
+  - link telegram
+  - set up telegram
+  - telegram not connected
+  roles:
+  - staff
+  - manager
+  - admin
+  - payroll
+  access: Use your own Timebreez account.
+  steps:
+  - Open **My Settings → Notifications**, or open **Settings** in the staff app.
+  - Select **Connect Telegram** and then **Open Telegram**.
+  - Select **Start** in the bot chat. The bot replies **You’re linked**.
+  - Return to Timebreez and check that the card says **Connected**.
+  context:
+  - messaging
+  articlePath: /my-settings/#link-telegram
+  updatedAt: '2026-12-12'
+- id: start-timetastic-import
+  title: Start a Timetastic import
+  phrases:
+  - import timetastic
+  - migrate from timetastic
+  - upload timetastic
+  - bring in timetastic
+  - timetastic import
+  roles:
+  - admin
+  access: Use a Timebreez admin account.
+  steps:
+  - Set **Full-time working day** and **What a half day costs** in **Settings → Leave setup**.
+  - Export your full Excel file from Timetastic. Keep all six sheets and upload the whole file unchanged.
+  - In **Timetastic import**, select **Analyze**, check what was found and select the intended organisation.
+  - Review the staff gaps, map leave types and follow the import plan before signing off a batch.
+  note: Use a rehearsal organisation for practice. The guide shows the opening balance and booking stages.
+  context:
+  - role
+  articlePath: /timetastic-import/#how-to-use-it
+  updatedAt: '2026-12-12'

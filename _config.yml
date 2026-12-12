@@ -70,6 +70,8 @@ exclude:
   - node_modules/
   - vendor/
   - README.md
+  - NIGHTLY.md
+  - scripts/
   - LICENSE
 
 # Mermaid diagrams
