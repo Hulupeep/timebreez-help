@@ -10,8 +10,6 @@ permalink: /docs/app/policies-and-risk/
 
 **Who uses it:** managers and admins publish and ask. Every member of staff signs. Open **Policies** or **Risk assessments** in the childcare menu, under Safety.
 
-> **Being switched on:** these two pages are in the app now. Signing is being tested on the test site first. Until it is switched on for your centre, the page says "Staff sign-off is not turned on for this organisation yet".
-
 ## What it does
 
 You paste in a policy, or write a risk assessment, and ask staff to sign that they have read it. The page then shows, for every document, who has signed and who has not.
