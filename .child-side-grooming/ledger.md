@@ -9,7 +9,7 @@ Read first each night. Body of truth for specs is GitHub; this file tracks groom
 - **D-09 confirmed by Colm, 27 Nov 2026:** staff room taps, step-outs and breaks are their own workforce record, separate from Paxton clock-ins.
 
 ## Artifacts
-- Pitch deck (Slides, private until Colm shares): https://claude.ai/artifact/VxYydcbQJaxs4hoBt6PPGD (rev 10, 4 Dec 2026, 14 slides; rev 10 changed how-it-works row 4 to the allergy briefing that follows whoever is responsible now, #1925, plus notes)
+- Pitch deck (Slides, private until Colm shares): https://claude.ai/artifact/VxYydcbQJaxs4hoBt6PPGD (CURRENT rev 15, 13 Dec 2026, 16 slides: 'what's proven today' 53/66 on staging, rollout = off TeachKloud before 1 Jan; second-crèche slide removed. Older note: rev 10, 4 Dec 2026, 14 slides; rev 10 changed how-it-works row 4 to the allergy briefing that follows whoever is responsible now, #1925, plus notes)
 - Mockup: Toddlers check-in tablet (#1455, #1461): https://claude.ai/artifact/Gf2ekv1LwxHTpc216WPj19
 - Mockup: Ratio proof report (#1471, #1502): https://claude.ai/artifact/3dWemvAYRM8YDEpwuF7VWB
 - Mockup: Pickup collector check (#1457): https://claude.ai/artifact/7wCVAAWt2Sq64y6vwfdmkq
@@ -253,7 +253,7 @@ Read first each night. Body of truth for specs is GitHub; this file tracks groom
 
 ## Artifacts (night 18 additions)
 - Parent assistant walkthrough: https://claude.ai/artifact/4JBXwDPNBGWyFxZ1buS3Lb
-- Pitch deck rev 14: https://claude.ai/artifact/VxYydcbQJaxs4hoBt6PPGD
+- Pitch deck rev 15 (13 Dec): https://claude.ai/artifact/VxYydcbQJaxs4hoBt6PPGD
 
 ## Cross-night open questions
 - Pam's day-to-day role (not on record; ask Colm).
@@ -296,3 +296,11 @@ Childcare is a MODULE (off by default per org; café never sees it) with country
 - Night 17 (11 Dec 2026): Thursday feedback sheet not returned (still blank). Colm filed epic #2042 (room phones, cover handovers, planning evidence; #2043-#2051, #2059 UAT, #2061 help) and #2035 (Core Funding reconciliation pilot, #1451) after the SSST visit; also a Child Paths integration idea (test-only) on #1447. Night 17 contracted all 9 stories, 6 mockups, split-outs #2064-#2067 thin. CHILD-REG #1850 §K: IE-FUND-086..093, IE-STAFF-010, IE-WATCH-004 (Year 5 agreement + Applicant Guidelines unread; earlyyearshive unreachable). CHILD-ARCH #1794 §AK (now 60.7k, next part 7): BC-34..43, D-136..142, SEC-33..38, ADR-031 proposed (plan vs actual). Pitch deck rev 13: new slide cover-planning after ratio-proof (15 slides). Next free: IE-FUND-094, IE-STAFF-011, IE-WATCH-005, BC-44, D-143, SEC-39, ADR-032. Open for Colm: SEC-33/34 defaults; for Sandra: does a planning swap by a non-graduate break the premium; relief cover vs application update.
 
 - Night 18 (12 Dec 2026): contracted #2064 #2065 #2067 #2071 #2073 (5); #2072 (guardian MCP) and #2066 (GLEP, Year 5 text unreadable) thin. Mockups 4: JBx8qqX9CiEmdYFxVnmpB1 (#2064), 16s5MqUQbHEEmQHUsn9i6q (#2065), JWAHz9X7ZafTNS1nV4g4o9 (#2067), 4JBXwDPNBGWyFxZ1buS3Lb (parent assistant walkthrough #2071/#2073/#2072); screenshots /mnt/project-files/child-side/parent-assistant-shots/. CHILD-REG #1850 §L (50.8k): IE-FUND-094/095, IE-WATCH-005, IE-AI-006/007 (EU AI Act Art 50, Art 5(1)(f)), IE-GDPR-029/030. CHILD-ARCH part 7 #2074 created (integrator corrected BC-46/BC-48: publish_schedule_draft mig 189 and record_absence mig 349 exist). Pitch deck rev 14: new slide parent-assistant after parent-comms (16 slides). Next free: IE-FUND-096, IE-STAFF-011, IE-WATCH-006, IE-AI-008, IE-GDPR-031, BC-62, D-158, SEC-49, ADR-033. Open: Colm Q1 (parent's own AI assistant gets records?), Sandra Q5 (auto-cancel planning when no cover? rec no), Mella: GLEP hours assigned vs worked.
+
+- Mockup night 19: Next step for Aoife (#2232, #2233, #2306, #2307): https://claude.ai/artifact/Dt6doin81NoFgg5tyAuh1A
+- Mockup night 19: Reflection time for every role (#2234, #2308): https://claude.ai/artifact/GJN3dEgkq8GxayHejj9x8G
+- Mockup night 19: Places for a whole term (#2237): https://claude.ai/artifact/2MM9e6gTXkymJSdHbiu5nN
+- Mockup night 19: Past correction carried through (#2275): https://claude.ai/artifact/MGJHm6HZFRyMXLM7mcMJBh
+- Mockup night 19: Term funding changes (#2238): https://claude.ai/artifact/9pDtN9J6hd8jRM1uMZuEFa
+
+- Night 19 (13 Dec 2026): scope switched to Child Paths epic #2271 (all older child stories already contracted; the MVP is being BUILT in parallel threads, parity 53/66 PASS on staging 13 Dec 00:23 UTC). Contracted 17: #2232 #2233 #2235 #2236 #2237 #2238 #2240 #2241 #2242 #2276 + splits #2301 (billing what-if) #2302 #2303 #2304 #2306 #2307 #2308. Thin 4: #2234 (Q9 who may read a private reflection + keep after leaving), #2239 + split #2305 (Q11 separate practice centre vs rehearsal rows, BC-69), #2275 (Q8 ratio re-version needs ADR-046 amending ADR-035 rule 4). Mockups 5 (above). CHILD-REG part 8 = #2298 (IE-LRN-001..004, IE-STAFF-011, IE-REC-011, IE-FUND-096..098, IE-GDPR-031/032, IE-AI-008/009, IE-PAR-019). CHILD-ARCH part 8 = #2299 §AQ (BC-62..75, D-158..187, SEC-49..62, CHILD-106..119, proposed ADR-045 private reflection, ADR-046 corrections carry through, ADR-047 practice catalogue + AI picks only ids). Findings: bills follow booked hours so a check-out correction changes no bill (BC-62); child_billing_period_events (ADR-030) not built (BC-64); IE pack has no retention for learning/care-log (BC-65). No source value change (newest Tusla CSR-RN14.3; School Age Regs 2026 not on ISB). Deck rev 15. Next free: IE-WATCH-006, IE-STAFF-012, IE-CARE-017, IE-FUND-099, IE-MED-029, IE-AI-010, IE-GDPR-033, IE-LRN-005, IE-REC-012, IE-PAR-020; BC-76, D-188, SEC-63, CHILD-120, ADR-048.
