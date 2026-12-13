@@ -16,6 +16,8 @@ Two places: the **room phone** (shared, one per room; each person taps their nam
 
 Pictures are from the Timebreez test centre with made-up children.
 
+Room staff who only need the phone: see [Room phone]({{ site.baseurl }}/docs/app/room-phone/).
+
 ## Before day one
 
 - Children, guardians and bookings imported from your TeachKloud children export (**Children**, **Import from a file**).

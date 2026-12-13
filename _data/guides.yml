@@ -589,3 +589,65 @@
   appPath: /child-device/room
   articlePath: /break-cover/#on-the-room-phone-room-staff
   updatedAt: '2026-12-13'
+- id: room-phone-set-up
+  title: Set up a shared room phone
+  phrases:
+  - set up room phone
+  - enrol a tablet
+  - enrolment code
+  - add a room tablet
+  - new phone for a room
+  - room phone not set up
+  roles:
+  - admin
+  - manager
+  access: A manager or admin at a centre with childcare switched on.
+  steps:
+  - On a computer open **Settings**, then **Childcare**, and find **Room tablets**.
+  - Under **Enrol a tablet**, pick the room and type a name for the phone.
+  - Tap **Get an enrolment code**.
+  - On the room phone open timebreez.com/child-device/enrol and type the code.
+  note: The code works once and runs out after 10 minutes. Each member of staff then sets their own **Room tablet PIN** in My settings.
+  appPath: /settings
+  articlePath: /room-phone/#set-up-a-room-phone
+  updatedAt: '2026-12-13'
+- id: room-phone-lost
+  title: Switch off a lost room phone
+  phrases:
+  - lost room phone
+  - room tablet stolen
+  - revoke a tablet
+  - switch off a room phone
+  - phone left on the bus
+  roles:
+  - admin
+  - manager
+  access: A manager or admin at a centre with childcare switched on.
+  steps:
+  - Open **Settings**, then **Childcare**, and find **Room tablets**.
+  - Beside the phone tap **Report lost** and type the reason.
+  - Enrol the replacement phone with a new code.
+  note: The lost phone stops working. You can also reset the room PINs of the staff who used it.
+  appPath: /settings
+  articlePath: /room-phone/#a-lost-or-broken-phone
+  updatedAt: '2026-12-13'
+- id: room-phone-check-in
+  title: Check a child in on the room phone
+  phrases:
+  - check a child in
+  - sign a child in
+  - child has arrived
+  - mark arrival
+  - who dropped off
+  roles:
+  - staff
+  - manager
+  access: Staff on the room's team with a room PIN.
+  steps:
+  - On the room phone tap the child's name on the register.
+  - Pick who dropped them off, or **Someone else / skip**.
+  - Tap your name and type your 6-digit room PIN.
+  note: The time is recorded for you. If your name is not on the list, ask a manager to add you to the room's team.
+  appPath: /child-device/room
+  articlePath: /room-phone/#check-a-child-in
+  updatedAt: '2026-12-13'
