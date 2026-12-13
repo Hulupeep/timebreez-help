@@ -171,7 +171,7 @@ Live floor and Insights are on for every organisation until an admin switches th
 
 ## Childcare
 
-**Childcare module: on** or **off**. It decides whether the child screens, such as **Children** and **Headcount**, are in the menu. The line under it says where the setting came from: the default for your business type, or the admin who set it and why. To change it, press **Switch on** or **Switch off**, type why, and confirm.
+**Childcare module: on** or **off**. It decides whether the child screens are in the menu. When it is on, they sit together in one **Childcare** section of the menu, in six groups: **Day to day**, **Children's records**, **Parents**, **Learning**, **Safety and compliance**, and **Money and funding**. The line under it says where the setting came from: the default for your business type, or the admin who set it and why. To change it, press **Switch on** or **Switch off**, type why, and confirm.
 
 When it is on, three more parts show:
 

@@ -20,7 +20,13 @@ Build the week: put each person in a room, on a day, at set times. Rooms need th
 | **By Room** | One row per room, so you can see each room's cover |
 | **Timeline** | One room on one day, hour by hour. Pick the room and the date |
 
-Move between weeks with the arrows. On any other week, **Back to this week** takes you to the current one. A one-line how-to sits above **By Staff**.
+Move between weeks with the arrows. The heading gives the whole week, for example **Mon 14 – Sun 20 Dec 2026**, and under it where that week sits from today: **This week**, **Next week**, **In 3 weeks**, **Last week** or **2 weeks ago**. On a phone it is shorter, **14 – 20 Dec**. On any other week, **Go to this week** (**This week** on a phone) takes you to the current one. A one-line how-to sits above **By Staff**.
+
+The **Create Shift** card says the same in its date line, for example **Mon 14 Dec (next week)**, so you can see you are on the week you meant.
+
+### Back where you left off
+
+When you sign in again, Timebreez takes you back to the page you were last on, and the roster opens on the week you last looked at. It remembers this in this browser, for each person and organisation, so two people sharing an office computer each get their own place back. A place older than 7 days is forgotten, and you start on this week.
 
 ## Before the first week
 
@@ -175,6 +181,13 @@ The **Staff Availability** panel lists who is free. Search by name, or press **S
 Each card shows **FT** or **PT**, worked out from the person's contracted hours against your full-time day in [Settings]({{ site.baseurl }}/docs/app/settings/#leave-calculation-rules) times 5. If Timebreez doesn't know, it shows **?**, never a guess. A QQI badge shows only when a qualification is recorded.
 
 The **Cover Pool** shows today when today is in the week you are looking at. Drag a person from Staff Availability onto the Cover Pool to add them as cover for that day.
+
+## Full screen and a second screen
+
+Press **Full screen** at the top of the roster:
+
+- **Fill this screen** hides the menu so the roster uses the whole screen. You can still edit. Press **Esc** to leave.
+- **Open on a second screen** opens a new window, large and **View only**, for a wall screen or a second monitor. It shows when it was last updated and refreshes by itself every minute, and straight away when someone saves a change in the main window.
 
 ## Make the week wider
 

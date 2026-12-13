@@ -41,6 +41,8 @@ The bar along the bottom has **Home**, **Messages**, **Notices** and **Bills**. 
 - **Message the room**: write to your child's room.
 - Any forms waiting for you to sign.
 
+Below the cards, **Coming up** lists the centre's next events and closure days, for example **Centre closed: Christmas**. **Show all** (with the number of events) opens the full list. **Add to my calendar** downloads them as a calendar file your phone's calendar can open. Cancelled events are marked **Cancelled** and never go into your calendar.
+
 ## See your child's day
 
 Select **Read today** on your child's card. You see what the room recorded, in two parts:
@@ -49,6 +51,8 @@ Select **Read today** on your child's card. You see what the room recorded, in t
 - **The room**: what the room did together today.
 
 Updates appear as the room records them, so early in the day there may be little to read. If something was not recorded, it is simply not shown. Nothing is guessed.
+
+**Learning stories** from the room show here too, with **What we will try next**. Under a story you can tell the room what your child said about it at home, and read the room's reply. Only you and the staff see this.
 
 ## Tell the room your child won't be in
 
@@ -74,6 +78,11 @@ Forms waiting for you show on your child's card on **Home**.
 ## Messages
 
 **Messages** lists your conversations with the room and the office. Open one, type in **Message** and select **Send**. Select **All messages** to go back to the list.
+
+- **Attach** adds a photo (JPEG, PNG or WebP), a PDF or a video (MP4 or MOV), up to five files a message. A file can be up to 10 MB, a video up to 50 MB. A video can take a minute to upload, so keep the page open.
+- **Search messages** finds a word, a name or a file name in your past messages. **Clear search** shows them all again.
+
+Photos and documents the centre sends show in the message or notice, and a video plays there.
 
 For anything urgent on the day, such as a late pick-up or your child being unwell, phone the centre. A message may not be read straight away.
 
