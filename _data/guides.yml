@@ -524,3 +524,68 @@
   appPath: /compliance/policies
   articlePath: /policies-and-risk/#change-a-policy
   updatedAt: '2026-12-13'
+- id: break-cover-switch-on
+  title: Switch on planned breaks and break cover
+  phrases:
+  - break cover
+  - staff breaks
+  - full tusla
+  - breaks on the room phone
+  - turn on break planning
+  - who covers breaks
+  roles:
+  - admin
+  access: An admin at a centre with the childcare module on.
+  steps:
+  - Open **Settings**, then **Scheduler**, and find the **Breaks and cover** card.
+  - Under **How breaks work**, pick **Full Tusla**.
+  - Choose **Who covers a break** and the other options that appear.
+  - Set **Starts on**, type a few words in **Why the change**, and select **Save**.
+  note: Every centre starts on **As today**, where nothing is planned or tapped. You can switch back the same way.
+  appPath: /settings?tab=scheduler
+  articlePath: /break-cover/#switch-it-on-admins
+  updatedAt: '2026-12-13'
+- id: break-cover-plan
+  title: Plan staff breaks for a room
+  phrases:
+  - plan breaks
+  - add a break
+  - break times
+  - break rota
+  - cover pool short
+  - what happened on breaks
+  roles:
+  - admin
+  - manager
+  access: A manager or admin at a centre that has switched on Full Tusla breaks.
+  steps:
+  - Open **Breaks and cover** in the Childcare menu and pick the **Room** and **Day**.
+  - Select **Add break** beside a person, set **Starts at** and **Minutes**, then select **Add break**.
+  - Read the line under each person and the **Cover pool, whole centre** list. Move any break that is flagged.
+  - After the day, select **What happened** to see every tap and the minutes out of ratio.
+  note: If the page says **Breaks work as today at this centre**, an admin has not switched on Full Tusla.
+  appPath: /children/breaks
+  articlePath: /break-cover/#plan-the-breaks-managers
+  updatedAt: '2026-12-13'
+- id: break-cover-room-phone
+  title: Take a break or step out on the room phone
+  phrases:
+  - start my break
+  - going on break
+  - step out
+  - toilet break
+  - cover a room
+  - room would be short
+  roles:
+  - staff
+  - manager
+  access: Staff on a room's team, with a room PIN, at a centre that has switched on Full Tusla breaks.
+  steps:
+  - On the room phone, open the **Staff** tab and tap your name.
+  - Tap **Start my break** or **Step out for a few minutes**, then pick your name and type your 6-digit room PIN.
+  - If the phone says the room would be short, tap **I'll wait for cover** or **Go anyway (this is recorded)**.
+  - When you return, tap your name and then **I'm back from my break** or **I'm back**.
+  note: To cover a room, tap **I'm covering here** on that room's phone. If there is no Staff tab, the centre has not switched this on.
+  appPath: /child-device/room
+  articlePath: /break-cover/#on-the-room-phone-room-staff
+  updatedAt: '2026-12-13'
