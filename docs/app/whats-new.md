@@ -12,6 +12,7 @@ Changes to the app that you will notice, newest first.
 
 ## 13 December 2026
 
+- **Help for every childcare screen:** six new pages, one per menu group, with a section for each screen. [Every day]({{ site.baseurl }}/docs/app/childcare-every-day/) · [Parents]({{ site.baseurl }}/docs/app/childcare-parents/) · [Children's records]({{ site.baseurl }}/docs/app/childcare-children/) · [Every week]({{ site.baseurl }}/docs/app/childcare-every-week/) · [Learning]({{ site.baseurl }}/docs/app/childcare-learning/) · [Checks and records]({{ site.baseurl }}/docs/app/childcare-checks/)
 - **Breaks and cover (childcare):** plan each staff break with its cover, let staff start a break, step out or cover on the room phone, and get a record of what happened with minutes out of ratio. It is off until an admin picks **Full Tusla** in **Settings**, **Scheduler**. [Breaks and cover]({{ site.baseurl }}/docs/app/break-cover/)
 - **Telegram, leave in hours:** send `/off thu 2 hours` to ask for part of a day. The card shows the hours and whether they come off your allowance before you **Confirm**. One day at a time. [My Settings and Telegram]({{ site.baseurl }}/docs/app/my-settings/#booking-part-of-a-day-in-hours)
 - **Leave Types help:** how unpaid leave and leave by the hour work, and how to add an unpaid hourly type that never touches the allowance. [Leave Types]({{ site.baseurl }}/docs/app/leave-types/#unpaid-leave-and-leave-by-the-hour)
