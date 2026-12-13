@@ -14,12 +14,12 @@ These screens are in the **Childcare** section of the menu. They show when the c
 
 ## Start here
 
-**What it is for:** a first look at childcare for an owner or manager. Five places to open, each with what you do today and what happens here.
+**What it is for:** a first look at childcare for an owner or manager. Five places to open, each with how your existing app does the job and what happens here.
 
 1. Open **Start here**. It is the first item in the Childcare section, and the app takes you there once the first time you open Children.
 2. Press the filled button on a card, look at the page it opens, then come back. Each place you have opened gets a tick.
 3. Press **See what a parent sees** to look at a parent's phone view for one child. It is a preview only: nothing is sent and nothing is marked as read.
-4. Read **What changes for you** at the bottom. It sets each job beside how you do it today.
+4. Read **What changes for you** at the bottom. It sets each job beside how your existing app does it.
 
 A card only shows when that part is switched on for your centre. If there are no children yet, the page asks you to bring them in first.
 
