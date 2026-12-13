@@ -589,6 +589,50 @@
   appPath: /child-device/room
   articlePath: /break-cover/#on-the-room-phone-room-staff
   updatedAt: '2026-12-13'
+- id: room-cover-arrange
+  title: Arrange cover for planning time, a meeting or training
+  phrases:
+  - arrange cover
+  - room cover
+  - cover for planning time
+  - cover for a meeting
+  - who covers the room
+  - change who covers
+  roles:
+  - admin
+  - manager
+  access: A manager or admin at a centre that has switched on Full Tusla breaks.
+  steps:
+  - Open **Breaks and cover** in the Childcare menu and pick the **Room** and **Day**.
+  - Select **Add cover** beside the person, then set **Out from**, **Back at** and **What it is for**.
+  - Pick **Who covers** and select **Check both rooms**.
+  - Select **Arrange cover**.
+  note: Only people on the rota that day can cover. To change it later, use **Change person**, **Change time** or **Cancel cover** on the cover's card.
+  appPath: /children/breaks
+  articlePath: /break-cover/#cover-for-time-out-of-the-room-managers
+  updatedAt: '2026-12-13'
+- id: room-cover-swap-phone
+  title: Swap with your cover on the room phone
+  phrases:
+  - swap rooms
+  - hand over the room
+  - cover is here
+  - mind my room
+  - time to swap
+  - two pins
+  roles:
+  - staff
+  - manager
+  access: Staff with a room PIN at a centre that has switched on Full Tusla breaks.
+  steps:
+  - On the room phone, open the **Staff** tab and find the cover card.
+  - The person arriving taps their button and types their own 6-digit room PIN.
+  - The person leaving taps theirs and types their own PIN.
+  - For cover nobody planned, tap **I'm covering here**, then **Someone leaving the room for something else**.
+  note: Nothing is recorded until both people have confirmed. A planned swap opens 15 minutes before its time.
+  appPath: /child-device/room
+  articlePath: /break-cover/#on-the-room-phone-room-staff
+  updatedAt: '2026-12-13'
 - id: room-phone-set-up
   title: Set up a shared room phone
   phrases:
