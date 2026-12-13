@@ -12,6 +12,19 @@ The screens a manager and the office use through the day: who is in, the roll bo
 
 These screens are in the **Childcare** section of the menu. They show when the childcare module is on (see [Settings]({{ site.baseurl }}/docs/app/settings/#childcare)). Examples use made-up children and staff.
 
+## Start here
+
+**What it is for:** a first look at childcare for an owner or manager. Five places to open, each with what you do today and what happens here.
+
+1. Open **Start here**. It is the first item in the Childcare section, and the app takes you there once the first time you open Children.
+2. Press the filled button on a card, look at the page it opens, then come back. Each place you have opened gets a tick.
+3. Press **See what a parent sees** to look at a parent's phone view for one child. It is a preview only: nothing is sent and nothing is marked as read.
+4. Read **What changes for you** at the bottom. It sets each job beside how you do it today.
+
+A card only shows when that part is switched on for your centre. If there are no children yet, the page asks you to bring them in first.
+
+*Example:* Helen opens Start here on her first morning. She opens today's rooms, then last Friday's ratio proof for Wobblers, then one child's day, the parent view and the funding list. Five ticks, about five minutes.
+
 ## Today
 
 **What it is for:** the first page of the morning. It says how many children are in and what is waiting for you.
