@@ -64,6 +64,36 @@ A type that other types come out of keeps its own balance. When someone books it
 
 **Example.** You add "Moving day" and set it to come out of Annual Leave. Mary Murphy books one Moving day: her Annual Leave balance goes down by one day, and the wallchart shows "Moving day".
 
+## Unpaid leave and leave by the hour
+
+Two switches decide what a leave type does, and they are separate:
+
+| Setting | What it decides |
+|---|---|
+| **Paid leave** | Which payroll column the hours go to: paid or unpaid |
+| **Comes out of** | Whether a booking takes anything off an allowance, and whose |
+
+So "unpaid" does not by itself mean "doesn't touch the allowance". Check both. A type that is unpaid but still comes out of Annual Leave would cost someone holiday for time they weren't paid for.
+
+Staff can book part of a day in hours on Telegram, for example `/off thu 2 hours`. See [Booking part of a day in hours]({{ site.baseurl }}/docs/app/my-settings/#booking-part-of-a-day-in-hours). Any type they are allowed to book can be booked in hours. The type's settings decide what those hours cost.
+
+### Add an unpaid type for hours
+
+Use this for unpaid time off for appointments, where nothing should come off anyone's holiday.
+
+1. Open **Leave Types** and press **+ Add Leave Type**.
+2. Name it, for example "Unpaid Hourly Leave", and pick a colour.
+3. Set **Comes out of** to **No balance (nothing is taken off)**.
+4. Turn **Paid leave** off.
+5. Leave **Requires approval** on if a manager should agree each time.
+6. Set **Who can book it** to **Everyone**, and save.
+
+**Check it.** In the list the type should read as unpaid and as not coming off the allowance. Then ask one person to send `/off tomorrow 1 hour` on Telegram and pick the new type: the card must say **Doesn't come off your allowance**. If it shows "Uses:" and a balance, **Comes out of** is wrong. Press **Cancel** on the card and fix the type.
+
+**Already have "Unpaid Leave"?** You don't need a second type. Staff can book hours against it. Add a separate hourly type only if you want the hours listed apart from whole unpaid days on the wallchart and in payroll.
+
+**Came from Timetastic?** An imported type is not confirmed as paid or unpaid, or as coming off the allowance, until you press the buttons described above. Confirm both before staff use it.
+
 ## Who can book it
 
 **Who can book it** is **Everyone**, **Managers and admins** or **Admins only**. Others can't pick it in the app, in the staff app or on Telegram. An admin can still book it for anyone.

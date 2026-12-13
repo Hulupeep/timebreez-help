@@ -36,6 +36,7 @@ Message the bot directly, not in a group. Type **/** in the chat to see the list
 | `/shifts` | Your shifts and leave for the next 7 days, one line a day, with the room. `/shifts next week`, `/shifts fri` or `/shifts 1-5 dec` work too. **Earlier** and **Next 7 days** move along a week |
 | `/off` | Asks which day, with **Today**, **Tomorrow** and **Another day…** buttons, then which leave type |
 | `/off today sick`, `/off fri am`, `/off 1-3 dec annual` | Type the day in plain words, and the leave type if you like. `am` or `pm` asks for a morning or afternoon. Dates like `2026-12-01` or `1/12/2026` work too |
+| `/off thu 2 hours`, `/off today 90 mins unpaid` | Part of one day, in hours. See [Booking part of a day in hours](#booking-part-of-a-day-in-hours) |
 | `/sick` | Off sick today, one tap to confirm. `/sick tomorrow` or `/sick am` work too |
 | `/bal` | Your balances. Shown in hours if your allowance is in hours, otherwise in days |
 | `/status` | Your requests and whether they are waiting for a decision, approved, declined or cancelled. A declined request shows the reason |
@@ -51,6 +52,28 @@ Before anything is booked, the bot shows a card: the leave type and day, what it
 If the dates clash with leave you already asked for or have, the bot names that request and offers **Cancel that leave** or **Keep it**. If you can't cancel that leave yourself, the bot says why and who to ask instead, with no button. Nothing new is booked either way: once the other leave is cancelled, send `/off` again. **Public Holiday** is not offered as a leave type: public holidays come from your organisation's holiday calendar.
 
 A leave type that needs no approval, such as Sick Leave in most organisations, is booked as soon as you press **Confirm**. The bot replies **Booked** instead of **Requested**, and says your manager has been told and it is on the rota.
+
+### Booking part of a day in hours
+
+For an appointment or a late start you can ask for hours, not a whole or half day. Telegram only for now: the app and the staff app book whole and half days.
+
+1. Send `/off`, the day and the hours, for example `/off thu 2 hours`. `1.5h`, `90 mins`, `1h30`, `an hour` and `half an hour` all work.
+2. If you didn't name a leave type, the bot asks "Which type of leave for 2 hours on Thu 17 Dec?". Pick one.
+3. Check the card: the type, the day, the hours, and what it uses. A type that doesn't touch your allowance says **Doesn't come off your allowance**. Otherwise you see "Uses:" and your balance now and after.
+4. Press **Confirm**. The bot replies **Requested** and your manager decides, the same as any leave. **Full day instead**, **Different type** and **Cancel** are there too.
+
+**Example.** Mary Murphy has a dentist appointment on Thursday afternoon. She sends `/off thu 2 hours unpaid`, sees "Unpaid Leave, Thu 17 Dec, 2 hours. Doesn't come off your allowance." and presses **Confirm**.
+
+What the bot may say instead:
+
+| Message | Why |
+|---|---|
+| "Hours are booked one day at a time. Which day is the 2 hours on?" | You gave a range of dates. Send one day |
+| A ⚠️ line and no Confirm button | Timebreez refused the hours: more than you work that day, or not one of your working days. The line says which |
+| "Booking hours isn't switched on yet. Book a full or half day, or ask your manager." | Hours booking has not reached your organisation yet |
+| "Hours must be more than 0 and at most 24." | The number wasn't a usable amount |
+
+Whether hours come off your allowance, and whether they are paid, depends on the leave type your admin set up. See [Unpaid leave and leave by the hour]({{ site.baseurl }}/docs/app/leave-types/#unpaid-leave-and-leave-by-the-hour).
 
 ### Cancelling leave on Telegram
 
