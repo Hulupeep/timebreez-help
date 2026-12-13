@@ -10,6 +10,10 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 13 December 2026
+
+- **Policies and risk assessments:** two new childcare pages. Publish a policy or write a risk assessment, ask staff to sign it, and see who has not. Signing is being tested before it is switched on for centres. [Policies and risk assessments]({{ site.baseurl }}/docs/app/policies-and-risk/)
+
 ## 12 December 2026
 
 - **Roster, which week am I on:** the heading now shows the whole week, for example **Mon 14 – Sun 20 Dec 2026**, with **This week**, **Next week** or **Last week** under it. The shift card's date says the same. [Roster]({{ site.baseurl }}/docs/app/roster/#the-views)

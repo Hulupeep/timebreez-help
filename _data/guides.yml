@@ -441,3 +441,86 @@
   appPath: /portal
   articlePath: /parent-app/#your-home-screen
   updatedAt: '2026-12-13'
+- id: turn-on-staff-sign-off
+  title: Turn on staff sign-off for policies
+  phrases:
+  - turn on sign-off
+  - set up policies
+  - policy sign off not turned on
+  - set up hubduck
+  - what is hubduck
+  roles:
+  - admin
+  - manager
+  access: An admin or manager, where the childcare module is on.
+  steps:
+  - Open **Policies** in the childcare menu.
+  - Select **Turn on staff sign-off**.
+  - Publish your first policy. Nothing is sent to anyone until you ask them to sign.
+  note: Signing is done by Hubduck, a sister product that keeps each version of the text and who signed it. If the page says sign-off is not set up on this Timebreez yet, tell Timebreez support.
+  appPath: /compliance/policies
+  articlePath: /policies-and-risk/#turn-it-on-once
+  updatedAt: '2026-12-13'
+- id: publish-policy-ask-staff-sign
+  title: Publish a policy and ask staff to sign it
+  phrases:
+  - publish policy
+  - add policy
+  - ask staff to sign
+  - who has not signed
+  - safeguarding statement sign
+  roles:
+  - admin
+  - manager
+  access: An admin or manager, after staff sign-off is turned on.
+  steps:
+  - Open **Policies** and select **New policy**.
+  - Add a title, paste in the text, then select the Publish policy button.
+  - On the policy, select **Ask staff to sign** and tick the people.
+  - Select the button at the bottom of the list to ask them.
+  - The policy shows how many have signed and, under **Still to sign**, who has not.
+  note: Staff are not sent a message yet. They find the policy under For you to sign on the same page.
+  appPath: /compliance/policies
+  articlePath: /policies-and-risk/#publish-a-policy
+  updatedAt: '2026-12-13'
+- id: sign-policy
+  title: Sign a policy or risk assessment
+  phrases:
+  - sign policy
+  - read and sign
+  - where do i sign
+  - sign risk assessment
+  - my link ran out
+  roles:
+  - staff
+  - manager
+  - admin
+  access: Anyone a manager has asked to sign.
+  steps:
+  - Open **Policies** or **Risk assessments** in the menu.
+  - Under **For you to sign**, select **Read and sign**.
+  - Read the full text on the page that opens, tick that you have read it, and sign.
+  note: The link is your own. If it says Link ran out, ask your manager to ask you again.
+  appPath: /compliance/policies
+  articlePath: /policies-and-risk/#signing-staff
+  updatedAt: '2026-12-13'
+- id: change-policy-new-version
+  title: Change a policy that staff already signed
+  phrases:
+  - change policy
+  - update policy
+  - new version of policy
+  - does everyone sign again
+  - edit risk assessment
+  roles:
+  - admin
+  - manager
+  access: An admin or manager.
+  steps:
+  - On the policy, select **Change the text** and make your edit.
+  - Under **Does everyone sign again?**, choose **Yes, the meaning changed** or **No, it is a small fix**.
+  - Select **Publish the new version**.
+  note: Yes asks everyone who was asked before to sign the new version. Earlier signatures stay on record against the old version.
+  appPath: /compliance/policies
+  articlePath: /policies-and-risk/#change-a-policy
+  updatedAt: '2026-12-13'
