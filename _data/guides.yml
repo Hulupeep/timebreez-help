@@ -42,6 +42,27 @@
   - rooms
   articlePath: /roster/#before-the-first-week
   updatedAt: '2026-12-12'
+- id: roster-full-screen
+  title: Show the roster full screen or on a second screen
+  phrases:
+  - full screen roster
+  - roster on second screen
+  - roster on wall screen
+  - bigger roster
+  - hide the menu on roster
+  - roster on tv
+  roles:
+  - admin
+  - manager
+  access: Use a Timebreez admin or manager account.
+  steps:
+  - Open **Roster** and pick the week.
+  - Select **Full screen**.
+  - Select **Fill this screen** to hide the menu and keep editing. Press Esc to leave.
+  - Or select **Open on a second screen** for a large, view-only window that refreshes by itself.
+  appPath: /scheduler
+  articlePath: /roster/#full-screen-and-a-second-screen
+  updatedAt: '2026-12-13'
 - id: create-roster-shift
   title: Create a roster shift
   phrases:
@@ -401,3 +422,22 @@
   appPath: /portal
   articlePath: /parent-app/#put-it-on-your-home-screen
   updatedAt: '2026-12-12'
+- id: parent-add-events-calendar
+  title: Add the centre's events to my phone calendar
+  phrases:
+  - add events to calendar
+  - centre closures calendar
+  - when is the centre closed
+  - upcoming events
+  - put closures in my calendar
+  roles:
+  - parent
+  access: A signed-in parent or guardian.
+  steps:
+  - On **Home**, find **Coming up** below your child's card.
+  - Select **Add to my calendar**. A calendar file downloads.
+  - Open the file. Your phone's calendar adds the events.
+  note: Cancelled events are never added.
+  appPath: /portal
+  articlePath: /parent-app/#your-home-screen
+  updatedAt: '2026-12-13'

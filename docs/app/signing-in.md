@@ -60,6 +60,10 @@ If you sign in with a new account and your email is already on a staff record or
 - **Create my own organisation instead**, only if you're setting up a new business;
 - **Sign out**.
 
+## "You can't get in yet"
+
+If your own staff record has been made inactive, signing in stops on **You can't get in yet**, with a note from the server saying why. Timebreez does not make you a new organisation. Ask an admin at your workplace to make your record active again (Employees, **Inactive** list, **Make active again**), then press **Try signing in again**.
+
 ## After you're in
 
 Staff land on the [Staff App]({{ site.baseurl }}/docs/app/staff-app/). Managers and admins land on the [Dashboard]({{ site.baseurl }}/docs/app/dashboard/).

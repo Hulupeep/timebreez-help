@@ -213,6 +213,8 @@ It does not stop the download, but fix it before you send the file. See [Works N
 - In Collsoft's import wizard, map each column once (for example Annual Leave hours to annual leave). Collsoft only imports the columns you map.
 - A name that starts with = + - or @ gets a ' in front, so a spreadsheet shows it as text.
 
+Every download, draft or final, is kept as a record for your organisation: the file and the lines in it. So you can always check later what was in a file you sent to payroll.
+
 ## Common questions
 
 **Can I import the CSV into Collsoft?**

@@ -10,6 +10,19 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 12 December 2026
+
+- **Roster, which week am I on:** the heading now shows the whole week, for example **Mon 14 – Sun 20 Dec 2026**, with **This week**, **Next week** or **Last week** under it. The shift card's date says the same. [Roster]({{ site.baseurl }}/docs/app/roster/#the-views)
+- **Back where you left off:** signing in again takes you to the page you were last on, and the roster opens on the week you last looked at, for up to 7 days. [Roster]({{ site.baseurl }}/docs/app/roster/#back-where-you-left-off)
+- **Roster, Full screen:** fill the screen with the roster, or open a view-only copy on a second screen that refreshes by itself. [Roster]({{ site.baseurl }}/docs/app/roster/#full-screen-and-a-second-screen)
+- **Request leave, who else is off:** the list of colleagues already off on your dates now works for everyone who signs in. Before, it was always empty outside the demo. [Wallchart]({{ site.baseurl }}/docs/app/wallchart/#what-staff-see)
+- **Sending from the app:** sign-in links to staff, staff and team messages, **Share** on the roster and WhatsApp sends work again. Since 1 December the browser had been blocking them.
+- **Keeping an admin:** you can't make your own staff record inactive, and a change that would leave your organisation with no active admin is refused. Someone whose record is inactive sees **You can't get in yet** when signing in, not a new organisation. [Employees]({{ site.baseurl }}/docs/app/employees/) · [Signing in]({{ site.baseurl }}/docs/app/signing-in/#you-cant-get-in-yet)
+- **Room tablet PIN:** **Save PIN** in My Settings works in the browser. Before, it always failed. [My Settings]({{ site.baseurl }}/docs/app/my-settings/#room-tablet-pin)
+- **Payroll downloads:** each pay file you download is kept as a record for your organisation. [Payroll]({{ site.baseurl }}/docs/app/payroll/#what-is-in-the-csv)
+- **Childcare menu:** the child screens now sit in one **Childcare** section of the menu, in six groups. [Settings]({{ site.baseurl }}/docs/app/settings/#childcare)
+- **Parent app:** **Coming up** shows the centre's events and closures, with **Add to my calendar**. Messages take photos, PDFs and videos, and can be searched. Parents can answer the room on a learning story. [Parent app]({{ site.baseurl }}/docs/app/parent-app/)
+
 ## 11 December 2026
 
 - **Practice copy warning:** after a Timetastic practice import, every page shows a yellow bar saying you are in a practice copy, with a **Switch to …** button back to your live organisation. Before, the Scheduler just looked empty. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/)
