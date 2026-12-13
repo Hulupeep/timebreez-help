@@ -22,6 +22,8 @@ These screens are in the **Childcare** section of the menu. They show when the c
 
 *Example:* Friday: approve this week's Toddlers stories.
 
+**Set up** (managers): the button beside **Room plans** opens **Learning set-up**: which frameworks and approaches stories link to, your centre's own curriculum, the questions a story answers, photos on stories, and AI story drafts. This used to be under **Settings**, **Childcare**.
+
 ## Room plans
 
 **What it is for:** planning a room's week against Aistear or Síolta goals.

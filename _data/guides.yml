@@ -647,12 +647,12 @@
   - manager
   access: A manager or admin at a centre with childcare switched on.
   steps:
-  - On a computer open **Settings**, then **Childcare**, and find **Room tablets**.
+  - On a computer open **Childcare**, then **Room phones and teams**, and find **Room tablets**.
   - Under **Enrol a tablet**, pick the room and type a name for the phone.
   - Tap **Get an enrolment code**.
   - On the room phone open timebreez.com/child-device/enrol and type the code.
   note: The code works once and runs out after 10 minutes. Each member of staff then sets their own **Room tablet PIN** in My settings.
-  appPath: /settings
+  appPath: /children/room-phones
   articlePath: /room-phone/#set-up-a-room-phone
   updatedAt: '2026-12-13'
 - id: room-phone-lost
@@ -668,11 +668,11 @@
   - manager
   access: A manager or admin at a centre with childcare switched on.
   steps:
-  - Open **Settings**, then **Childcare**, and find **Room tablets**.
+  - Open **Childcare**, then **Room phones and teams**, and find **Room tablets**.
   - Beside the phone tap **Report lost** and type the reason.
   - Enrol the replacement phone with a new code.
   note: The lost phone stops working. You can also reset the room PINs of the staff who used it.
-  appPath: /settings
+  appPath: /children/room-phones
   articlePath: /room-phone/#a-lost-or-broken-phone
   updatedAt: '2026-12-13'
 - id: room-phone-check-in

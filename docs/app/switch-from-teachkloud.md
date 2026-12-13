@@ -36,7 +36,7 @@ Room staff who only need the phone: see [Room phone]({{ site.baseurl }}/docs/app
 
 **Status:** Ready  
 **In TeachKloud:** Staff app: each person signed in to the TeachKloud app.  
-**In Timebreez:** Office web: Settings, then Childcare, then Enrol a tablet. Then on the room phone.
+**In Timebreez:** Office web: Childcare, then Room phones and teams, then Enrol a tablet. Then on the room phone.
 
 1. Office: pick **Room tablet** and the room, type a name like "Toddlers phone".
 2. Tap **Get an enrolment code**.
@@ -53,7 +53,7 @@ Done once per phone. The code works once and runs out after 10 minutes.
 
 **Status:** Ready  
 **In TeachKloud:** Staff: room and restricted login per staff member.  
-**In Timebreez:** Office web: Settings, then Childcare, then Room team.
+**In Timebreez:** Office web: Childcare, then Room phones and teams (under Checks and records), then Room team.
 
 1. Pick the person and the room.
 2. Pick what they do: **Room staff**, **Room lead** or **Can give medicine**.
