@@ -14,17 +14,16 @@ Two places: the **room phone** (shared, one per room; each person taps their nam
 
 **Ready** = working now. **Ready, switch on first** = built, needs a setting or data first. **Coming** = not built yet.
 
-Pictures are from the Timebreez test centre with made-up children.
+Pictures are from the Timebreez test centre with made-up children. Last checked 14 December 2026.
 
-Room staff who only need the phone: see [Room phone]({{ site.baseurl }}/docs/app/room-phone/).
-
-## Before day one
+## What has to be in place
 
 - Children, guardians and bookings imported from your TeachKloud children export (**Children**, **Import from a file**).
 - Allergies, medicine forms and funding schemes typed in. They are not in the TeachKloud export.
 - The Irish rule pack picked, and staff qualifications recorded, so the ratio reads "met".
 - One phone enrolled per room, everyone on the **Room team**, everyone's PIN set, and "Can give medicine" for the right people.
-- Cleaning sheets and the school collection list set up.
+- Your TeachKloud records downloaded and added to **Old records**, so you can still show them later.
+- Cleaning sheets and school pick-ups set up.
 - Parents invited to the parent app.
 - Room phones can reach timebreez.com on your network.
 
@@ -35,15 +34,15 @@ Room staff who only need the phone: see [Room phone]({{ site.baseurl }}/docs/app
 ### Set up a room phone
 
 **Status:** Ready  
-**In TeachKloud:** Staff app: each person signed in to the TeachKloud app.  
-**In Timebreez:** Office web: Settings, then Childcare, then Enrol a tablet. Then on the room phone.
+**In TeachKloud:** Staff app: each person signed in to the TeachKloud app on a device.  
+**In Timebreez:** Office web: Settings, then Childcare, then Room tablets. Then on the room phone.
 
-1. Office: pick **Room tablet** and the room, type a name like "Toddlers phone".
+1. Office: tap **Enrol a tablet**, pick **Room tablet** and the room, type a name like "Toddlers phone".
 2. Tap **Get an enrolment code**.
 3. On the room phone open **timebreez.com/child-device/enrol** and type the 10-letter code.
-4. Each staff member sets their own 6-digit PIN once: **My settings**, then **Room tablet PIN**.
+4. Each staff member sets their own 6-digit PIN once, on the office computer: **My settings**, then **Room tablet PIN**.
 
-*Example:* The Toddlers phone is shared. Nobody signs in on it. Each time Aoife records something, she taps her name and types her PIN, so the record says Aoife.
+*Example:* The Toddlers phone stays in the room. Nobody signs in on it. Aoife taps her name and types her PIN, so the record says Aoife.
 
 Done once per phone. The code works once and runs out after 10 minutes.
 
@@ -56,10 +55,23 @@ Done once per phone. The code works once and runs out after 10 minutes.
 **In Timebreez:** Office web: Settings, then Childcare, then Room team.
 
 1. Pick the person and the room.
-2. Pick what they do: **Room staff**, **Room lead** or **Can give medicine**.
+2. Pick what they do: **Room staff**, **Room lead**, **Can give medicine**, **Person in charge** or **Manager**.
 3. Tap Add. Only people listed here can record on that room's phone.
 
 *Example:* Ciara covers Toddlers and Wobblers. Add her to both. She can give medicine in Toddlers only, so add "Can give medicine: Toddlers".
+
+
+
+### Take the one-minute tour
+
+**Status:** Ready  
+**In TeachKloud:** Nothing like it.  
+**In Timebreez:** Office web: Childcare menu, Start here.
+
+1. Open **Start here**. Five things to see, about a minute each.
+2. Each one says what you do in your existing app, what it is here, and has a button that opens the page.
+
+*Example:* First morning: the manager opens Start here, taps "Open today's rooms", then "Open the ratio proof".
 
 
 
@@ -75,11 +87,11 @@ Done once per phone. The code works once and runs out after 10 minutes.
 1. Tap the child's name (or **Check in** beside it).
 2. Tap **Check … in**.
 3. Pick who dropped them off from the child's list, or **Someone else / skip**.
-4. Tap your name, type your PIN.
+4. Tap your name, type your PIN. It sends on the sixth digit.
 
 *Example:* Cian arrives at 08:05 with his mum. Two taps, pick "Sinead (mother)", your PIN. The time is recorded for you.
 
-The green line confirms it: who came in, when, who dropped off and who recorded it.
+The green line confirms who came in, when, who dropped off and who recorded it. Want the parent to sign with a finger at drop-off? It is off; the office can turn it on from the Roll book page.
 
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-checkin-dropped-by.jpg" alt="Room phone: Check a child in" width="260">
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-register-after.jpg" alt="Room phone: Check a child in" width="260">
@@ -110,7 +122,8 @@ Only children booked for today are counted as expected.
 1. Tap the child.
 2. Tap **Mark … absent**.
 3. Pick the reason: Sick, Holiday, Family reasons, Not known, Other.
-4. Tap **Mark absent**, then your name and PIN.
+4. Got a note from home? Tap **Add a photo of a note**. Only the office can open it.
+5. Tap **Mark absent**, then your name and PIN.
 
 *Example:* Alice's dad texts that she has a temperature. Mark her absent, reason Sick. No health details go here, just the reason.
 
@@ -123,16 +136,16 @@ Parents can also tell the room from the parent app; it shows on the register.
 
 **Status:** Ready  
 **In TeachKloud:** Dashboard: today's attendance. Roster: Ratios page (a month picker).  
-**In Timebreez:** Room phone: top of every tab.
+**In Timebreez:** Room phone: top of every tab, and the Staff tab.
 
 1. Look at the top: **N in the room**, not in yet, absent, gone home.
 2. The box under it gives the live ratio: green when met, red when short, with how many adults are missing.
+3. **Staff** tab: which adults are in the room now and who counts. Covering from another room? Tap **I'm covering here**.
 
-*Example:* Two children in and no adult signed in to the room: the phone says "Ratio short, short by 1 adult" straight away, not at the end of the month.
-
-The ratio is checked against the Irish rules and kept every 15 minutes (see Ratio proof).
+*Example:* Two children in and no adult in the room: the phone says "Ratio short, short by 1 adult" straight away.
 
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-register-after.jpg" alt="Room phone: See who is in and the ratio" width="260">
+<img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-staff.jpg" alt="Room phone: See who is in and the ratio" width="260">
 
 
 ### See allergies at a glance
@@ -156,20 +169,21 @@ The ratio is checked against the Irish rules and kept every 15 minutes (see Rati
 
 **Status:** Ready  
 **In TeachKloud:** Daily records, then Sleep check: asleep, woke, checked every N minutes, colour, position, breathing.  
-**In Timebreez:** Room phone: Care tab to put them down, then Sleep tab for checks.
+**In Timebreez:** Room phone: Sleep tab.
 
-1. Care tab: tap the children, tap **Asleep**, pick Cot, Floor bed or Mat, then your PIN.
-2. Sleep tab: each child shows "Next check by" the time.
-3. Tap **Record check** (or **Check all N sleeping**).
-4. Pick Position, Colour and Breathing. Tap **Record check**, then your PIN.
+1. Tap **Start a nap**, tap the children, tap **Asleep**.
+2. Pick Cot, Floor bed or Mat, then your PIN.
+3. Each sleeping child shows **Next check by** a time.
+4. Tap **Record check**, pick Position, Colour and Breathing, then your PIN.
 5. When they wake, tap **Awake**, then your PIN.
 
-*Example:* Cian and Alfie go down at 12:30. The phone says check every 10 minutes. At 12:40 tap Check all, Back, Normal, Normal, PIN. If anyone is pale, close and record that child on their own.
+*Example:* Alfie goes down at 12:30. The phone says "Check every 10 minutes" and "Next check by 12:40". At 12:40: Record check, Back, Normal, Normal, PIN.
 
-The check interval comes from the Irish rule pack. An overdue check shows on the phone.
+Naps now start on the Sleep tab, not the Care tab.
 
+<img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-sleep-empty.jpg" alt="Room phone: Do a sleep check" width="260">
+<img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-nap-pick.jpg" alt="Room phone: Do a sleep check" width="260">
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-sleep.jpg" alt="Room phone: Do a sleep check" width="260">
-<img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-sleep-check.jpg" alt="Room phone: Do a sleep check" width="260">
 
 
 ### Record a meal
@@ -195,13 +209,14 @@ The check interval comes from the Irish rule pack. An overdue check shows on the
 **In Timebreez:** Room phone: Care tab.
 
 1. Tap the child.
-2. Tap **Nappy** (or **Toilet**).
-3. Pick Wet, Dirty or Dry. Tick Cream applied if used.
-4. Tap **Log nappy**, then your PIN.
+2. Tap **Nappy**, or **Toilet** for a child out of nappies.
+3. Nappy: Wet, Dirty or Dry, and tick Cream applied if used. Toilet: Wet, Dirty, Dry or Tried.
+4. Tap **Log**, then your PIN.
 
 *Example:* Nappy round at 10:00: pick the four children, Nappy, Wet, PIN.
 
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-care-nappy.jpg" alt="Room phone: Record a nappy or toilet visit" width="260">
+<img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-care-toilet.jpg" alt="Room phone: Record a nappy or toilet visit" width="260">
 
 
 ### Record a bottle
@@ -236,6 +251,22 @@ Temperatures are health records: only staff who need them can read them later.
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-care-temperature.jpg" alt="Room phone: Take a temperature" width="260">
 
 
+### Record a child's mood
+
+**Status:** Ready  
+**In TeachKloud:** Daily records: mood for the day.  
+**In Timebreez:** Room phone: Care tab.
+
+1. Tap the child.
+2. Tap **Mood**.
+3. Pick Happy, Calm, Quiet, Tired, Unsettled or Upset.
+4. Tap **Log mood**, then your PIN.
+
+*Example:* Alfie was unsettled after drop-off and happy by snack. Two entries, and his mum reads both in his day.
+
+<img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-care-mood.jpg" alt="Room phone: Record a child&#x27;s mood" width="260">
+
+
 ### Add a note to a child's day
 
 **Status:** Ready  
@@ -248,6 +279,8 @@ Temperatures are health records: only staff who need them can read them later.
 
 *Example:* "Played in the sand pit all morning." It goes in the child's day for the parent summary.
 
+You choose on the note whether parents see it.
+
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-care-note.jpg" alt="Room phone: Add a note to a child&#x27;s day" width="260">
 
 
@@ -257,14 +290,14 @@ Temperatures are health records: only staff who need them can read them later.
 **In TeachKloud:** Daily records, then Medication: name, expiry, condition, signatures.  
 **In Timebreez:** Office web first (Medicines page), then Room phone: Medicine tab.
 
-1. Office: on **Medicines**, pick the child and record the parent's signed form (medicine, dose, how often, until when).
+1. Office: **Medicines** opens on today's list. Pick a child to record the parent's signed form.
 2. Room phone: **Medicine** tab, **Open medicine list**, your name and PIN.
-3. Tap the child's medicine, **Given**, tick the checks, **Next**.
-4. Your PIN, then a second staff member confirms with their PIN.
+3. Tap the medicine, **Given**, tick the checks, **Next**.
+4. Your PIN, then a second staff member confirms with theirs.
 
-*Example:* Orla needs Calpol at 14:00. The form is on file, so Aoife gives it and Ciara witnesses with her own PIN. Too soon after the last dose? The phone says so.
+*Example:* Orla needs Calpol at 14:00. Aoife gives it and Ciara witnesses with her own PIN. Too soon after the last dose? The phone says so.
 
-Only staff marked "Can give medicine" can open the list.
+Only "Can give medicine" staff can open the list. It hides after 30 seconds.
 
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-medicine.jpg" alt="Room phone: Give a medicine" width="260">
 
@@ -277,14 +310,14 @@ Only staff marked "Can give medicine" can open the list.
 
 1. Tap **Record an incident** and pick the child.
 2. Pick the kind (Fall, Bump, Bite…) and when.
-3. Say where, what happened and whether first aid was given. The bottom line says what is still needed.
-4. Save, then record which parent was told, how and by whom.
+3. Say where and what happened, mark where on the body, first aid, who saw it.
+4. Save. Later tap **Open today's incidents** with your PIN and record which parent was told.
 
-*Example:* Cian trips on the mat at 10:20. Fall, 10 minutes ago, play mat, plaster given. At pick-up, record "told his mum in person".
+*Example:* Cian trips on the mat at 10:20. Fall, play mat, plaster given. At pick-up, record "told his mum in person".
 
-Different from TeachKloud: the parent does not sign on their phone yet. Staff record who was told. Parent sign-off on the phone is coming, not dated yet.
+Parents do not sign on their own phone yet; staff record who was told.
 
-<img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-incident-new.jpg" alt="Room phone: Record an accident or incident" width="260">
+<img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-incident.jpg" alt="Room phone: Record an accident or incident" width="260">
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-incident-form.jpg" alt="Room phone: Record an accident or incident" width="260">
 
 
@@ -294,15 +327,17 @@ Different from TeachKloud: the parent does not sign on their phone yet. Staff re
 **In TeachKloud:** Learning stories: per child, linked to Aistear or Síolta.  
 **In Timebreez:** Room phone: Learning tab.
 
-1. Tap **New learning story**.
-2. Pick the children and say what you saw.
-3. Link it to an Aistear or Síolta goal and save. A room lead approves it before families see it.
+1. Tap **New learning story** and pick the children.
+2. Say what you saw. Add up to 4 photos if the office has switched story photos on.
+3. Link it to a goal (Aistear, Síolta, or an approach the office ticked, such as Montessori) and save.
+4. A room lead approves it before families see it.
 
 *Example:* Zach builds a tower taller than himself and counts the blocks. Write it, link it to Aistear "Exploring and thinking".
 
-Photos on stories are coming after the data protection check, not dated yet.
+Story photos are built, off until the office switches them on.
 
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-learning.jpg" alt="Room phone: Write a learning story" width="260">
+<img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-learning-new.jpg" alt="Room phone: Write a learning story" width="260">
 
 
 ## Pick-up
@@ -320,6 +355,8 @@ Photos on stories are coming after the data protection check, not dated yet.
 
 *Example:* Granny comes for Cian. She is on his list, so she shows. Someone not on the list? Do not hand over; call the person in charge, as the phone says.
 
+The phone says it plainly: "Not on the list? Don't hand over. Call the person in charge."
+
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-checkout.jpg" alt="Room phone: Check a child out" width="260">
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-after-checkout.jpg" alt="Room phone: Check a child out" width="260">
 
@@ -328,15 +365,15 @@ Photos on stories are coming after the data protection check, not dated yet.
 
 **Status:** Ready  
 **In TeachKloud:** Collection list: by class (1st to 6th), daily and weekly, print.  
-**In Timebreez:** Office web: Collection list (set up schools and classes). Room phone: tick children at the school gate.
+**In Timebreez:** Office web: Childcare menu, Every day, then Collection list. Room phone: Pick-up tab (shows on days with a pick-up).
 
-1. Office: on **Collection list**, set up each school, class and child once.
-2. Print or download the day or the week, class by class.
-3. At the school, staff tick each child on the room phone; the office page shows where each child is.
+1. Office: **Week and set-up**, then **Add a pick-up** for each child, or upload your spreadsheet.
+2. **The day** shows today's list by class. **Download this list** to print.
+3. At the school, staff tick each child on the room phone's **Pick-up** tab, then PIN.
 
-*Example:* Afterschool, 14:40: the list shows 1st Class, 3 children. Tick each one as they come out; anyone not collected stands out.
+*Example:* Afterschool, 14:40: 1st Class, 3 children. Tick each one as they come out; anyone not collected stands out.
 
-Built and on the test centre. First check on a real school day is Mon 14 Dec.
+Set-up has its own tab and takes a spreadsheet. Parents see the collection in their app.
 
 
 
@@ -347,15 +384,44 @@ Built and on the test centre. First check on a real school day is Mon 14 Dec.
 
 **Status:** Ready  
 **In TeachKloud:** Dashboard: attendance, priorities, recent activity, birthdays.  
-**In Timebreez:** Office web: Today.
+**In Timebreez:** Office web: Childcare menu, Every day, then Today.
 
-1. Open **Today**. It says how many children are in.
-2. Work down **Needs you**: each line says what is waiting and for whom.
-3. Quick buttons: Message families, Add an event, Sign in a visitor, Checklists.
+1. Open **Today**. The top line says how many booked children are in.
+2. Work down the numbered **Start here** lines: unread parent messages, stories to approve, bills still owed.
+3. Under it: every room's numbers and ratio, then **Needs you**.
 
-*Example:* 09:00: Today shows 2 forms waiting for a signature and one room short. Deal with those first.
+*Example:* 09:00: 3 parent messages not read, 3 stories waiting, and what is still owed for December. Start at line 1.
 
-Different from TeachKloud: no billing snapshot on this page yet (Billing page has it).
+The money owed is now on this page.
+
+
+
+### Move children between rooms
+
+**Status:** Ready  
+**In TeachKloud:** Children: change room. Roster: ratios checked by month.  
+**In Timebreez:** Office web: Childcare menu, Every day, then Room balance. Room phone: Register tab.
+
+1. Office: **Room balance** lists every room short of an adult right now.
+2. Tap **Move children out**, tick the children, pick the room. Both rooms' ratios show before you confirm.
+3. In the room: **Move children to another room** on the Register tab, with your PIN.
+
+*Example:* Baby Room is short by one at 13:00. Move the two oldest to Wobblers for the afternoon.
+
+<img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-move.jpg" alt="Room phone: Move children between rooms" width="260">
+
+
+### Breaks and cover
+
+**Status:** Ready  
+**In TeachKloud:** Roster: staff ratios (no break cover in TeachKloud).  
+**In Timebreez:** Office web: Childcare menu, Every day, then Breaks and cover. Room phone: Staff tab.
+
+1. Pick the room and day. Anyone working too long without a break is listed first.
+2. Tap **Add break** and **Add cover** for each person.
+3. **What happened** shows the breaks as they were really taken on the room phone.
+
+*Example:* Sinead works 13:00 to 18:00 with no break planned. Add 15 minutes at 15:30 and put Ciara down to cover, so the room stays in ratio.
 
 
 
@@ -363,12 +429,13 @@ Different from TeachKloud: no billing snapshot on this page yet (Billing page ha
 
 **Status:** Ready  
 **In TeachKloud:** Attendance: download a room's day (Excel).  
-**In Timebreez:** Office web: Roll book.
+**In Timebreez:** Office web: Childcare menu, Every day, then Roll book.
 
 1. Pick the room and the day.
-2. Tap **Download roll book** (or Download ratio proof).
+2. Tap **Download roll book** (or **Download ratio proof**).
+3. Optional: **Turn signatures on** to have the adult sign with a finger at drop-off and collection. It is off until you do.
 
-*Example:* The inspector asks for Toddlers on Friday: Toddlers, 11 Dec, Download. Every arrival, departure and absence, who recorded it and who collected.
+*Example:* The inspector asks for Toddlers on Friday: Toddlers, 11 Dec, Download.
 
 
 
@@ -376,7 +443,7 @@ Different from TeachKloud: no billing snapshot on this page yet (Billing page ha
 
 **Status:** Ready  
 **In TeachKloud:** Attendance: add a record for a past date.  
-**In Timebreez:** Office web: Roll book.
+**In Timebreez:** Office web: Childcare menu, Every day, then Roll book.
 
 1. Pick the room and day, find the child.
 2. Tap **Correct this day**, enter the times and who dropped off or collected, attach evidence if you have it.
@@ -390,7 +457,7 @@ Different from TeachKloud: no billing snapshot on this page yet (Billing page ha
 
 **Status:** Ready  
 **In TeachKloud:** Daily records: filter by room, child, date and type, download a report.  
-**In Timebreez:** Office web: Daily records.
+**In Timebreez:** Office web: Childcare menu, Every day, then Daily records.
 
 1. Pick the room, child and days.
 2. Tap a type (Sleep check, Meal, Nappy…) to narrow it.
@@ -404,7 +471,7 @@ Different from TeachKloud: no billing snapshot on this page yet (Billing page ha
 
 **Status:** Ready  
 **In TeachKloud:** Attendance analytics and Insights: check-ins, absences, reasons, joiners and leavers, hours per child.  
-**In Timebreez:** Office web: Attendance insights.
+**In Timebreez:** Office web: Childcare menu, Every week, then Attendance insights.
 
 1. Pick the period and room.
 2. Read totals, absence reasons and who joined or left. Download it.
@@ -417,7 +484,7 @@ Different from TeachKloud: no billing snapshot on this page yet (Billing page ha
 
 **Status:** Ready, switch on first  
 **In TeachKloud:** Roster, then Ratios: a month page.  
-**In Timebreez:** Office web: Ratio proof.
+**In Timebreez:** Office web: Childcare menu, Checks and records, then Ratio proof.
 
 1. Pick the room and day.
 2. Read the verdict and every short quarter-hour, with the rule it was judged against.
@@ -432,16 +499,17 @@ The ratio needs the Irish rule pack picked and staff qualifications recorded, or
 ### Add, find, move and archive children
 
 **Status:** Ready  
-**In TeachKloud:** Children: list, Add child, Bulk upload, next room and date, Archive.  
-**In Timebreez:** Office web: Children.
+**In TeachKloud:** Children: list, Add child, Bulk upload, photo, profile, next room and date, Archive.  
+**In Timebreez:** Office web: Childcare menu, Children's records, then Children.
 
-1. Search or filter by room.
-2. **Add a child**: room, date of birth, guardians. Or **Import from a file** (the TeachKloud children export).
-3. On a child: set the next room and the move date, or mark as left (the record is kept).
+1. Search by name, child code or parent. **Add a child** or **Import from a file**.
+2. On a child: photo, key educator, next room and move date, mark as left or bring back.
+3. **Full profile**: doctor, immunisations, diet, who may collect. **Download profile** prints it.
+4. Per child: let parents update their own contact details.
 
 *Example:* Ruby moves from Wobblers to Toddlers on 4 January: set next room Toddlers, date 4 Jan.
 
-Not carried over yet: child photo and "parent may edit the enrolment form".
+Child photo, full profile and parents keeping their own details are built.
 
 
 
@@ -449,7 +517,7 @@ Not carried over yet: child photo and "parent may edit the enrolment form".
 
 **Status:** Ready  
 **In TeachKloud:** Attendance, then Schedule: per child, per room, month view, Excel.  
-**In Timebreez:** Office web: Bookings.
+**In Timebreez:** Office web: Childcare menu, Children's records, then Bookings.
 
 1. **By child**: set the weekly days and times.
 2. **Room month**: see the whole room, change one day or every Friday, download the month.
@@ -492,11 +560,11 @@ Allergies are not in the TeachKloud export: they are entered here before day one
 
 **Status:** Ready, switch on first  
 **In TeachKloud:** Billing parents: rates, packages, funded hours, holidays.  
-**In Timebreez:** Office web: Billing.
+**In Timebreez:** Office web: Childcare menu, Every week, then Billing.
 
-1. **Fees**: set rates and packages once.
+1. **Fees**: set rates and packages once. **Extras**: one-off charges such as a trip.
 2. **Bills**: pick the month, **Prepare bills**. It is a preview until you issue.
-3. Funded hours and closures are taken off, with the working shown. Parents see and pay on their phone.
+3. Funded hours and closures are taken off, with the working shown. **Payments** and **Reports** show who has paid and what is owed.
 
 *Example:* December: Prepare bills, check three families, issue. Each bill shows hours booked, ECCE hours taken off and the Christmas closure.
 
@@ -508,14 +576,15 @@ Needs fees entered and your centre's own Stripe account connected before parents
 
 **Status:** Ready, switch on first  
 **In TeachKloud:** Attendance, then Schemes: scheme and hours per child, under-attendance.  
-**In Timebreez:** Office web: Funding.
+**In Timebreez:** Office web: Childcare menu, Every week, then Funding.
 
-1. On a child, record the scheme and hours per week.
-2. The Funding page lists who is below their funded hours first, with the reason behind each number.
+1. **Record a scheme**: the child, the scheme and the hours per week.
+2. The page lists who is below their funded hours first, with the working behind each number.
+3. **Add the earlier weeks** for weeks kept in TeachKloud. Pause a child's funding when they are away with agreement.
 
 *Example:* Week 8 of term: Funding shows two ECCE children under their hours, so you ring the families before the claim.
 
-Your centre needs the Irish rule pack 1.2.0 (it has the schemes), and schemes are typed in per child: they are not in the TeachKloud export.
+Schemes are typed in per child (not in the TeachKloud export). Needs the Irish rule pack 1.2.0.
 
 
 
@@ -523,11 +592,11 @@ Your centre needs the Irish rule pack 1.2.0 (it has the schemes), and schemes ar
 
 **Status:** Ready, switch on first  
 **In TeachKloud:** Compliance, then Checklists: area, frequency, product.  
-**In Timebreez:** Office web: Cleaning sheets (set up). Room phone: tick each line.
+**In Timebreez:** Office web: Childcare menu, Every day, then Cleaning sheets (set up). Room phone: Cleaning tab (shows when a sheet is due).
 
-1. Set up each sheet once: area, lines, how often, product.
-2. Staff tick lines on the room phone as they go.
-3. The page shows what is done, who did it and when; download for the file.
+1. Tap **New checklist** and start from a template, such as Bathroom or Nappy room.
+2. Staff answer each line on the room phone's **Cleaning** tab, with their PIN.
+3. The page shows what is done, who did it and when. Download or print for an inspector.
 
 *Example:* Nappy room sheet, every day: change mat wiped, bin emptied. Ticked at 11:00 by Ciara.
 
@@ -552,7 +621,7 @@ Your sheets need setting up once before day one.
 
 **Status:** Ready  
 **In TeachKloud:** Visitor log. Training and meeting logs.  
-**In Timebreez:** Office web (or phone): Visitors, and Training.
+**In Timebreez:** Office web: Visitors (Every day), and Training (Checks and records).
 
 1. **Visitors**: sign in anyone who is not a child, parent or staff; sign out when they leave.
 2. **Training**: log a course once for everyone who went; what expires in 60 days shows first.
@@ -585,7 +654,7 @@ Your sheets need setting up once before day one.
 
 *Example:* New safe sleep policy: publish, room staff sign, the page lists the two still to sign.
 
-Brand new: needs "Turn on staff sign-off" first. Not yet checked end to end by the test robot.
+Needs "Turn on staff sign-off" first. Anything waiting for a signature then shows on the Today page.
 
 
 
@@ -593,7 +662,7 @@ Brand new: needs "Turn on staff sign-off" first. Not yet checked end to end by t
 
 **Status:** Ready  
 **In TeachKloud:** Accident forms: download, comments, analytics by time and day.  
-**In Timebreez:** Office web: Incidents.
+**In Timebreez:** Office web: Childcare menu, Every day, then Incidents.
 
 1. Incidents where no parent has been told come first.
 2. Filter by room or child, add comments, download.
@@ -607,15 +676,15 @@ Brand new: needs "Turn on staff sign-off" first. Not yet checked end to end by t
 
 **Status:** Ready  
 **In TeachKloud:** Learning stories, Learning story analysis, Plans, developmental checklists.  
-**In Timebreez:** Office web: Learning stories, Room plans, Development.
+**In Timebreez:** Office web: Childcare menu, Learning: Learning stories, Room plans, Development.
 
-1. **Learning stories**: approve before families see them; see which goals each child was observed in.
-2. **Room plans**: plan the week against Aistear or Síolta goals.
-3. **Development**: note what a child does against the milestones for their age.
+1. **Learning stories**: **Approve and share with families**; the Coverage tab shows which goals each child was seen in.
+2. **Room plans**: plan the week, each activity linked to a goal.
+3. **Development**: note what a child does against the HSE milestones for their age.
 
 *Example:* Friday: approve this week's Toddlers stories and plan next week's activities against two Aistear goals.
 
-Only Aistear and Síolta for now; TeachKloud also lists Montessori and others.
+Montessori, HighScope and your own curriculum can be added in Settings.
 
 
 
@@ -626,16 +695,17 @@ Only Aistear and Síolta for now; TeachKloud also lists Montessori and others.
 
 **Status:** Ready  
 **In TeachKloud:** Messages: all parents, selected parents, a group; reply to parents.  
-**In Timebreez:** Office web: Families. Parents use the parent app.
+**In Timebreez:** Office web: Childcare menu, Parents, then Families. Room phone: Messages tab.
 
 1. Open **Families**. New replies come first.
-2. Send to all parents, one room, or chosen families. Attach a PDF, photo or video.
-3. Parents reply from the parent app; the room sees it.
+2. Send to one family, a room, or all parents. Attach a PDF, photo or video.
+3. The room reads and answers on the phone's **Messages** tab, opened with a PIN.
 
 *Example:* Snow day: one message to all parents at 07:00. Ella's mum replies "thanks", and it sits in her thread.
 
-Staff-to-staff messages and family group chat are built and off by default; switch on in Settings if wanted.
+Rooms answer on the room phone. Staff messages and group chats are off until switched on.
 
+<img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-messages.jpg" alt="Room phone: Message parents" width="260">
 
 
 ### Events and closures
@@ -682,26 +752,39 @@ Staff-to-staff messages and family group chat are built and off by default; swit
 
 **Status:** Ready, switch on first  
 **In TeachKloud:** Children: Invite parent to app.  
-**In Timebreez:** Office web: Families.
+**In Timebreez:** Office web: Childcare menu, Parents, then Families, Parents tab.
 
 1. Invite each guardian by email. They sign in and see only their own children.
-2. In the app: today's day for their child, messages, notices, bills, and "Tell the room Orla won't be in".
+2. In the app: their child's day, messages, notices, bills, and "Tell the room Orla won't be in".
+3. Not sure what they see? **Start here**, then **What a parent sees** shows one parent's own view. Nothing is sent.
 
 *Example:* Una gets the invite, signs in, sees Orla is in since 08:10 and reads her day at lunchtime.
 
-Every family needs an invite before switch-over.
+Every family needs an invite before switch-over (rollout plan owned separately).
+
+
+
+### Keep your TeachKloud records
+
+**Status:** Ready  
+**In TeachKloud:** Reports and downloads from each TeachKloud page.  
+**In Timebreez:** Office web: Childcare menu, Start here, then Old records.
+
+1. Download each kind of record from TeachKloud before it is switched off: attendance, daily records, incidents, signed forms, learning.
+2. Tap **Add a file** and say which kind it is.
+3. The list at the top shows which kinds you have kept and which are still missing.
+
+*Example:* An inspector asks in March about an accident form from October. It is in Old records, as downloaded.
+
+Do this before the TeachKloud subscription ends.
 
 
 
 ## Not carried over, on purpose
 
-- Educator Pal (AI activity ideas): not needed to switch.
 - TeachKloud roster, leave and TOIL: replaced by the Timebreez rota, leave and payroll.
 - Child gender: left out on purpose; it is not needed to care for or bill a child.
 
 ## Coming, not built yet
 
-- A parent signing the accident form on their phone. Staff record who was told, how and by whom meanwhile.
-- Photos on learning stories and a child photo, after the data protection check.
-- A billing snapshot on the Today page. It is on the Billing page meanwhile.
-- Learning frameworks beyond Aistear and Síolta.
+- A parent signing the accident form on their own phone. Staff record who was told, how and by whom meanwhile.
