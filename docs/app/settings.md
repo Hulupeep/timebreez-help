@@ -17,7 +17,7 @@ On a computer, the settings are listed in a column on the left, grouped by the j
 | **Leave** | Leave Setup, Leave Types, Country Rules, Wallchart |
 | **Pay** | Pay Rules |
 | **Rota and rooms** | Rooms, Operating Hours, Scheduler, Staffing Rules, Programs (only when you have more than one), Attendance |
-| **Staff and messages** | Credentials, Messaging, Org Notifications |
+| **Staff and messages** | Credentials, Messaging, Support tickets (managers and admins), Security, Org Notifications |
 | **How Timebreez looks** | Vocabulary, Navigation, Features, Simple Mode |
 | **My settings** | My Notifications, Calendar |
 
@@ -142,6 +142,12 @@ Times are your organisation's local time. A message goes out within 15 minutes o
 
 ## Operating Hours
 
+### Logo
+
+At the top of the tab, add your organisation's logo: a PNG, JPEG or WebP image, under 1 MB. Replace it with **Replace image**, or take it away with **Remove logo**. For now the logo shows here only.
+
+If saving your opening hours fails, the page now says why.
+
 ### Special dates
 
 Public holidays, one-off closures and days with altered hours. Press **Add Date**, pick the date, choose **Public Holiday**, **Closure** or **Altered Hours**, give it a name, and add it. The list shows every date from 1 January this year on, so a closure for next January stays listed after you add it.
@@ -153,6 +159,20 @@ Each date can have one special date. If you add a date that already has one, you
 ### Close week
 
 **Close the week automatically when the new week starts.** Off unless an admin turns it on. When on, at midnight on Monday last week's roster closes itself if nobody closed it, and payroll sees **Closed automatically**. A week someone reopened stays open until a person closes it. Set the time zone for "midnight on Monday" in the box below it (Europe/Dublin unless you change it), then press **Save**. Only admins can change it. See [Close the week]({{ site.baseurl }}/docs/app/roster/#close-the-week).
+
+### Roster notice
+
+**How many days of notice should managers give before the first shift?** Off until an admin sets a number of days. When set, sharing a rota whose first shift is sooner than that shows "This rota gives less than the configured N-day notice before its first shift. You can still continue." The rota still shares. See [Share the week]({{ site.baseurl }}/docs/app/roster/#share-the-week).
+
+## Security
+
+Your own two-step sign-in, and for admins the switch **Everyone here must use two-step sign-in**. Admins also see a record of what Timebreez support looked at or fixed for your organisation, and why. See [Two-step sign-in]({{ site.baseurl }}/docs/app/signing-in/#two-step-sign-in).
+
+## Support tickets
+
+When staff send `/support` to the Timebreez bot on Telegram, each message becomes a ticket for your workplace. Your hired support agent answers it. **Settings**, **Support tickets** is a logbook for admins and managers: what staff sent and what the agent did. The one thing you can do there is **Mark the visit as done** on a ticket that needed someone to walk over and help.
+
+If support tickets are off, `/support` tells staff to email support@timebreez.com instead. If they are on but no support agent is hired yet, the page says so. Ask Timebreez to set either up.
 
 ## Features
 
@@ -171,11 +191,13 @@ Live floor and Insights are on for every organisation until an admin switches th
 
 ## Childcare
 
-**Childcare module: on** or **off**. It decides whether the child screens are in the menu. When it is on, they sit together in one **Childcare** section of the menu, in six groups: **Day to day**, **Children's records**, **Parents**, **Learning**, **Safety and compliance**, and **Money and funding**. The line under it says where the setting came from: the default for your business type, or the admin who set it and why. To change it, press **Switch on** or **Switch off**, type why, and confirm.
+**Childcare module: on** or **off**. It decides whether the child screens are in the menu. When it is on, they sit together in one **Childcare** section of the menu, in six groups that follow the day: **Every day**, **Parents**, **Children's records**, **Every week**, **Learning**, and **Checks and records**. Each group folds. Until you choose, **Every day** is open, and the group of the page you are on opens by itself. The line under it says where the setting came from: the default for your business type, or the admin who set it and why. To change it, press **Switch on** or **Switch off**, type why, and confirm.
 
-When it is on, three more parts show:
+When it is on, more parts show. An **On this page** list at the top jumps to each one.
 
 - **Country rules (policy pack):** the country rules your ratios are checked against. Pick one under **Use a pack**, choose the date it applies from, and press **Select pack**. It says whether a named reviewer has checked the rules, and lists any house rule that is stricter than the pack, with who approved it and why. With no pack, ratio checks show "no pack".
 - **Breaks and cover:** how staff breaks are planned and covered in the rooms. It is on the **Scheduler** tab. See [Breaks and cover]({{ site.baseurl }}/docs/app/break-cover/).
 - **Room tablets:** shared tablets for a room, or a parent kiosk. A tablet holds nobody's login; staff confirm each action with their [room tablet PIN]({{ site.baseurl }}/docs/app/my-settings/#room-tablet-pin). To add one, choose its use and room and press **Get an enrolment code**. The code works once, for a set number of minutes. On the tablet, open `/child-device/enrol`, type the code and press **Enrol**. If a tablet is lost, press **Report lost**, or **Revoke** to switch it off, and give a reason. If a switched-off tablet tries to sync, nothing is stored and you are shown whose PINs to reset.
+  When there are more than 4 tablets the list folds to one line, for example "14 devices: all active.", with **Show all**. The room team list folds the same way past 6 people. The enrol and add forms stay open.
+- **Messages:** two switches, off by default: staff messages between colleagues, and family group chats. See [Parents]({{ site.baseurl }}/docs/app/childcare-parents/#families).
 - **Centre settings:** for example how long a tablet check-in has to be confirmed, when a child counts as not arrived, and how many wrong PIN tries lock it.

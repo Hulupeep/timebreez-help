@@ -39,7 +39,7 @@ When you sign in again, Timebreez takes you back to the page you were last on, a
 2. In **By Staff**, press **+** in a person's cell for that day, or open **Staff Availability** on the left and drag them onto a day in their own row.
 3. A **Create Shift** card opens. Nothing is saved yet. The room is their home room if they have one; change it if they work elsewhere that day.
 4. The times start at 7:30am to 4:30pm. That is a suggestion only, not the person's own pattern. Set the shift they will actually work, then press **Create Shift**.
-5. Click a shift to change it, drag it to another day to move it, or hover and press the red **x** to remove it.
+5. Click a shift to change it, drag it to another day to move it, or hover and press the red **x** to remove it. In **By Staff** you can also drag a shift into another person's row to give it to them. Timebreez checks that person for leave and clashes first, and says "Shift moved to Mary Murphy on Tue 15 Dec". If they are on leave or already working, the shift stays where it was and the message says why.
 6. Press **Share** to send the week. You can copy the picture or a link, download it, or send it with the messaging apps your organisation switched on in **Settings, Messaging** (Telegram, Slack or Teams). See [Share the week](#share-the-week).
 
 There is no Publish button. A shift shows in the person's [My Schedule]({{ site.baseurl }}/docs/app/my-schedule/) as soon as you create it. When the week is over and the roster matches what really happened, [close the week](#close-the-week).
@@ -104,7 +104,7 @@ It copies last week's shifts onto the same days this week, and then lists everyt
 - **People who have left** are not copied.
 - **Shifts already there** are not added twice, so pressing it again is safe.
 
-The panel is green when everything was copied and amber when something was left out.
+The panel is green when everything was copied and amber when something was left out. The coverage warnings, the Timeline and the cover list update straight away after Fill from Last Week or Autofill; before, they showed the old week until the page was reloaded.
 
 **Example.** Last week Mary Murphy was on leave on Friday, so her Friday shift was cancelled. This week she is working, and Monday is a public holiday. Fill from Last Week copies her Friday shift back and leaves Monday empty for everyone, with a line saying so.
 
@@ -120,6 +120,7 @@ If Timebreez cannot check the person's leave for that day, Add Shift, Edit Shift
 
 - **Copy image**, **Copy link** and **Download** work for everyone.
 - **Send to Telegram group** opens Telegram so you can pick the staff group. **Send to Slack** and **Send to Teams** post to the staff channel set up in Settings. These buttons work as soon as Share opens; you do not need to press Copy link first.
+- If your organisation set a [roster notice]({{ site.baseurl }}/docs/app/settings/#roster-notice) and the week's first shift is sooner than that, Share warns "This rota gives less than the configured N-day notice before its first shift. You can still continue." You can still share it.
 - You only see the apps an admin switched on in **Settings, Messaging**. If none is on, Share says **Choose your messaging app in Settings → Messaging**.
 
 ## Rooms in By Room
@@ -200,6 +201,20 @@ Each choice is remembered in this browser. The roster also remembers whether you
 ## Coverage warnings
 
 If a room falls below the staff it needs, a warning shows on the roster. The warnings and the count start from today; days already gone are left out. Fix it before the day, or the same warning appears when someone's leave is approved.
+
+Coverage rules are set on **Compliance**, under **Coverage Rules**. A rule can run overnight, for example Reception, at least 1, 23:00 to 07:00 ("Ends 07:00 the next day."). It counts the people rostered on that room at that moment, in your organisation's time zone. A rule can also count only people with a job title or a verified credential, for example "Registered pharmacist". The roster, Compliance and leave approval all use the same count. Below the minimum is a breach; exactly the minimum is a warning.
+
+## Short rooms first
+
+Some organisations have a panel above the grid that lists the rooms short of staff, soonest first. It is off unless Timebreez switches it on for your organisation; to look at it once, open the Scheduler with `?layout=gaps` on the address.
+
+- The top line says how many rooms are short, for example "3 rooms are short of staff". Rooms with enough people across the day but fewer at some times are folded under "more to check".
+- Each room's row gives the day and times, for example "Mon 14: 2 short, 07:30 to 15:30".
+- Pick a row for the fixes: **Add staff to** the room opens the shift form with the room, day and short times filled in. It also lists who is not rostered that day with their hours left (press **Add** beside a name), and rooms with someone to spare at that time.
+- In a childcare centre, when the short day is today, **Move children** opens [Room balance]({{ site.baseurl }}/docs/app/room-balance/).
+- **Hide** folds the panel to its top line, and **Show** opens it again. The browser remembers.
+
+**Short** means fewer people rostered that day than the room needs. **Thin at times** means enough people over the day but fewer at some time. The roster can't tell how many children are in at that time, so thin is a prompt to check.
 
 ## Someone leaves early or doesn't turn up
 

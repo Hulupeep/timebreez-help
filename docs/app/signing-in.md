@@ -38,7 +38,9 @@ One login can only be on one staff record. A new invite to the same login gives 
 Go to the sign-in page and either:
 
 - press **Continue with Google**; or
-- type your **Email address** and press **Send Magic Link**. The email has a link and a 6-digit code. Press the link, or type the code into **Code from the email (optional)** and press **Sign In**.
+- type your **Email address** and press **Send Magic Link**. The email has a 6-digit code and a link. Type the code into **Code from the email** and press **Sign In**.
+
+Typing the code keeps you signed in on this browser, so tomorrow you open Timebreez and you are already in. The link in the email also works, but on an office PC it can open a different browser from the one you use, and that browser is where you stay signed in. Timebreez never signs you out after a set time.
 
 Some links open a page that says **Press the button to finish signing in.** Press **Sign in**.
 
@@ -51,6 +53,27 @@ Some links open a page that says **Press the button to finish signing in.** Pres
 | There is no Timebreez account for this email. | Check the spelling, or ask your manager to invite you. |
 
 If the office network blocks the link, open it on your phone using mobile data.
+
+## Two-step sign-in
+
+Two-step sign-in adds a code from an authenticator app on your phone, such as Google Authenticator or Microsoft Authenticator, each time you sign in. It is off unless you turn it on, or your organisation asks everyone to use it.
+
+**Turn it on for your own login:**
+
+1. Open **My Settings**, **Sign-in** (in the staff app, **Settings**). Managers and admins can also use **Settings**, **Security**.
+2. Press **Turn on two-step sign-in**.
+3. Scan the square with the app. On the phone itself, copy the **Setup key** and choose "Enter a setup key" in the app.
+4. Type the 6 numbers the app shows and press **Confirm code**.
+
+From then on, after the email code or link, Timebreez asks for the 6 numbers your app shows. Press **Turn it off** in the same place to stop.
+
+**Lost or changed your phone?** Ask your manager to contact Timebreez support.
+
+**Asking everyone to use it (admins):** in **Settings**, **Security**, turn on **Everyone here must use two-step sign-in**. You must turn it on for your own login first. Anyone without it is taken through the set-up the next time they open Timebreez. The page shows who changed the setting and when.
+
+## A sign-in link for your website
+
+Childcare centres can put one link on their own website: `timebreez.com/sign-in`. It opens **Sign in to Timebreez**, which asks **Which are you?**: a parent or guardian goes to the [parent sign-in]({{ site.baseurl }}/docs/app/parent-app/), and **I work here** goes to the staff sign-in. Copy it from **Families**, **Parents** (see [Parents]({{ site.baseurl }}/docs/app/childcare-parents/#families)).
 
 ## "You already have a staff record"
 

@@ -29,6 +29,16 @@ Each room can have different staffing requirements. Setting these up means Timeb
 5. Assign **capable employees** to this room
 6. **Save** the room configuration
 
+## Rename, change ages, remove and put back
+
+In **Settings**, **Rooms**, each room card has **Edit name and age range** and **Remove**.
+
+- **Edit name and age range**: change the name and the age range, then **Save changes**.
+- **Remove**: the room leaves every list and picker. Nothing is deleted, and who removed it and when is recorded. The app refuses, and says why, while staff, children now in the room, a room phone or shifts from today on still use it. Move those first.
+- Removed rooms are listed under **Removed rooms**. Press **Put back** to bring one back.
+
+*Example:* Baby Steps closes for January. Move its shifts and children, then remove it. In February press **Put back**.
+
 ## Visual Diagram
 
 ```mermaid
