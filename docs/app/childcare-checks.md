@@ -41,6 +41,19 @@ These screens are in the **Childcare** section of the menu. They show when the c
 
 *Example:* Garda vetting for a new starter: tick it on file with the date checked.
 
+## Room phones and teams
+
+**What it is for:** each room's phone, and who can record on it with their own PIN.
+
+1. **Room tablets:** to add a phone, choose its use and room, name it, and press **Get an enrolment code**. On the phone, open `/child-device/enrol` and type the code. It works once, for a set number of minutes.
+2. If a phone is missing, press **Report lost** (or **Revoke** to switch it off) and give a reason. If a switched-off phone tries to sync, nothing is stored and you are shown whose PINs to reset.
+3. **Room team:** pick a person, a role and the rooms, and press **Add to room**. Only people on a room's team can record on that room's phone. The card says how many people have no PIN yet; they set it in [My settings]({{ site.baseurl }}/docs/app/my-settings/#room-tablet-pin).
+4. A long list starts folded to one line. Press **Show all** to see it.
+
+*Example:* A new starter in Wobblers: add her to the Wobblers room team as Room staff, and ask her to set her PIN.
+
+This used to be under **Settings**, **Childcare**.
+
 ## Ratio proof
 
 **What it is for:** showing an inspector the adult to child ratio for a room on a day.

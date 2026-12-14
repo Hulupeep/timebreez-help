@@ -18,7 +18,7 @@ Pictures are from the Timebreez test centre with made-up children.
 
 **Who:** a manager, once per phone.
 
-1. On a computer open **Settings**, then **Childcare**, and find **Room tablets**.
+1. On a computer open **Childcare**, then **Room phones and teams** (under **Checks and records**), and find **Room tablets**.
 2. Under **Enrol a tablet**, pick **Room tablet** and the room, and type a name such as "Toddlers phone".
 3. Tap **Get an enrolment code**.
 4. On the room phone open **timebreez.com/child-device/enrol** and type the 10-letter code.
@@ -37,7 +37,7 @@ The phone must be able to reach timebreez.com on your network.
 
 The PIN is not your login. It only confirms what you do on the shared phone. Never share it: a record made with your PIN is your record.
 
-If your name is not on the phone's list, ask a manager to add you to the **Room team** for that room (**Settings**, then **Childcare**).
+If your name is not on the phone's list, ask a manager to add you to the **Room team** for that room (**Childcare**, then **Room phones and teams**).
 
 ## Forgotten or locked PIN
 
@@ -48,7 +48,7 @@ If your name is not on the phone's list, ask a manager to add you to the **Room 
 
 **Who:** a manager.
 
-1. Open **Settings**, then **Childcare**, **Room tablets**.
+1. Open **Childcare**, then **Room phones and teams**, **Room tablets**.
 2. Beside the phone tap **Report lost** (or **Revoke** for a phone you are retiring) and give the reason.
 3. The phone stops working at once. Enrol the replacement with a new code.
 

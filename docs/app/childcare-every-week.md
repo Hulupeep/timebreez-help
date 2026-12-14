@@ -57,3 +57,15 @@ Your centre needs the Irish rule pack that includes the schemes. Schemes are typ
 *Example:* End of November: how many sick days in Wobblers, and the top reasons.
 
 The longest period is 92 days.
+
+## Week's menu
+
+**What it is for:** typing the week's lunch and snacks once, so every child's daily summary already says what was on the menu.
+
+1. Open **Week's menu** under **Every week**. It opens on this week; press **Next week** to plan ahead.
+2. Type lunch and snacks for each day. With no menu yet, **Copy the week before** fills it in; change what is different.
+3. Press **Save the menu**.
+
+*Example:* Thursday: the cook types next week's lunches so Monday's summaries are right from the start.
+
+Staff then only note what a child did not eat. This used to be under **Settings**, **Childcare**.

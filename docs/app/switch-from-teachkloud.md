@@ -35,7 +35,7 @@ Pictures are from the Timebreez test centre with made-up children. Last checked 
 
 **Status:** Ready  
 **In TeachKloud:** Staff app: each person signed in to the TeachKloud app on a device.  
-**In Timebreez:** Office web: Settings, then Childcare, then Room tablets. Then on the room phone.
+**In Timebreez:** Office web: Childcare, then Room phones and teams, then Enrol a tablet. Then on the room phone.
 
 1. Office: tap **Enrol a tablet**, pick **Room tablet** and the room, type a name like "Toddlers phone".
 2. Tap **Get an enrolment code**.
@@ -52,7 +52,7 @@ Done once per phone. The code works once and runs out after 10 minutes.
 
 **Status:** Ready  
 **In TeachKloud:** Staff: room and restricted login per staff member.  
-**In Timebreez:** Office web: Settings, then Childcare, then Room team.
+**In Timebreez:** Office web: Childcare, then Room phones and teams (under Checks and records), then Room team.
 
 1. Pick the person and the room.
 2. Pick what they do: **Room staff**, **Room lead**, **Can give medicine**, **Person in charge** or **Manager**.
