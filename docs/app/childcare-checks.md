@@ -54,6 +54,20 @@ These screens are in the **Childcare** section of the menu. They show when the c
 
 This used to be under **Settings**, **Childcare**.
 
+## Rooms and services
+
+**What it is for:** the services each room runs (full day, part time, sessional such as ECCE), with the hours and days of each, the ratios the rule pack sets for them, and how many adults the room needs through the day.
+
+1. Open **Checks and records**, **Rooms and services**, and pick the room.
+2. Press **Add service**. Choose the type, name it, and set its hours and days. For a funded programme such as ECCE, pick the scheme and the programme calendar.
+3. Read the ratios on the service card. They come from your country's rule pack; you cannot type them in. The page refuses a service the pack does not allow, such as a sessional service longer than 3.5 hours in Ireland.
+4. To change a service, press **Change**. The old version is kept in the history. Press **Stop** to end it, with a reason.
+5. Under **Staff through the day**, type each group of children (how many, their age, which service they are booked into, and any second service they also attend), add the staff you expect, and press **Work it out**. Each part of the day shows the adults needed and **Why**.
+
+*Example:* A preschool room runs full day 7:45 to 17:45 and ECCE 9:30 to 12:30. 22 children aged 4 are in full day and also attend ECCE. Before 9:30 and after 12:30 the room needs 3 adults (22 at 1:8). During ECCE it needs 2 (22 at 1:11). Each child is counted once.
+
+This is a plan, not proof. It does not yet include AIM support, room capacity, floor space or breaks. For the record of a real day, use Ratio proof below.
+
 ## Ratio proof
 
 **What it is for:** showing an inspector the adult to child ratio for a room on a day.
