@@ -23,6 +23,15 @@ These screens are in the **Childcare** section of the menu. They show when the c
 
 *Example:* Snow day: one message to all parents at 07:00. One mum replies "thanks" and it sits in her thread.
 
+On the **Parents** tab:
+
+- each signed-in parent's row says whether they have the app on their phone. A parent without it gets at most two reminder emails, a day and three days after first signing in, where your centre emails parents;
+- **A sign-in link for your website**: **Copy the link** to put one sign-in link on your own website, for parents and staff. **Button code for your website** gives a plain button to paste.
+
+**Staff messages** lets staff write to one or more colleagues, text only. **New group** on Messages starts a family group chat for two or more children: every parent who can read messages joins, and parents see each other by first name and child's first name only. Both are off until a manager switches them on in [Settings, Childcare]({{ site.baseurl }}/docs/app/settings/#childcare).
+
+**Translate:** a message from a parent in another language has a **Translate** link, translated by DeepL. The original words stay above the translation.
+
 ## Events
 
 **What it is for:** closures, outings and parent evenings that families should know about.
@@ -32,6 +41,8 @@ These screens are in the **Childcare** section of the menu. They show when the c
 3. Download or print the list.
 
 *Example:* Christmas closure, 24 December to 3 January: add it once and every family sees it.
+
+**Change this event** on a coming event opens the form filled in. Say **What changed?** and press **Save changes**. Families see one event with the new date, for example "New date. It was Thu 17 Dec.", not a cancelled one.
 
 ## Documents
 

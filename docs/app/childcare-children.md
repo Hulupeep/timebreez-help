@@ -22,6 +22,15 @@ These screens are in the **Childcare** section of the menu. They show when the c
 
 *Example:* Ruby moves from Wobblers to Toddlers on 4 January: set next room Toddlers, date 4 January.
 
+More on this screen:
+
+- **Full profile:** each child's card links to their full profile: doctor, languages, about the child, diet and special needs, immunisations, who may collect (with days and a photo), and documents. A manager chooses which documents every child must have, and the profile says what is still missing. Download the whole profile as one file.
+- **Code and key educator:** each child can have a code and a key educator. The first parent shows with tap-to-call and tap-to-mail, parents and guardians first. Search by child, code or parent.
+- **Show:** pick **All children**, **Current children** or **Children who left**.
+- **Bring back** a child who left: on the child, or **Select children** in **Children who left** for several at once. Pick the return day; the child returns to the room they had.
+- **Child photos:** off for every centre until a manager switches them on. Then a small photo shows beside each name.
+- **Parents' own details:** a switch on each child lets parents update their own contact details in the parent app. The card shows when a parent last changed them, and what changed.
+
 ## Bookings
 
 **What it is for:** each child's days and times. Bills and room numbers read these bookings.
@@ -51,6 +60,8 @@ These screens are in the **Childcare** section of the menu. They show when the c
 5. To end it, select **Stop this medicine** and say why. It leaves the room phone at once and the record stays.
 
 *Example:* A parent hands in an antibiotic with the signed form: accept it, 5 ml at 12:30. The room phone shows it due at lunchtime.
+
+The page opens on **today's medicines**: every medicine in use today, the child, the room, the time, and given by whom or "Not given yet". What is due and not given comes first.
 
 ## Allergy and medicine sheet
 

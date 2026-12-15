@@ -26,7 +26,9 @@ The email address is your key. Only the address your centre holds for you can si
 
 1. Go to timebreez.com/portal on your phone.
 2. Type your email and select **Email me a sign-in link**.
-3. Open the email on the same phone and tap the link.
+3. The email has a link and a **6-digit code**. Type the code on the sign-in page and select **Sign in**, or tap the link on the same phone.
+
+Typing the code is the surest way when you use the app from your home screen, because the link may open your phone's browser instead.
 
 You will see "If this address is registered with a centre, a sign-in link is on its way" whether or not the address is known. That is on purpose: it keeps your address private. If nothing arrives, your centre may hold a different address for you.
 
@@ -45,7 +47,11 @@ Below the cards, **Coming up** lists the centre's next events and closure days, 
 
 ## See your child's day
 
-Select **Read today** on your child's card. You see what the room recorded, in two parts:
+Select **Read today** on your child's card. The day comes first. Forms still waiting for you sit under **Forms waiting for you**; forms you already signed are folded under **Signed and earlier forms**.
+
+If the room collects your child from school today, a line at the top says so, for example "We collect Ella from school today, by 14:30", then when they were collected and when they arrived. If it says "Not collected from school today. Call the centre.", phone the centre.
+
+You see what the room recorded, in two parts:
 
 - **Your child**: meals, sleep, nappies or toileting and notes about your child.
 - **The room**: what the room did together today.
@@ -80,6 +86,8 @@ Forms waiting for you show on your child's card on **Home**.
 **Messages** lists your conversations with the room and the office. Open one, type in **Message** and select **Send**. Select **All messages** to go back to the list.
 
 - **Attach** adds a photo (JPEG, PNG or WebP), a PDF or a video (MP4 or MOV), up to five files a message. A file can be up to 10 MB, a video up to 50 MB. A video can take a minute to upload, so keep the page open.
+- **Translate** shows on a message written in another language than your phone's. The words the room wrote stay above the translation.
+- If the centre added you to a **group** for several children, it shows in Messages. Other parents see you by first name and your child's first name only.
 - **Search messages** finds a word, a name or a file name in your past messages. **Clear search** shows them all again.
 
 Photos and documents the centre sends show in the message or notice, and a video plays there.
@@ -96,10 +104,14 @@ Bills from before your centre moved to Timebreez are not shown here; ask the off
 
 ## Put it on your home screen
 
-It works like an app if you add it to your phone's home screen:
+The first time you open the app, Home offers to put Timebreez on your home screen. Where your phone allows it there is one button; on an iPhone it shows the two steps. Put it away and it comes back in 2 days until the app is on your phone. It is always in Help. By hand:
 
 - **iPhone (Safari):** open timebreez.com/portal, tap the Share button, then *Add to Home Screen*.
 - **Android (Chrome):** open timebreez.com/portal, tap the three-dot menu, then *Add to Home screen*.
+
+## Your contact details
+
+**Your contact details** on Home shows the phone and address the centre holds for you. If the centre lets you, select **Change my details** to update them; the office sees what changed and when. Otherwise the page says the office keeps them.
 
 ## Help and the welcome card
 

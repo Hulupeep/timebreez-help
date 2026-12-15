@@ -10,8 +10,50 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 15 December 2026
+
+- **Timetastic import:** the import says **Not finished** until each batch is signed off. Switching to an earlier batch keeps the other people you ticked, listed under **Still to import**. If Prepare meets someone already confirmed, it skips them and carries on, and **Prepare the N people not prepared yet** finishes the rest. [Timetastic import]({{ site.baseurl }}/docs/app/timetastic-import/#how-to-use-it)
+- **Rooms, colour:** pick a room's roster colour in **Configure** on its card; the roster shows it straight away. [Rooms]({{ site.baseurl }}/docs/app/rooms/#configure-room)
+- **Rooms, childcare centres:** the fixed room-type ratio warning is gone. The room points to its services and its ratio proof instead. [Rooms]({{ site.baseurl }}/docs/app/rooms/#configure-room)
+- **Childcare, rooms and services:** a page per room for the services it runs (for example ECCE mornings) and the ratios each needs from your rule pack, with staff needed through the day. [Checks and records]({{ site.baseurl }}/docs/app/childcare-checks/#rooms-and-services)
+- **Childcare, own pages:** room phones and teams, the week's menu and learning set-up moved off **Settings** to their own places. [Room phones and teams]({{ site.baseurl }}/docs/app/childcare-checks/#room-phones-and-teams) · [Week's menu]({{ site.baseurl }}/docs/app/childcare-every-week/#weeks-menu)
+- **Childcare, room plans:** **Suggest ideas** gives up to six activity ideas for the week. Off until a manager turns on AI in **Learning set-up**. [Learning]({{ site.baseurl }}/docs/app/childcare-learning/#room-plans)
+- **Childcare, bills:** one-off lines reach the bill without a booking that week; adding one for a child nobody pays for says so with **Set who pays**; a fully paused funded week claims no subsidy. [Billing]({{ site.baseurl }}/docs/app/childcare-every-week/#billing)
+- **Childcare, funding:** a pause only skips a week when it covers a weekday, a future pause shows "Pause booked from", and refusals say what is in the way. [Funding]({{ site.baseurl }}/docs/app/childcare-every-week/#funding)
+- **Help links:** a help address typed on the app's own domain now opens the help site instead of a not-found page.
+
+## 14 December 2026
+
+- **Roster, after Fill from Last Week or Autofill:** the coverage warnings, the Timeline and the cover list now update straight away. Before, they showed the old week until you reloaded. [Roster]({{ site.baseurl }}/docs/app/roster/#fill-from-last-week)
+
 ## 13 December 2026
 
+- **Payroll, four steps:** the Payroll page now has the four steps, **Fix hours** on each line, Rostered, Approved and Worked hours, and the side Help panel. These were marked "on the way"; they are live. Salaried people no longer show "Missing Hourly Rate", and a missing clock-out shows on the line. [Payroll]({{ site.baseurl }}/docs/app/payroll/#when-pay-follows-the-roster-four-steps)
+- **Payroll, the week check:** when the roster week closes, Timebreez checks it and says "All OK, ready to key into the payroll system" or lists what to look at, person by person. [Payroll]({{ site.baseurl }}/docs/app/payroll/#the-week-check)
+- **Payroll, Sunday and unsocial hours:** each line and the pay file show Sunday hours and unsocial hours, for information. [Payroll]({{ site.baseurl }}/docs/app/payroll/#sunday-and-unsocial-hours)
+- **Roster notice:** admins can set how many days' notice a rota should give. Sharing at shorter notice shows a warning; you can still share. [Settings]({{ site.baseurl }}/docs/app/settings/#roster-notice)
+- **Roster, give a shift to someone else:** in By Staff, drag a shift into another person's row. Timebreez checks them for leave and clashes first. [Roster]({{ site.baseurl }}/docs/app/roster/#building-the-week)
+- **Roster, short rooms first:** a panel that lists rooms short of staff, with who is free to add. Off unless Timebreez switches it on for your organisation. [Roster]({{ site.baseurl }}/docs/app/roster/#short-rooms-first)
+- **Coverage rules:** a rule can run overnight (for example 23:00 to 07:00) and can count only qualified staff. Approving leave warns when it would leave too few qualified staff on duty. [Roster]({{ site.baseurl }}/docs/app/roster/#coverage-warnings) · [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#approving-a-request)
+- **Signing in:** typing the code from the email keeps you signed in on that browser; the page now leads with the code box. [Signing in]({{ site.baseurl }}/docs/app/signing-in/#signing-in-each-day)
+- **Two-step sign-in:** anyone can add a code from an authenticator app to their login. Admins can ask everyone to use it. Off unless you turn it on. [Signing in]({{ site.baseurl }}/docs/app/signing-in/#two-step-sign-in)
+- **Telegram support:** staff send `/support` to the bot with words, a voice note or a screenshot. It becomes a ticket your workplace's support agent answers; `/tickets` shows where they are. Admins and managers read them in **Settings**, **Support tickets**. [My Settings and Telegram]({{ site.baseurl }}/docs/app/my-settings/#what-you-can-send-the-bot) · [Settings]({{ site.baseurl }}/docs/app/settings/#support-tickets)
+- **Telegram:** the bots stopped answering for a short time after a deploy on 13 December. Fixed the same day.
+- **Rooms:** rename a room, change its age range, remove it and put it back. Nothing is deleted. [Rooms]({{ site.baseurl }}/docs/app/rooms/#rename-change-ages-remove-and-put-back)
+- **Logo:** add your organisation's logo in **Settings**, **Operating Hours**. A failed save of opening hours now says why. [Settings]({{ site.baseurl }}/docs/app/settings/#logo)
+- **Staff page on a phone:** **+ Add Employee** no longer sits off the screen. The "Notifications are blocked" banner follows dark mode.
+- **Childcare, Today:** a **Start here** brief with the three things to do first, who still has a policy to sign, and **Bills this month** by room. [Every day]({{ site.baseurl }}/docs/app/childcare-every-day/#today)
+- **Childcare, room phone:** a **Messages** tab behind each person's PIN; a photo with an absence; **Mood** as a care record; "Check every N minutes" and "Next check by" on the Sleep tab; the PIN sends on the sixth digit; staff with the same first name are told apart. [Room phone]({{ site.baseurl }}/docs/app/room-phone/)
+- **Childcare, signatures:** parents can sign on the room phone at drop-off and collection. Off until a manager turns it on in the Roll book. [Every day]({{ site.baseurl }}/docs/app/childcare-every-day/#roll-book)
+- **Childcare, school pick-ups:** upload pick-ups from a spreadsheet, checked before saving, and parents see on their child's day page when their child was collected. [Every day]({{ site.baseurl }}/docs/app/childcare-every-day/#collection-list)
+- **Childcare, children:** a full child profile with one download, child codes and key educators, **Bring back** for a child who left, child photos (off by default) and parents updating their own contact details. [Children's records]({{ site.baseurl }}/docs/app/childcare-children/#children)
+- **Childcare, medicines:** the page opens on today's medicines, with what is due and not given first. [Children's records]({{ site.baseurl }}/docs/app/childcare-children/#medicines)
+- **Childcare, parents:** see which parents have the app on their phone, one sign-in link for your website, staff messages and family group chats (off by default), **Translate** on family messages, and **Change this event**. [Parents]({{ site.baseurl }}/docs/app/childcare-parents/)
+- **Childcare, learning:** your own curriculum, Montessori, HighScope or Creative Curriculum, fuller stories, story photos (off by default) and AI story drafts (off by default). [Learning]({{ site.baseurl }}/docs/app/childcare-learning/)
+- **Childcare, billing and funding:** an **Extras** tab, several bills paid at once, balance brought forward per family, pause a funding scheme, temporary weekly hours, and NCS weeks carried in from your previous system. [Every week]({{ site.baseurl }}/docs/app/childcare-every-week/)
+- **Childcare, ratios:** a room can read "met" again when the staff on the rota hold the qualification the country rules need.
+- **Childcare menu:** the six groups follow the day and fold; long pages have an **On this page** list. [Settings]({{ site.baseurl }}/docs/app/settings/#childcare)
+- **Parent app:** put it on the home screen from Home, sign in with the 6-digit code from the email, the day comes first on a child's page, and **Your contact details**. [Parent app]({{ site.baseurl }}/docs/app/parent-app/)
 - **Cover for time out of the room (childcare):** arrange cover for planning time, a meeting or training, with a check on both rooms before you save. On the room phone the two people swap with their own PINs, and anyone can start cover that was not planned. Part of **Full Tusla** in **Breaks and cover**, with no new setting. [Breaks and cover]({{ site.baseurl }}/docs/app/break-cover/#cover-for-time-out-of-the-room-managers)
 - **Room balance (childcare):** when a room is short of an adult, move a few children to another room and see both rooms before and after. The app suggests the smallest move that leaves neither room short. Ask the room to do it from the office, or record a move already made. Room staff answer on the room phone with their own PIN. [Room balance]({{ site.baseurl }}/docs/app/room-balance/)
 - **Help for every childcare screen:** six new pages, one per menu group, with a section for each screen. [Every day]({{ site.baseurl }}/docs/app/childcare-every-day/) · [Parents]({{ site.baseurl }}/docs/app/childcare-parents/) · [Children's records]({{ site.baseurl }}/docs/app/childcare-children/) · [Every week]({{ site.baseurl }}/docs/app/childcare-every-week/) · [Learning]({{ site.baseurl }}/docs/app/childcare-learning/) · [Checks and records]({{ site.baseurl }}/docs/app/childcare-checks/)
