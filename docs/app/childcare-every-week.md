@@ -30,6 +30,9 @@ More on this screen:
 - On **Bills**, tick several unpaid bills and record one payment date, method and reference for them all.
 - On **Payments**, **Add balance brought forward** for a family that owed money or was in credit before Timebreez. A correction needs a reason.
 - A bill says when temporary funded hours were used that week.
+- A one-off line (for example a deposit before a child's first week) reaches the bill even when the child has no booking that week.
+- When you add a one-off line for a child nobody is set to pay for, **Extras** says so there and then, with **Set who pays**. On **Bills**, such a child is listed once with **Set who pays for** their name. The bill run stops on that child until someone is set to pay.
+- When a child's funding is paused for a whole week, Monday to Friday, no subsidy is claimed for that week. A child booked for the funded session only pays nothing that week by default, and the bill notes that the funded place is paused. A child with paid hours pays the fee for the booked hours, with no funded reduction taken off.
 
 ## Funding
 
@@ -42,7 +45,7 @@ More on this screen:
 
 Your centre needs the Irish rule pack that includes the schemes. Schemes are typed in per child.
 
-On a child's scheme you can **Pause for a holiday or absence**, set temporary weekly hours for a date range, or record timed sessions. A paused week counts like a closed week: never below. NCS weeks from your previous system can be carried in, and the import report shows each child's funding line.
+On a child's scheme you can **Pause for a holiday or absence**, set temporary weekly hours for a date range, or record timed sessions. A paused week counts like a closed week: never below. A week counts as paused only when the pause covers a weekday; a pause on a Sunday alone does not skip the week. A pause that has not started yet shows as "Pause booked from" its date. To give a pause with no return date its return date, use the resume box under it. If a pause is refused, the message says what is in the way. NCS weeks from your previous system can be carried in, and the import report shows each child's funding line.
 
 ## Occupancy
 

@@ -42,6 +42,30 @@
   - rooms
   articlePath: /roster/#before-the-first-week
   updatedAt: '2026-12-12'
+- id: change-room-colour
+  title: Change a room's roster colour
+  phrases:
+  - change room colour
+  - change room color
+  - room colour
+  - roster colour
+  - colour of a room
+  roles:
+  - admin
+  - manager
+  access: Use a Timebreez admin or manager account in the right organisation.
+  steps:
+  - Open **Settings**. Under **Rota and rooms**, select **Rooms**.
+  - On the room's card, select **Configure**.
+  - Under **Roster colour**, pick a colour, or select **Use your own colour**.
+  - Select **Save room settings**. The roster shows the new colour straight away.
+  note: Leave and cover keep their own colours on the roster.
+  appPath: /settings?tab=rooms
+  context:
+  - role
+  - rooms
+  articlePath: /rooms/#configure-room
+  updatedAt: '2026-12-15'
 - id: roster-full-screen
   title: Show the roster full screen or on a second screen
   phrases:

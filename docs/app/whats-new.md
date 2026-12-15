@@ -10,6 +10,18 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 15 December 2026
+
+- **Timetastic import:** the import says **Not finished** until each batch is signed off. Switching to an earlier batch keeps the other people you ticked, listed under **Still to import**. If Prepare meets someone already confirmed, it skips them and carries on, and **Prepare the N people not prepared yet** finishes the rest. [Timetastic import]({{ site.baseurl }}/docs/app/timetastic-import/#how-to-use-it)
+- **Rooms, colour:** pick a room's roster colour in **Configure** on its card; the roster shows it straight away. [Rooms]({{ site.baseurl }}/docs/app/rooms/#configure-room)
+- **Rooms, childcare centres:** the fixed room-type ratio warning is gone. The room points to its services and its ratio proof instead. [Rooms]({{ site.baseurl }}/docs/app/rooms/#configure-room)
+- **Childcare, rooms and services:** a page per room for the services it runs (for example ECCE mornings) and the ratios each needs from your rule pack, with staff needed through the day. [Checks and records]({{ site.baseurl }}/docs/app/childcare-checks/#rooms-and-services)
+- **Childcare, own pages:** room phones and teams, the week's menu and learning set-up moved off **Settings** to their own places. [Room phones and teams]({{ site.baseurl }}/docs/app/childcare-checks/#room-phones-and-teams) · [Week's menu]({{ site.baseurl }}/docs/app/childcare-every-week/#weeks-menu)
+- **Childcare, room plans:** **Suggest ideas** gives up to six activity ideas for the week. Off until a manager turns on AI in **Learning set-up**. [Learning]({{ site.baseurl }}/docs/app/childcare-learning/#room-plans)
+- **Childcare, bills:** one-off lines reach the bill without a booking that week; adding one for a child nobody pays for says so with **Set who pays**; a fully paused funded week claims no subsidy. [Billing]({{ site.baseurl }}/docs/app/childcare-every-week/#billing)
+- **Childcare, funding:** a pause only skips a week when it covers a weekday, a future pause shows "Pause booked from", and refusals say what is in the way. [Funding]({{ site.baseurl }}/docs/app/childcare-every-week/#funding)
+- **Help links:** a help address typed on the app's own domain now opens the help site instead of a not-found page.
+
 ## 14 December 2026
 
 - **Roster, after Fill from Last Week or Autofill:** the coverage warnings, the Timeline and the cover list now update straight away. Before, they showed the old week until you reloaded. [Roster]({{ site.baseurl }}/docs/app/roster/#fill-from-last-week)

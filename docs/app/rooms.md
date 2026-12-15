@@ -39,6 +39,12 @@ In **Settings**, **Rooms**, each room card has **Edit name and age range** and *
 
 *Example:* Baby Steps closes for January. Move its shifts and children, then remove it. In February press **Put back**.
 
+## Configure room
+
+On a room's card in **Settings**, **Rooms**, press **Configure** to change its staffing and its **Roster colour**. Pick a colour, or **Use your own colour**, then press **Save room settings**. The room's shifts show in that colour on the roster straight away. Leave and cover keep their own colours. A room that never had a colour shows the default blue.
+
+In a centre with the childcare module on, the room's ratio only plans the rota. The legal check for children is worked out for each child from your centre's rule pack, so the old room-type ratio warning no longer shows. Two links go to the real check: **Set the services in this room** ([Rooms and services]({{ site.baseurl }}/docs/app/childcare-checks/#rooms-and-services)) and **See ratio proof for this room**.
+
 ## Visual Diagram
 
 ```mermaid

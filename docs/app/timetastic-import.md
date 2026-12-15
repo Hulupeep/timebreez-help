@@ -34,7 +34,7 @@ Balances are pay. Each batch goes through three stages (people, opening balances
    - **Stage 1, people**: check the names, choose "I have reviewed this list", and import them.
    - **Stage 2, opening balances**: press "Load from the rules sheet", then check and confirm each person's card. Each card starts with its next step: **1 thing to do** and the figure to confirm, or **Before you can confirm** and what is missing. Below the cards, **Working weeks** lists each person's working days from Timetastic's Work Schedules; press **Confirm N working weeks** so they can book leave. Hours staff are not proposed, because Timetastic does not say how many hours they work each day.
    - **Stage 3, leave**: run the leave import. Open every row that differs from Timetastic and explain it. Then, under **Which leave comes off the allowance**, confirm each imported leave type (see below).
-9. **Sign off** the batch. For the next batch, upload the same full file again, choose the same organisation, and tick the next people. People already imported are shown and start unticked.
+9. **Sign off** the batch. The import is not finished until you do. Until then a **Not finished** note on stages 2 and 3 says how many people still need their leave imported or signed off, and Timetastic still holds their leave. For the next batch, upload the same full file again, choose the same organisation, and tick the next people. People already imported are shown and start unticked.
 
 ```mermaid
 flowchart TD
@@ -54,6 +54,14 @@ flowchart TD
 ```
 
 ## Common Questions
+
+### I switched to an earlier batch. What about the other people I ticked?
+
+They are kept, not dropped. Stages 2 and 3, and the area beside **Sign off**, list them under **Still to import** as not finished. On stage 2, press **Work on these N people next** to go back to them. On stage 3, go **Back to balances** first.
+
+### Prepare stopped partway through the batch
+
+Anyone whose balance was already confirmed (in an earlier batch or by hand) is skipped and named: "Skipped, already confirmed". Their confirmed balance stands and is shown as **Confirmed earlier (outside this batch)**. If some people in the batch have no balance yet, press **Prepare the N people not prepared yet**. Nobody already prepared is redone.
 
 ### Do I need to cut the Excel file down to a few people?
 

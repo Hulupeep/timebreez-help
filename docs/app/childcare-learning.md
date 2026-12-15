@@ -41,6 +41,8 @@ Also:
 
 *Example:* Plan next week's Toddlers activities against two Aistear goals.
 
+**Ideas for this week:** press **Suggest ideas** for up to six activity ideas from the room's ages, the interests its stories recorded, the week's focus and your centre's own goals. Each idea says why. Press **Add to plan** to put one on a day, then save the plan. Children's names are never sent, and nothing is saved until you save the plan. Each person has a set number of asks a day. It uses the same switch as AI story drafts, off until a manager turns it on in **Learning set-up**.
+
 Besides Aistear and Síolta, a centre can choose approaches its rooms follow (Montessori, HighScope or Creative Curriculum) and write its own curriculum of themes and goals in Settings. Rooms link plans and stories to any of them.
 
 ## Development
