@@ -90,8 +90,6 @@ The export from the quick actions on Employees is stopped the same way.
 
 ## When pay follows the roster: four steps
 
-> **On the way, not live yet.** This section describes the next update to the Payroll page.
-
 If your organisation is paid from the roster, the page reads "Send this week's hours to your payroll system" and opens with **This week's pay, in four steps**. Each step turns green with a tick when it is done.
 
 1. **Roster week closed.** Says whether the manager has closed the week. If not, it says the manager presses **Close week** on the Roster, with **Open the Roster**. If shifts changed after it closed, it lists them, and the step stays red until the manager closes the week again.
@@ -102,8 +100,6 @@ If your organisation is paid from the roster, the page reads "Send this week's h
 There is no certify step for roster pay, and roster-paid weeks are always closed off by hand: the automatic close-off setting is not shown. Below the steps, **Check before you import** holds the other checks.
 
 ## Rostered, approved or worked hours
-
-> **On the way, not live yet.** This section describes the next update to the Payroll page.
 
 The hours column and the total card are named by where the hours come from:
 
@@ -117,8 +113,6 @@ The hours column and the total card are named by where the hours come from:
 
 ## Fix a wrong line
 
-> **On the way, not live yet.** This section describes the next update to the Payroll page.
-
 Each line has **Fix hours** (on a phone, under the name). It opens the Roster for that week with that person picked out, and a **Back to Payroll** bar at the top.
 
 1. The week is closed, so press **Reopen week** and say why, for example "Aoife left at 1pm on Tuesday".
@@ -129,8 +123,6 @@ Each line has **Fix hours** (on a phone, under the name). It opens the Roster fo
 If a shift was changed while the week was closed, step 1 goes red and lists the change. Once the manager closes the week again, step 1 goes green: the change was accepted. It stays listed under the week as a change accepted when the week was closed again.
 
 ## Help panel on the side
-
-> **On the way, not live yet.**
 
 Open **Help** on the Payroll page and the side panel walks you through the week. It reads the page as it is, says which of the four steps you are on, and what to press next. It never works out a figure itself.
 
@@ -145,6 +137,35 @@ Open **Help** on the Payroll page and the side panel walks you through the week.
 You can also press a question: **Is a line wrong?**, **What do Rostered, Approved and Worked hours mean?**, **Why is Download greyed out?** or **Why is step 1 red?**
 
 **Example.** It is Monday. Mary Murphy closed last week's roster on Friday. You open Payroll and Help: the panel says "Step 2 of 4: Check each person's hours" and "The hours are Approved hours". Aoife's line looks short, so you press **Is a line wrong?**, then **Someone left early or swapped a shift**, and it tells you to press **Fix hours** on her line.
+
+## The week check
+
+When the roster week is closed, a card under the week status says whether the week looks right. Timebreez runs the check itself when the week is closed. It shows nothing while the week is open.
+
+- **All OK, ready to key into the payroll system.** Every line has a payroll ID, leave sits on rota days with its hours recorded, and nobody dropped off the rota.
+- **N things to check before keying.** One line per person, with a link to their record and the reason.
+
+It looks for five things:
+
+| Check | Example |
+|---|---|
+| No payroll ID | Mary Murphy has no Works No., so Collsoft can't match her line |
+| Clock and rota disagree | Clocked hours differ from the rota by more than 30 minutes (only where clock records exist) |
+| Leave on a day with no shift | Approved annual leave on a Wednesday when she had no shift |
+| Leave with no recorded hours | An approved booking whose hours were never worked out |
+| Dropped off the rota | An active person with no shifts and no leave this week, who was on the rota in the last 4 weeks |
+
+Fix what needs fixing, then download the file. The check runs again if the week is reopened and closed. The 30 minutes and 4 weeks are your organisation's settings.
+
+## Sunday and unsocial hours
+
+Each person's line shows **Sunday hours** and **Unsocial hours** for the week, and the pay file (CSV) has the same figures. They are for information: no money is added to the hours.
+
+- **Sunday hours** are hours worked on a Sunday.
+- **Unsocial hours** come from your country's rules. For Ireland the window is 00:00 to 06:00, counted when someone works at least 3 hours inside it.
+- A person with none shows 0.00, not a blank.
+
+**Example.** A cleaner works Saturday 22:00 to Sunday 06:00. The line says Sunday hours 6.00 and Unsocial hours 6.00.
 
 ## Is the roster week closed?
 

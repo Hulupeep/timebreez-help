@@ -24,6 +24,13 @@ These screens are in the **Childcare** section of the menu. They show when the c
 
 **Set up** (managers): the button beside **Room plans** opens **Learning set-up**: which frameworks and approaches stories link to, your centre's own curriculum, the questions a story answers, photos on stories, and AI story drafts. This used to be under **Settings**, **Childcare**.
 
+Also:
+
+- Stories can carry the learning noticed, the child's interests, and a staff-only reflection families never see.
+- **Story photos** are off until a manager switches them on.
+- **AI story drafts** are off until a manager switches them on in **Learning set-up**. Then the room phone shows **Quick notes** and **Draft the story**. The draft follows your centre's story questions; staff check every word and save it with their PIN. Children's names are hidden from the AI and put back afterwards.
+- Stories waiting for approval open first.
+
 ## Room plans
 
 **What it is for:** planning a room's week against Aistear or Síolta goals.
@@ -33,6 +40,8 @@ These screens are in the **Childcare** section of the menu. They show when the c
 3. Save. Every save is kept.
 
 *Example:* Plan next week's Toddlers activities against two Aistear goals.
+
+Besides Aistear and Síolta, a centre can choose approaches its rooms follow (Montessori, HighScope or Creative Curriculum) and write its own curriculum of themes and goals in Settings. Rooms link plans and stories to any of them.
 
 ## Development
 
