@@ -36,6 +36,12 @@ Pick the **Payroll week**. Any date you pick moves to its Monday. Then use one o
 
 **Why Works No. matters here:** the report is matched on Works No. first, then on the exact name. A person with no Works No. only matches if their name is spelled exactly as in the report. See [Works No.]({{ site.baseurl }}/docs/app/employees/#works-no).
 
+## Paid leave in advance
+
+Normally an hourly person can only book leave they have already earned. A manager can let one person book some before it is earned. Open the person on this page and, under **Paid leave in advance**, tick **May book leave before it is earned**, enter **Maximum hours this person can earn back**, and press **Save advance setting**. It is off for everyone until set, and the card shows who set it and when.
+
+When that person books more than they have earned, the booking says it needs separate approval. The manager who reviews it sees exactly how many hours are short before deciding, and gives a reason. Payroll shows which part of each paid day was taken in advance.
+
 ## The working
 
 After each week, the page shows what was credited now and the total earned this leave year, for example "Recorded. +96 min now; 480 min earned this leave year". **Week and working** shows the full working for a person: the hours used, the rule, and whether the cap applied.

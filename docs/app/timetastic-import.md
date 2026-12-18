@@ -178,6 +178,22 @@ Check it. A re-upload can default to Live organization. For practice batches cho
 
 Nowhere. The practice import switched you into the practice copy, which has the same name but none of your live rooms or roster. While you are in it, every page shows a yellow bar: **You are in a practice copy of …**. Press **Switch to …** on that bar to go back to your live organisation. If there is no button, choose your live organisation from the organisation list.
 
+### Stage 2 says the import is not finished. Why?
+
+Confirming the balances on stage 2 is not the end. Until stage 3 (the leave bookings) is done and signed off, stages 2 and 3 carry a banner saying the import is not finished.
+
+### Prepare stopped, or skipped someone
+
+**Prepare** skips anyone whose balance was already confirmed, names them, and shows their balance as already decided. If people are still left, press **Prepare the N people not prepared yet**.
+
+### I switched to another batch. What happened to the rest?
+
+**Work on this batch** keeps everyone else you ticked as set aside, not lost. They are named as not finished on stages 2 and 3 and beside sign-off. Press **Work on these N people next** to carry on with them.
+
+### Will part-day leave keep its times?
+
+Yes. Leave booked in hours in Timetastic keeps its start and finish. It shows with the leave type on the roster and in the person's own leave, so you can roster around it. If the times can't be worked out, it says the booking times need review. If the same leave was also booked by hand in Timebreez, the imported copy is held, so it is not charged twice.
+
 ## Tips
 
 - Practise on a rehearsal until a batch reaches sign-off with every row explained, then do the same on the live organisation.
