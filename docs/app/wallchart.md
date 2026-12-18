@@ -29,6 +29,8 @@ Click an empty day, or drag across several days, to book leave for those dates. 
 - Managers and admins can book on any row. The booking is for that person.
 - Staff can book only on their own row, when **Staff can see who is off** is on.
 
+Leave you book, approve, decline or cancel shows on the wall straight away.
+
 ## Lock dates
 
 Managers and admins can stop staff asking for leave on certain days, for example an inspection week.

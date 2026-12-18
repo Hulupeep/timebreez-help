@@ -90,8 +90,6 @@ The export from the quick actions on Employees is stopped the same way.
 
 ## When pay follows the roster: four steps
 
-> **On the way, not live yet.** This section describes the next update to the Payroll page.
-
 If your organisation is paid from the roster, the page reads "Send this week's hours to your payroll system" and opens with **This week's pay, in four steps**. Each step turns green with a tick when it is done.
 
 1. **Roster week closed.** Says whether the manager has closed the week. If not, it says the manager presses **Close week** on the Roster, with **Open the Roster**. If shifts changed after it closed, it lists them, and the step stays red until the manager closes the week again.
@@ -102,8 +100,6 @@ If your organisation is paid from the roster, the page reads "Send this week's h
 There is no certify step for roster pay, and roster-paid weeks are always closed off by hand: the automatic close-off setting is not shown. Below the steps, **Check before you import** holds the other checks.
 
 ## Rostered, approved or worked hours
-
-> **On the way, not live yet.** This section describes the next update to the Payroll page.
 
 The hours column and the total card are named by where the hours come from:
 
@@ -117,8 +113,6 @@ The hours column and the total card are named by where the hours come from:
 
 ## Fix a wrong line
 
-> **On the way, not live yet.** This section describes the next update to the Payroll page.
-
 Each line has **Fix hours** (on a phone, under the name). It opens the Roster for that week with that person picked out, and a **Back to Payroll** bar at the top.
 
 1. The week is closed, so press **Reopen week** and say why, for example "Aoife left at 1pm on Tuesday".
@@ -129,8 +123,6 @@ Each line has **Fix hours** (on a phone, under the name). It opens the Roster fo
 If a shift was changed while the week was closed, step 1 goes red and lists the change. Once the manager closes the week again, step 1 goes green: the change was accepted. It stays listed under the week as a change accepted when the week was closed again.
 
 ## Help panel on the side
-
-> **On the way, not live yet.**
 
 Open **Help** on the Payroll page and the side panel walks you through the week. It reads the page as it is, says which of the four steps you are on, and what to press next. It never works out a figure itself.
 

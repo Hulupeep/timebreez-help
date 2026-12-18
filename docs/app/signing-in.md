@@ -38,7 +38,11 @@ One login can only be on one staff record. A new invite to the same login gives 
 Go to the sign-in page and either:
 
 - press **Continue with Google**; or
-- type your **Email address** and press **Send Magic Link**. The email has a link and a 6-digit code. Press the link, or type the code into **Code from the email (optional)** and press **Sign In**.
+- type your **Email address** and press **Send Magic Link**. The email has a link and an 8-digit code. Press the link, or type the code into the box and press **Sign In**.
+
+**Keep me signed in for 30 days** is ticked to start with, so you don't have to sign in again for 30 days. Untick it on a shared device: closing the tab then ends your sign-in.
+
+If you have turned on two-step sign-in, you also type the 6-digit code from your authenticator app. See [Settings]({{ site.baseurl }}/docs/app/settings/#security).
 
 Some links open a page that says **Press the button to finish signing in.** Press **Sign in**.
 
@@ -47,10 +51,14 @@ Some links open a page that says **Press the button to finish signing in.** Pres
 | Message | Why, and what to do |
 |---|---|
 | That sign-in link has expired or was already used. | Work email such as Outlook or Microsoft 365 often opens links to check them, which uses them up. Type the code from the same email instead, or send a new link and use the newest email. |
-| That code is wrong or has expired. | Send a new link and use the new code. |
+| Invalid code. Type the 8-digit code from the sign-in email, or clear the box to send a new link. | Check you typed all 8 digits from the newest email, or send a new link. |
 | There is no Timebreez account for this email. | Check the spelling, or ask your manager to invite you. |
 
 If the office network blocks the link, open it on your phone using mobile data.
+
+## Setting up a new organisation
+
+New organisations can't sign up on their own at the moment. The sign-up page sends you to sign in to your workplace, or to your invitation email to join your team. If no workplace is found for your email, ask your manager for an invitation.
 
 ## "You already have a staff record"
 

@@ -20,7 +20,9 @@ Your own card has no **Make inactive**: nobody can make their own record inactiv
 
 To find someone, type their name or email in **Find a person** at the top. Press a name to open their record.
 
-Open a person's card to see their **Employment Terms**: status, hours per week, and their working pattern. Choose the **Allowance unit** (days, hours or minutes), enter the scheduled minutes for each weekday, and press **Confirm working pattern**. Leave costs are worked out from this pattern, so confirm it before approving their leave.
+Open a person's card to see their **Employment Terms**: status, hours per week, and their working pattern. Choose the **Allowance unit** (days, hours or minutes), enter the scheduled time for each weekday, and press **Confirm working pattern**.
+
+When you add terms, enter a normal day as hours and minutes, for example 8 hours and 15 minutes. The weekly total updates as you type. Each field has an ⓘ that says what it is for. On the leave balance, ⓘ explains how the figure was worked out from the recorded minutes, including any credit, for example why a zero opening balance plus a credit shows "20 days left". Leave costs are worked out from this pattern, so confirm it before approving their leave.
 
 The card's balance says which leave year it is for, for example "in 2026". Once next leave year is open, a second line shows it on its own, for example "Annual Leave 2027: 20 days left". Leave booked in next year comes off next year's allowance, never this year's. Carry-over is added at year end.
 

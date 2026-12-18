@@ -26,6 +26,10 @@ Under **Add someone who earns leave from hours**, choose the **Person**, the **L
 
 Without weekly hours, the cap in the rule is not checked for that person, and the working says so. To change someone, add them again with the new dates. Every change is kept with who made it and why.
 
+### Paid leave in advance
+
+For a person who earns leave from hours, a manager can set **Paid leave in advance**: a limit on how much paid leave they may book before they have earned it. It is off unless you set it, and has a start date. A request that goes into the advance shows **Paid advance needs approval**, and the reviewer presses **Approve paid advance**. A request over the limit shows "This exceeds the limit agreed for this person." Payroll shows which part of each paid day was advanced.
+
 ## Recording a week
 
 Pick the **Payroll week**. Any date you pick moves to its Monday. Then use one of three sources, in this order:

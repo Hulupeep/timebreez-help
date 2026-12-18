@@ -53,6 +53,15 @@ flowchart TD
     SO --> U
 ```
 
+## Not finished yet
+
+Until stage 3 (leave import and sign-off) is done for everyone you ticked, a banner says so, for example "Not finished: leave is not imported yet for 34 people." or "Not finished: 2 people you ticked are not in Batch 1." Confirming balances on stage 2 is not the end.
+
+- If you switch to another batch, the others you ticked are kept as still to do. Press **Work on these 34 people next** to come back to them.
+- On stage 2, **Prepare the people not prepared yet** skips anyone whose balance is already confirmed and prepares the rest.
+- If someone already has a leave booking entered by hand for the same dates, the imported booking is held and the reason is shown, so the leave is not charged twice.
+- Leave booked in hours in Timetastic keeps its start and finish times.
+
 ## Common Questions
 
 ### Do I need to cut the Excel file down to a few people?

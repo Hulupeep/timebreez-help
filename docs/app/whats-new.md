@@ -10,6 +10,68 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 18 December 2026
+
+- **Front-door swipes:** Today at the door shows **No front-door swipe** when someone clocked in upstairs without coming through the front door. An admin can switch on one private reminder a day for them on Paxton Setup. [Attendance]({{ site.baseurl }}/docs/app/attendance/#today-at-the-door)
+- **Public holidays you added** now show under **Public holidays** on Closures & Public Holidays, not under centre closures. [Settings]({{ site.baseurl }}/docs/app/settings/#closures--public-holidays)
+- **On-call shifts and out-of-hours cover:** mark a shift as on-call, and get a warning for nights and weekends with nobody on call. Off until an admin turns it on. [Roster]({{ site.baseurl }}/docs/app/roster/#other-kinds-of-work)
+- **Night premium and 48-hour roster cycle:** mark night shifts, count them in payroll and check the average week over the cycle. Off until an admin sets it. [Roster]({{ site.baseurl }}/docs/app/roster/#other-kinds-of-work)
+
+## 17 December 2026
+
+- **Closed dates are protected on the roster:** Fill from Last Week, drag, Autofill and publishing check the centre calendar, and replacing shifts keeps confirmed duties. [Roster]({{ site.baseurl }}/docs/app/roster/#fill-from-last-week)
+- **Paid leave in advance for hourly staff:** a manager can let chosen people book paid leave before they have earned it, up to a set limit, with each advance approved. [Hours staff]({{ site.baseurl }}/docs/app/hours-staff/#paid-leave-in-advance)
+- **A room short of adults:** managers get a bell notice when confirmed attendance in a room falls short, and can record a witnessed arrival. [Attendance]({{ site.baseurl }}/docs/app/attendance/#when-a-room-is-short)
+- **Paid closure leave:** preview a closure, see who needs a look, and confirm it once. Payroll shows it. [Settings]({{ site.baseurl }}/docs/app/settings/#paid-closure-leave)
+- **Road transport hours:** warnings for drivers' hours and an hours CSV, for organisations with drivers. [Roster]({{ site.baseurl }}/docs/app/roster/#other-kinds-of-work)
+
+## 16 December 2026
+
+- **New organisations:** sign-up is paused. The sign-up page sends people to their workplace sign-in or their invitation. [Signing in]({{ site.baseurl }}/docs/app/signing-in/#setting-up-a-new-organisation)
+- **Attendance on the roster:** every shift this week shows its attendance mark and where each time came from, including late back from a break and a finish taken from the rota. [Roster]({{ site.baseurl }}/docs/app/roster/#whos-actually-in-today)
+- **Late and missed swipes:** admins set the grace minutes, reminders and warnings in **Settings**, **Attendance**, saved as dated versions. [Attendance]({{ site.baseurl }}/docs/app/attendance/#late-and-missed-swipes)
+- **Leave with no balance:** a type set to **No balance** never touches the allowance, through booking, approval and cancellation. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#leave-that-doesnt-come-off-the-allowance)
+- **One allowance name:** staff see the same allowance name when booking leave and in their history. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#leave-that-doesnt-come-off-the-allowance)
+- **Hourly leave from Timetastic** keeps its start and finish times, and the shift form shows them. [Roster]({{ site.baseurl }}/docs/app/roster/#a-shift-on-a-leave-day)
+- **No double charge on import:** an imported booking is held if the same leave was already entered by hand. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#not-finished-yet)
+- **Leave report downloads** use each person's confirmed working days. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#downloads)
+- **Wallchart:** leave you book or decide shows on the wall straight away. [Wallchart]({{ site.baseurl }}/docs/app/wallchart/)
+- **Rooms (childcare):** a service can run for set date ranges, each service shows its age-band ratios while you set it up, and a new room can take a removed room's name. [Rooms and services]({{ site.baseurl }}/docs/app/childcare-checks/#rooms-and-services)
+- **Enrolment (childcare):** the waiting list and enrolment consents sit together under **Childcare**, **Enrolment**. [Children's records]({{ site.baseurl }}/docs/app/childcare-children/#waiting-list)
+
+## 15 December 2026
+
+- **Find a setting:** type what you want to change, or a room's name, into **What do you want to change?** on Settings. [Settings]({{ site.baseurl }}/docs/app/settings/)
+- **Stay signed in:** staff and parents stay signed in for 30 days. Untick **Keep me signed in for 30 days** on a shared device. The email code is now 8 digits. [Signing in]({{ site.baseurl }}/docs/app/signing-in/#signing-in-each-day)
+- **Record a missed swipe:** **Record arrival** on Today at the door, with the reason. People with no card finish at the rota end, and you confirm those finishes in one go. [Attendance]({{ site.baseurl }}/docs/app/attendance/#record-a-missed-swipe)
+- **Paxton swipes on the rota** from yesterday and today, even after a midday install. [Roster]({{ site.baseurl }}/docs/app/roster/#whos-actually-in-today)
+- **Employment terms:** enter a day as hours and minutes, for example 8 hours 15 minutes, and use the ⓘ buttons to see how a balance was worked out. [Employees]({{ site.baseurl }}/docs/app/employees/)
+- **Install Timebreez:** the install button stays in the menu and stops prompting after the first tap.
+- **Coverage warnings** on the roster, By Room and publishing now give the same answer, and leave out closed days and removed rooms. [Roster]({{ site.baseurl }}/docs/app/roster/#coverage-warnings)
+- **Centre logo** at the top of the menu. [Settings]({{ site.baseurl }}/docs/app/settings/#organisation-logo)
+- **Room swaps (childcare):** staff are reminded of rostered room swaps, and the paired handover opens on the room phone. [Room phone]({{ site.baseurl }}/docs/app/room-phone/#breaks-and-cover)
+- **Configure room (childcare)** lists the room's services, and works before Live floor is switched on. [Rooms and services]({{ site.baseurl }}/docs/app/childcare-checks/#rooms-and-services)
+
+## 14 December 2026
+
+- **Timetastic import:** a banner says it is not finished until stage 3 sign-off, switching batch keeps the rest of your ticked people as still to do, and **Prepare** skips people already confirmed. [Timetastic Import]({{ site.baseurl }}/docs/app/timetastic-import/#not-finished-yet)
+- **Scheduler:** after Fill from Last Week or Autofill, warnings and the Timeline show the new week straight away. [Roster]({{ site.baseurl }}/docs/app/roster/#fill-from-last-week)
+- **Room colour** can be set in Configure Room. [Rooms and services]({{ site.baseurl }}/docs/app/childcare-checks/#rooms-and-services)
+- **Intelligence:** owners, admins and managers can read the rules Timebreez runs on.
+- **Funding and bills (childcare):** a funding pause only takes a week's subsidy when it covers the whole week, a paused week shows on the bill, one-off lines bill for a child with no booking, and adding a line with nobody to pay says so. [Every week]({{ site.baseurl }}/docs/app/childcare-every-week/)
+- **Room plans (childcare):** **Suggest ideas** gives activity ideas from the room's ages, interests and the centre's goals. [Learning]({{ site.baseurl }}/docs/app/childcare-learning/#room-plans)
+- **Help links** to /docs/app on the app's address now open the help site.
+
+## 13 December 2026, later
+
+- **Payroll four steps** are live: the steps, Rostered, Approved and Worked hours, **Fix hours** and the Help panel. [Payroll]({{ site.baseurl }}/docs/app/payroll/#when-pay-follows-the-roster-four-steps)
+- **Payroll** also counts Sunday and unsocial hours and warns on short roster notice. The roster warns on overnight windows and qualified cover.
+- **Two-step sign-in:** optional, per person, and an admin can ask it of everyone. [Settings]({{ site.baseurl }}/docs/app/settings/#security)
+- **Support tickets:** managers see tickets staff sent with `/support` on Telegram. [Settings]({{ site.baseurl }}/docs/app/settings/#support-tickets)
+- **Roster:** dragging a shift onto another person's row now moves it to them. Some organisations get a **Rooms short of staff** panel. [Roster]({{ site.baseurl }}/docs/app/roster/#rooms-short-of-staff)
+- **Staff page** fits a phone.
+- **Childcare, many changes:** parent signature at drop-off and pick-up (off by default), a photo with an absence, mood as a daily record, Messages and Translate on the room phone, school pick-up lists uploaded from a spreadsheet and shown to parents, the parent app on the home screen, a full child profile with one download, bring back a child who left, change an event, pause funding, Extras and Reports in billing, the centre's own curriculum and AI story drafts, and the organisation logo. [Switching from TeachKloud]({{ site.baseurl }}/docs/app/switch-from-teachkloud/) · [Every day]({{ site.baseurl }}/docs/app/childcare-every-day/) · [Parents]({{ site.baseurl }}/docs/app/childcare-parents/) · [Parent app]({{ site.baseurl }}/docs/app/parent-app/)
+
 ## 13 December 2026
 
 - **Cover for time out of the room (childcare):** arrange cover for planning time, a meeting or training, with a check on both rooms before you save. On the room phone the two people swap with their own PINs, and anyone can start cover that was not planned. Part of **Full Tusla** in **Breaks and cover**, with no new setting. [Breaks and cover]({{ site.baseurl }}/docs/app/break-cover/#cover-for-time-out-of-the-room-managers)

@@ -49,6 +49,10 @@ Managers and admins still see it first. It shows at the top of the page under **
 
 To undo one, use **Cancel leave** on the approved card. The manager's Telegram message says **Leave booked** instead of Leave request, with no Approve or Decline, and names any shift that is now empty.
 
+## Leave that doesn't come off the allowance
+
+If an admin sets a leave type to **No balance**, booking, approving and cancelling it never touch anyone's allowance, even in a year that had one before. The request says "Does not come off their allowance." (staff see "Does not come off your allowance."). Types that do use an allowance say which one, for example "Comes out of Annual Leave.", using the same name on the booking form and in the history.
+
 ## After you approve: fill the empty shift
 
 Approving leave in a week that is already rostered takes the person's shifts on those days off the rota. Under the approved message the page now says so, for example "Mary Murphy was rostered that day, so that shift is now off the rota. Fill it:", and lists each shift, such as "Baby Room, Thu 10 Dec 08:00-16:00 is now empty."

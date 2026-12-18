@@ -103,6 +103,9 @@ It copies last week's shifts onto the same days this week, and then lists everyt
 - **Closed days:** days you are closed this week, and public holidays, are left empty. The list says which days. If you open on public holidays, turn on **We open on public holidays** in **Settings, Operating Hours**. To open on one holiday only, add it there as altered hours.
 - **People who have left** are not copied.
 - **Shifts already there** are not added twice, so pressing it again is safe.
+- **Closed dates** on the centre calendar are protected. Fill, drag, **Autofill** and publishing a draft all check the calendar first. Replacing shifts cancels only shifts on open dates and keeps confirmed duties.
+
+After Fill from Last Week or Autofill, the warnings, the Timeline and the cover pool show the new week straight away.
 
 The panel is green when everything was copied and amber when something was left out.
 
@@ -111,6 +114,8 @@ The panel is green when everything was copied and amber when something was left 
 ## A shift on a leave day
 
 If you create, edit or add a cover shift for someone with approved leave that day, a warning says a shift saved on that day stays on the rota and is paid as worked, on top of the leave. You can only save after ticking **They are working this day anyway**. Dragging a shift onto someone's leave day is refused, with the reason.
+
+Leave booked in hours does not lock the day. The shift form shows the booked times, for example 14:00 to 16:00, so you can roster the person outside them. If the shift overlaps the booking, change the times or tick **They will work during this booking**.
 
 If Timebreez cannot check the person's leave for that day, Add Shift, Edit Shift and Add Cover say "Couldn't check this person's leave for this day. Check the leave calendar before saving." It does not mean they have no leave.
 
@@ -160,17 +165,23 @@ Hover any locked cell to see the reason.
 
 ## Who's actually in today
 
-If an admin has switched on **Show who's actually in** (on the Paxton door setup page), today's shifts on the roster carry a small mark from the door and clock swipes:
+If an admin has switched on **Show who's actually in** (on the Paxton door setup page), each shift on the roster carries a small mark from the door and clock swipes, for the whole week on screen:
 
 | Mark | Means |
 |---|---|
-| **in 08:02** (green) | Clocked in at that time |
-| **gone 16:35** (grey) | Clocked out |
-| **on site 07:55, not clocked in** | Swiped the door but has not clocked in |
-| **not in · 12 min late** (orange) | Shift has started and there is no swipe |
-| **due 09:00** | Shift has not started yet |
+| **Due 09:00** | Shift starts soon |
+| **Late 12 min** | Shift has started and there is no arrival |
+| **Late back 10 min** | Came back late from a break |
+| **Missing swipe** | No swipe where one was expected |
+| **On site 07:55** | Swiped the door but has not clocked in (on a past day: **Door entry**) |
+| **In 08:02** | Clocked in. **· Manual** if a manager recorded it |
+| **Out 12:30, back 13:00** | On a break |
+| **Left 16:35** | Clocked out. **Part ended** for the first part of a split shift |
+| **Rota end 17:00** | No card, so the finish was taken from the rota |
+| **Check finish** | The finish needs a manager to confirm it |
+| **No record** | Nothing recorded |
 
-Hover a mark to read it in full. The marks only show information: the rota, no-show marking and pay are not changed. Past and future days show no marks.
+Hover a mark to see each time and where it came from. The page refreshes every minute. The marks only show information: the rota, no-show marking and pay are not changed. To record a missing arrival, use [Attendance]({{ site.baseurl }}/docs/app/attendance/#record-a-missed-swipe).
 
 Approving or cancelling leave now shows on the roster straight away, without reloading the page.
 
@@ -181,6 +192,15 @@ The **Staff Availability** panel lists who is free. Search by name, or press **S
 Each card shows **FT** or **PT**, worked out from the person's contracted hours against your full-time day in [Settings]({{ site.baseurl }}/docs/app/settings/#leave-calculation-rules) times 5. If Timebreez doesn't know, it shows **?**, never a guess. A QQI badge shows only when a qualification is recorded.
 
 The **Cover Pool** shows today when today is in the week you are looking at. Drag a person from Staff Availability onto the Cover Pool to add them as cover for that day.
+
+## Other kinds of work
+
+These are set on **Settings**, **Scheduler**, and are off until an admin turns them on:
+
+- **On-call shifts:** mark a shift or a shift template as on-call. With **Out-of-hours cover warnings** on, the roster warns about nights and weekends with no on-call cover, for example "Mon 8 Feb · No on-call cover 18:00–08:00". It is advice only.
+- **Night premium and 48-hour roster cycle:** set which shifts count as nights, an optional amount per shift, and the date the rules start. The roster marks night shifts and checks the average weekly hours over the cycle. Payroll shows the count.
+
+Two more show on the Scheduler for organisations that use them: **Road transport hours**, which warns when a driver's hours run over the limit and downloads an hours CSV, and **Client calls**, for booking home support visits to clients. These have no help page yet.
 
 ## Full screen and a second screen
 
@@ -200,6 +220,12 @@ Each choice is remembered in this browser. The roster also remembers whether you
 ## Coverage warnings
 
 If a room falls below the staff it needs, a warning shows on the roster. The warnings and the count start from today; days already gone are left out. Fix it before the day, or the same warning appears when someone's leave is approved.
+
+The roster warnings, **By Room** and publishing the week all use the same check, so they always agree. Days the centre is closed and rooms that have been removed are left out. In a childcare centre the check uses the children booked into each room.
+
+### Rooms short of staff
+
+Some organisations have a **Rooms short of staff** panel above the grid. It names each room that is short, the day and the times, for example "Mon 14 Dec: 2 of 3 on from 13:00 to 18:00", and offers **Add staff to Afterschool**. **Thin** means there are enough staff across the day but too few at the times shown. When all is well it says **No room is short of staff.** Ask Timebreez support to switch it on.
 
 ## Someone leaves early or doesn't turn up
 

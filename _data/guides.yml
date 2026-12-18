@@ -234,10 +234,11 @@
   - payroll
   access: Use an account with payroll access. These steps apply when your organisation pays from the roster.
   steps:
-  - Open **Payroll** and select the week. The page shows **This week's pay, in three steps**.
+  - Open **Payroll** and select the week. The page shows **This week's pay, in four steps**.
   - 'Step 1, **Roster week closed**: if it is not green, the manager closes the week on the Roster. **Open the Roster** takes you there.'
-  - 'Step 2: check each person''s line below, select **Download pay file (CSV)** and import the file into your payroll system.'
-  - 'Step 3: after the file is imported and staff are paid, select **Mark done: imported and paid**.'
+  - 'Step 2, **Check each person''s hours**: check each line. Press **Fix hours** on a wrong one.'
+  - 'Step 3: select **Download pay file (CSV)** and import the file into your payroll system.'
+  - 'Step 4: after the file is imported and staff are paid, select **Mark done: imported and paid**.'
   note: If a line is wrong, fix the shift on the Roster, close the week again, then download the file again. If the button says **Not yet**, the reason is beside it.
   appPath: /payroll
   context:
@@ -245,7 +246,7 @@
   - week_close
   - payroll_system
   articlePath: /payroll/
-  updatedAt: '2026-12-12'
+  updatedAt: '2026-12-18'
 - id: connect-telegram
   title: Connect Telegram
   phrases:
@@ -695,3 +696,46 @@
   appPath: /child-device/room
   articlePath: /room-phone/#check-a-child-in
   updatedAt: '2026-12-13'
+- id: attendance-record-missed-swipe
+  title: Record an arrival when someone has no swipe
+  phrases:
+  - forgot to swipe
+  - missed swipe
+  - no card today
+  - record arrival
+  - clock someone in
+  roles:
+  - admin
+  - manager
+  access: Use a Timebreez admin or manager account, with Show who's actually in switched on.
+  steps:
+  - Open **Attendance** and the **Today at the door** tab.
+  - On the person's line press **Record arrival**.
+  - Enter the time they arrived, not the time now.
+  - Pick why the swipe is missing, for example **Forgot to swipe** or **No card today**.
+  - Press **Save arrival**.
+  note: With **No card today** their day ends at the rota end. Confirm those finishes in the box on the same tab, or change the time for anyone who left at a different time.
+  appPath: /attendance
+  articlePath: /attendance/#record-a-missed-swipe
+  updatedAt: '2026-12-18'
+- id: two-step-sign-in
+  title: Turn on two-step sign-in
+  phrases:
+  - two-step sign-in
+  - two factor
+  - 2fa
+  - authenticator app
+  - extra sign-in code
+  roles:
+  - admin
+  - manager
+  - staff
+  access: Any Timebreez account. Only an admin can ask it of everyone.
+  steps:
+  - Admins and managers open **Settings**, then **Security**. Staff open **My Settings**.
+  - Under **Two-step sign-in**, follow the set-up with an authenticator app on your phone.
+  - Type the 6-digit code it shows and press **Confirm code**.
+  note: Codes change every 30 seconds, so type the newest one. Lost or changed your phone? Ask your manager to contact Timebreez support.
+  appPath: /settings
+  articlePath: /settings/#security
+  updatedAt: '2026-12-18'

@@ -16,10 +16,12 @@ On a computer, the settings are listed in a column on the left, grouped by the j
 |---|---|
 | **Leave** | Leave Setup, Leave Types, Country Rules, Wallchart |
 | **Pay** | Pay Rules |
-| **Rota and rooms** | Rooms, Operating Hours, Scheduler, Staffing Rules, Programs (only when you have more than one), Attendance |
-| **Staff and messages** | Credentials, Messaging, Org Notifications |
+| **Rota and rooms** | Rooms, Operating Hours, Closures & Public Holidays, Scheduler, Staffing Rules, Programs (only when you have more than one), Attendance |
+| **Staff and messages** | Credentials, Messaging, Support tickets, Security, Org Notifications |
 | **How Timebreez looks** | Vocabulary, Navigation, Features, Simple Mode |
 | **My settings** | My Notifications, Calendar |
+
+**Finding a setting:** type what you want to change into **What do you want to change?** under the Settings heading, in your own words or with a room's name, for example "room colour" or "Toddlers". Pick a result and Settings opens on that exact control.
 
 Managers and admins see every group. Staff see only **My settings**. Rooms is named the way your organisation calls them, for example **Rooms**.
 
@@ -147,6 +149,26 @@ Times are your organisation's local time. A message goes out within 15 minutes o
 Public holidays, one-off closures and days with altered hours. Press **Add Date**, pick the date, choose **Public Holiday**, **Closure** or **Altered Hours**, give it a name, and add it. The list shows every date from 1 January this year on, so a closure for next January stays listed after you add it.
 
 Each date can have one special date. If you add a date that already has one, you are told, for example, "2 January 2027 already has a special date. Remove it from the list first, or pick another date." Only managers and admins can add them.
+
+## Closures & Public Holidays
+
+A year calendar of your centre's closures and public holidays. Public holidays you added under **Operating Hours**, **Special dates** show under **Added public holidays**, apart from centre closures.
+
+### Paid closure leave
+
+To give staff paid leave for a closure, pick the dates and press **Preview closure**. Timebreez lists each person's hours for those days. Anything that needs a look first, such as a shift already on the rota, a cancelled booking or an imported booking with a charge still open, shows as **Needs review**. Press **Confirm closure** to book it. Each day is booked once, and payroll shows it. You can also start from saved dates in **Operating Hours**. Only a manager or admin can book closure leave.
+
+## Organisation logo
+
+On **Operating Hours**, a manager can add, replace or remove the organisation's logo: a PNG, JPEG or WebP under 1 MB. It shows at the top of the menu. With no logo, the Timebreez mark shows.
+
+## Security
+
+**Two-step sign-in** adds a 6-digit code from an authenticator app to your own login. It is off unless you turn it on, here or in My Settings. An admin who has it on can ask it of everyone: anyone without it is taken through the set-up the next time they open Timebreez. Lost or changed your phone? Ask your manager to contact Timebreez support.
+
+## Support tickets
+
+Managers and admins see every ticket staff sent with `/support` to the Timebreez bot on Telegram, and what the support agent did. It is read only. The one thing you can do is **Mark the visit as done** on a ticket that needed a person.
 
 ## Scheduler
 
