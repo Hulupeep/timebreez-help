@@ -38,7 +38,7 @@ One login can only be on one staff record. A new invite to the same login gives 
 Go to the sign-in page and either:
 
 - press **Continue with Google**; or
-- type your **Email address** and press **Send Magic Link**. The email has a link and a 6-digit code. Press the link, or type the code into **Code from the email (optional)** and press **Sign In**.
+- type your **Email address** and press **Send Magic Link**. The email has a link and an 8-digit code. Type the code into **Code from the email** and press **Sign In**, or press the link. Typing the code keeps you signed in on the browser you typed it in, which matters when the link opens a different browser. Timebreez does not sign you out by itself.
 
 Some links open a page that says **Press the button to finish signing in.** Press **Sign in**.
 
@@ -51,6 +51,16 @@ Some links open a page that says **Press the button to finish signing in.** Pres
 | There is no Timebreez account for this email. | Check the spelling, or ask your manager to invite you. |
 
 If the office network blocks the link, open it on your phone using mobile data.
+
+## Two-step sign-in
+
+Anyone can add a second step to their own login in **My Settings**, under **Two-step sign-in**. You need an authenticator app on your phone, such as Google Authenticator or Microsoft Authenticator. Press **Set up two-step sign-in**, then type the 6 numbers the app shows for Timebreez. After that, Timebreez asks for those 6 numbers when you sign in.
+
+An admin can ask it of everyone in **Settings**, but only after turning it on for their own login first. Anyone without it is then taken through the set-up the next time they open Timebreez. It is off unless someone turns it on. Lost or changed your phone? Ask your manager to contact Timebreez support.
+
+## Starting a new organisation
+
+Signing up a new organisation is paused for now: the sign-up page says so. Invitations from your manager still work as before.
 
 ## "You already have a staff record"
 

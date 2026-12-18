@@ -10,7 +10,7 @@ permalink: /docs/app/settings/
 
 **Who uses it:** admins. In the menu: **Settings**. Settings opens on **Leave Setup**.
 
-On a computer, the settings are listed in a column on the left, grouped by the job you came to do. On a phone, pick one from the **Setting** list at the top.
+Type in the search box at the top to find a setting by the task, or by a room's name, and it takes you to it. Or browse: on a computer, the settings are listed in a column on the left, grouped by the job you came to do. On a phone, pick one from the **Setting** list at the top.
 
 | Group | Settings |
 |---|---|
@@ -153,6 +153,14 @@ Each date can have one special date. If you add a date that already has one, you
 ### Close week
 
 **Close the week automatically when the new week starts.** Off unless an admin turns it on. When on, at midnight on Monday last week's roster closes itself if nobody closed it, and payroll sees **Closed automatically**. A week someone reopened stays open until a person closes it. Set the time zone for "midnight on Monday" in the box below it (Europe/Dublin unless you change it), then press **Save**. Only admins can change it. See [Close the week]({{ site.baseurl }}/docs/app/roster/#close-the-week).
+
+### On-call cover
+
+**Out-of-hours cover required** sets the hours that need someone on call, for example weekends all day. When it is on, the roster warns about hours with nobody on call. **On-call shift templates** lets you mark a template as on-call. Off until an admin turns it on. See [On-call shifts]({{ site.baseurl }}/docs/app/roster/#on-call-shifts).
+
+### Night premium and 48-hour roster cycle
+
+For organisations that pay a night premium. Tick **Enable night-premium shift flags and 48-hour roster-cycle average**, choose the **Roster cycle length** (1 to 6 weeks) and the date it starts, and press **Save night and cycle rules**. Shifts that qualify get a badge on the roster and are counted per person in payroll and its downloads, and anyone whose average week goes over 48 hours across the cycle is flagged. The card shows the rule it uses and its source. Leave the amount blank to count shifts only. Off until an admin turns it on.
 
 ## Features
 

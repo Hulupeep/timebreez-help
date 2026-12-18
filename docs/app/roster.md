@@ -39,10 +39,20 @@ When you sign in again, Timebreez takes you back to the page you were last on, a
 2. In **By Staff**, press **+** in a person's cell for that day, or open **Staff Availability** on the left and drag them onto a day in their own row.
 3. A **Create Shift** card opens. Nothing is saved yet. The room is their home room if they have one; change it if they work elsewhere that day.
 4. The times start at 7:30am to 4:30pm. That is a suggestion only, not the person's own pattern. Set the shift they will actually work, then press **Create Shift**.
-5. Click a shift to change it, drag it to another day to move it, or hover and press the red **x** to remove it.
+5. Click a shift to change it, drag it to another day to move it, or drag it into another person's row to give it to them. Timebreez checks the new person's leave and other shifts first. Hover and press the red **x** to remove it.
 6. Press **Share** to send the week. You can copy the picture or a link, download it, or send it with the messaging apps your organisation switched on in **Settings, Messaging** (Telegram, Slack or Teams). See [Share the week](#share-the-week).
 
 There is no Publish button. A shift shows in the person's [My Schedule]({{ site.baseurl }}/docs/app/my-schedule/) as soon as you create it. When the week is over and the roster matches what really happened, [close the week](#close-the-week).
+
+### Closed dates
+
+A date your organisation is closed (in **Settings**, **Operating Hours**) takes no ordinary shifts. **Fill from Last Week** skips it and says so, and the **Create Shift** card says **Closed on** the date and why, with a link to **Review closures in Operating Hours**. If one person really has to work that day, a manager or admin ticks **Schedule Mary Murphy for this shift only**. That covers that one shift, for that person, on that date. [On-call shifts](#on-call-shifts) can still go on closed dates.
+
+### On-call shifts
+
+Tick **On-call / out-of-hours shift** on a shift to mark someone as on call. An on-call shift can run a full 24 hours, and it shows an **On-call** badge on the roster, the wall chart and the staff app. Two ready-made templates come with it: **Out-of-hours on-call** (18:00 to 08:00) and **24-hour on-call** (08:00 to 08:00).
+
+If an admin sets the hours that need on-call cover in **Settings**, **Scheduler**, under **Out-of-hours cover required**, the roster lists **Out-of-hours cover gaps** for any of those hours with nobody on call. It is off until an admin turns it on.
 
 ### Night shifts
 
@@ -160,7 +170,7 @@ Hover any locked cell to see the reason.
 
 ## Who's actually in today
 
-If an admin has switched on **Show who's actually in** (on the Paxton door setup page), today's shifts on the roster carry a small mark from the door and clock swipes:
+If an admin has switched on **Show who's actually in** (on the Paxton door setup page), shifts on the roster carry a small mark from the door and clock swipes. Today and the earlier days of the week you are looking at have marks; future days have none. A split shift gets a mark for each part, so a late return after lunch shows as **Late back 10 min**.
 
 | Mark | Means |
 |---|---|
@@ -170,7 +180,9 @@ If an admin has switched on **Show who's actually in** (on the Paxton door setup
 | **not in · 12 min late** (orange) | Shift has started and there is no swipe |
 | **due 09:00** | Shift has not started yet |
 
-Hover a mark to read it in full. The marks only show information: the rota, no-show marking and pay are not changed. Past and future days show no marks.
+Other marks you may see: **Missing swipe**, **Check finish**, **Rota end** (the finish was taken from the rota because there was no card), **Door entry** (came through the door, which is not a clock-in) and **Door data out of date**.
+
+Tap or hover a mark to see the arrival, the departure and where each came from: a reader, a manager who recorded it, or the rota. A finish a manager recorded names who recorded it and when. The marks only show information: the rota, no-show marking and pay are not changed. An open roster refreshes them every minute.
 
 Approving or cancelling leave now shows on the roster straight away, without reloading the page.
 
