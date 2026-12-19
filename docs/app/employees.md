@@ -22,6 +22,14 @@ To find someone, type their name or email in **Find a person** at the top. Press
 
 Open a person's card to see their **Employment Terms**: status, hours per week, and their working pattern. Choose the **Allowance unit** (days, hours or minutes), enter the scheduled minutes for each weekday, and press **Confirm working pattern**. Leave costs are worked out from this pattern, so confirm it before approving their leave.
 
+### Fixing a wrong employment status
+
+If the status on someone's current terms is wrong (for example a part-time person shows as Full-Time), an admin presses **Change** beside **Status**. Pick the right **Employment status**, say **Why was it wrong?** (for example "Contracted 25 hours a week"), and press **Save status**. The card then shows who corrected it, when, and why. The working week and allowance stay as they are.
+
+This is for a mistake. If the contract really changed from a date, use **Add New Term** instead. Past terms can't be changed.
+
+A Timetastic import now marks someone Full-Time only when their working week is at least five of your organisation's full-time days. Anyone with fewer is Part-Time.
+
 The card's balance says which leave year it is for, for example "in 2026". Once next leave year is open, a second line shows it on its own, for example "Annual Leave 2027: 20 days left". Leave booked in next year comes off next year's allowance, never this year's. Carry-over is added at year end.
 
 ### Works No.
