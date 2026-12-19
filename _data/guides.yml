@@ -176,6 +176,8 @@
   - ask for leave
   - book holiday
   - request holiday
+  - book a few hours off
+  - leave for an appointment
   - apply for leave
   - submit leave request
   roles:
@@ -187,13 +189,14 @@
   steps:
   - Open the **Timebreez staff app**. From **Today** or **Leave**, select **Book time off**.
   - Pick your **Start Date**, **End Date** and **Leave Type**.
+  - 'For one day only, pick a **Duration**: **Full day**, **Morning**, **Afternoon** or **Exact hours**. For **Exact hours**, choose a **Start time** and **Finish time** in 15-minute steps.'
   - Add a note if useful, then select **Submit Request**.
   - Open **My Requests** on the **Leave** tab to check the status.
   context:
   - leave_types
   - leave_approvers
   articlePath: /staff-app/#leave
-  updatedAt: '2026-12-12'
+  updatedAt: '2026-12-19'
 - id: approve-leave
   title: Approve a leave request
   phrases:
@@ -234,10 +237,11 @@
   - payroll
   access: Use an account with payroll access. These steps apply when your organisation pays from the roster.
   steps:
-  - Open **Payroll** and select the week. The page shows **This week's pay, in three steps**.
+  - Open **Payroll** and select the week. The page shows **This week's pay, in four steps**.
   - 'Step 1, **Roster week closed**: if it is not green, the manager closes the week on the Roster. **Open the Roster** takes you there.'
-  - 'Step 2: check each person''s line below, select **Download pay file (CSV)** and import the file into your payroll system.'
-  - 'Step 3: after the file is imported and staff are paid, select **Mark done: imported and paid**.'
+  - 'Step 2, **Check each person''s hours**: check each person''s line in the list below.'
+  - 'Step 3: select **Download pay file (CSV)** and import the file into your payroll system.'
+  - 'Step 4: after the file is imported and staff are paid, select **Mark done: imported and paid**.'
   note: If a line is wrong, fix the shift on the Roster, close the week again, then download the file again. If the button says **Not yet**, the reason is beside it.
   appPath: /payroll
   context:
@@ -245,7 +249,7 @@
   - week_close
   - payroll_system
   articlePath: /payroll/
-  updatedAt: '2026-12-12'
+  updatedAt: '2026-12-19'
 - id: connect-telegram
   title: Connect Telegram
   phrases:

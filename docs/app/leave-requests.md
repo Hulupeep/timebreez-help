@@ -89,6 +89,12 @@ If your organisation has no full-time day set and there is no rota for some of t
 
 Press **Deny** and type the reason. The person sees it with the request.
 
+## Booking leave for part of a day
+
+Press **Request Leave**. For one day, the **Duration** choices are **Full day**, **Morning**, **Afternoon** and **Exact hours**. With **Exact hours**, pick a **Start time** and a **Finish time** in 15-minute steps. The form shows the working time it costs before you send it.
+
+Timed leave shows on the roster for just those hours, so the person is still counted for the rest of the shift, and payroll and its downloads use the same minutes. Approving it leaves the shift on the roster. Times in a planned break, or overlapping other leave, are refused with the reason.
+
 ## Messages you may see
 
 | Message | What it means | What to do |

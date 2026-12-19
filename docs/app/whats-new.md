@@ -10,6 +10,12 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 19 December 2026
+
+- **Leave by the hour:** for a one-day booking, choose **Exact hours** and pick a start and finish time in 15-minute steps, on the staff app and on **Request Leave**. The roster and payroll use the same minutes. [Staff app]({{ site.baseurl }}/docs/app/staff-app/#booking-part-of-a-day) · [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#booking-leave-for-part-of-a-day)
+- **Wrong employment status:** an admin can fix it with **Change** beside **Status**, giving a reason. The Timetastic import no longer marks everyone on five days as Full-Time. [Employees]({{ site.baseurl }}/docs/app/employees/#fixing-a-wrong-employment-status)
+- **Leave type order:** the staff app and the balance correction list show leave types in your organisation's order, with Annual Leave first. [Leave Types]({{ site.baseurl }}/docs/app/leave-types/)
+
 ## 18 December 2026
 
 - **No front-door swipe:** **Today at the door** now flags someone who clocked in upstairs but has no swipe at the front door. The upstairs clock-in still decides whether they are in and how late. An admin can turn on one private reminder a day for them. [Attendance]({{ site.baseurl }}/docs/app/attendance/#someone-came-in-but-the-door-has-no-swipe)

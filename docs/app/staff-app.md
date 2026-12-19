@@ -26,12 +26,18 @@ Your leave balance, a form to request time off, and your requests.
 
 1. Press **Book time off**.
 2. Pick the **Start Date** and **End Date**, then the **Leave Type**.
-3. For one day only, you can tick **Half day** and choose **Morning** or **Afternoon**. It is charged as half a day, and **My Requests** shows, for example, "Half day (morning)".
+3. For one day only, pick a **Duration**: **Full day**, **Morning**, **Afternoon** or **Exact hours**. **Morning** and **Afternoon** are charged as half a day, and **My Requests** shows, for example, "Half day (morning)". For **Exact hours**, see [Booking part of a day](#booking-part-of-a-day).
 4. Add a note if you like, and press **Submit Request**. You see "Request submitted for approval".
 
 If you are already off on those dates, the form says nothing comes out of your balance and tells you what to do: to book the days as another type, cancel the leave you have first, then book again.
 
 If only some of the dates clash with leave you already have, the request is not sent. The message names the days that are still free, so you can change the dates to leave out the clash.
+
+### Booking part of a day
+
+Choose **Exact hours**, then a **Start time** and a **Finish time**. The times go in 15-minute steps, for example 10:30 to 11:45. Before you send it, the form checks the times and shows the working time the booking costs.
+
+You can book hours on a day with no shift yet, or past the end of your shift: the minutes you pick are what is booked. Times that fall in a planned break, or overlap leave you already have, are refused, and the form says why.
 
 **Public Holiday** is not in your list of leave types. Public holidays come from your organisation's holiday calendar, so you don't book them.
 
