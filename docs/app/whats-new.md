@@ -10,6 +10,11 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 20 December 2026
+
+- **Programme calendars:** put a funded programme's year and breaks (for example ECCE 2026/27) in once, by pasting lines or choosing a CSV file. Every room service on that programme follows the same dates. [Childcare checks]({{ site.baseurl }}/docs/app/childcare-checks/#programme-calendars)
+- **Certified payroll file name:** the file is now named after the Monday of the pay week. In summer time it had been named after the Sunday before. [Payroll]({{ site.baseurl }}/docs/app/payroll/)
+
 ## 19 December 2026
 
 - **Leave by the hour:** for a one-day booking, choose **Exact hours** and pick a start and finish time in 15-minute steps, on the staff app and on **Request Leave**. The roster and payroll use the same minutes. [Staff app]({{ site.baseurl }}/docs/app/staff-app/#booking-part-of-a-day) · [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#booking-leave-for-part-of-a-day)

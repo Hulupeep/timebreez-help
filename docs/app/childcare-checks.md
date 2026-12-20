@@ -68,6 +68,26 @@ This used to be under **Settings**, **Childcare**.
 
 This is a plan, not proof. It does not yet include AIM support, room capacity, floor space or breaks. For the record of a real day, use Ratio proof below.
 
+### Programme calendars
+
+**What it is for:** putting a funded programme's year (for example ECCE 2026/27) and its breaks in once, so every room service on that programme follows the same dates.
+
+1. On **Rooms and services**, press **Programme calendars**.
+2. Pick the **Programme** and the **Programme year**.
+3. Paste one line for each open period and each break, or choose a CSV file. Each line is: kind (`open` or `break`), start date, end date, then a label. Dates can be 2026-08-31 or 31/08/2026. Leave out centre closures and public holidays: they are added for you.
+4. Press **Check lines**. The page counts the open days and weeks, Monday to Friday, after breaks and closures, and lists any problems by line. Nothing is saved until you confirm.
+5. Add where the dates came from if you like, then press **Confirm**. A change replaces the whole calendar, so include every line. Earlier versions are kept.
+
+```
+kind,start,end,label
+open,2026-08-31,2027-06-25,Programme year
+break,2026-10-26,2026-10-30,Mid-term break
+```
+
+Below the calendar, each room service on the programme shows **Follows this calendar**, or a button to set it. A service still on the centre calendar ignores these dates: open it and set **Calendar** to the programme calendar.
+
+*Example:* Mary Murphy pastes the ECCE year and its three breaks, checks the week count against what she submits to the funder, and confirms. Preschool and ECC now open and close on the same days.
+
 ## Ratio proof
 
 **What it is for:** showing an inspector the adult to child ratio for a room on a day.
