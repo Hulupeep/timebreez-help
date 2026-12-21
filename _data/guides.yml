@@ -528,6 +528,26 @@
   appPath: /compliance/policies
   articlePath: /policies-and-risk/#change-a-policy
   updatedAt: '2026-12-13'
+- id: payroll-break-rule
+  title: Set paid and unpaid breaks for payroll
+  phrases:
+  - unpaid lunch break
+  - paid tea break
+  - break taken off hours
+  - breaks in paid hours
+  - payroll break rule
+  roles:
+  - admin
+  access: An admin, on Settings.
+  steps:
+  - Open **Settings**, then **Pay Rules**, and select **Change** beside **Breaks in paid hours**.
+  - Under **Paid break**, select **Add a paid band** for a break that is still paid. Fill in **Shift longer than (minutes)** and **Break (minutes)**.
+  - Under **Unpaid break**, select **Add an unpaid band** for a break taken off paid hours, and fill in both numbers.
+  - Check the examples under **What this does**, then fill in **Applies from** and **Why**, and select **Save**.
+  note: Only the unpaid part comes off paid hours. In each list, the longest band a shift is over decides that part of the break.
+  appPath: /settings?tab=pay
+  articlePath: /settings/#pay-rules
+  updatedAt: '2026-12-21'
 - id: break-cover-switch-on
   title: Switch on planned breaks and break cover
   phrases:

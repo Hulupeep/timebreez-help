@@ -43,6 +43,8 @@ Press **Record arrival** on their line to put in the time they arrived. Pick a r
 
 When someone had no card to swipe out, their day ends at the rota finish. The card **Finishes taken from the rota** lists them with **To confirm**. Change the time for anyone who left at a different time, then press **Confirm … at rota end** to confirm the rest in one go.
 
+On a night shift that runs past midnight, a time you type is put on whichever day lands nearest the shift. For example, an 08:00 finish on a 20:00 to 08:00 shift counts as 08:00 the next morning, not the morning before. This also applies to **Record arrival**.
+
 ### A reminder to swipe at the front door
 
 On [Paxton Setup]({{ site.baseurl }}/docs/app/paxton-discovery/), an admin can tick **Remind staff to swipe at the front door**. Timebreez then sends one private reminder a day to someone who clocks in without a front-door swipe.
