@@ -62,6 +62,8 @@ An amber banner at the top says why the period is a draft. You will see one of t
 
 While a period is a draft, **Certify & Export** is switched off and says why underneath. **Download draft CSV** is then the filled blue button: use it to get the figures and check them against your payroll system. A clock-based period where every leave day has a recorded calculation is not a draft.
 
+The certified file is named after the Monday of the pay week, for example `payroll_2026-12-07_abcdef01.csv` for the week of Monday 7 December. The letters at the end are the start of the file's fingerprint.
+
 ## Leave lines
 
 Every day of approved leave in the period gets a leave line, even when the person had no shift that day. Leave imported from Timetastic counts too. On a day with a shift, the leave hours come off the shift and the rest is paid as worked. A whole-day booking takes the whole shift; a half day takes only its hours.
