@@ -35,6 +35,12 @@ A card only shows when that part is switched on for your centre. If there are no
 
 *Example:* 09:00: Today shows 2 forms waiting for a signature and one room short of an adult. Deal with those first.
 
+The top of Today also has a short **Start here** brief: the three things to do first, why each one matters, and one button to fix it. It uses the same figures as the cards below and only says "all clear" when nothing is waiting. For managers, Today also shows:
+
+- who still has a policy or risk assessment to sign, once staff sign-off is on;
+- **Bills this month**: billed, paid and still owed for each room and the centre, for people who can see money (for example "€9,914.00 still owed");
+- each line under **Needs you** opens the screen it is about.
+
 ## Headcount
 
 **What it is for:** who is in each room now, and whether each room has enough staff.
@@ -58,6 +64,8 @@ Rooms count staff from the rota. If your centre uses planned breaks, a person on
 
 *Example:* The room phone was flat on Tuesday and Cara was never checked in. Correct the day: in 08:30, out 13:00, collected by her dad.
 
+**Signatures:** a manager can turn on **Signatures at drop-off and collection** here (off by default). The room phone then asks the parent to sign with a finger at check-in and check-out. Staff can always skip it. The roll book shows "Signed by" with the drawing under the event.
+
 ## Collection list
 
 **What it is for:** collecting children from school, class by class.
@@ -67,6 +75,11 @@ Rooms count staff from the rota. If your centre uses planned breaks, a person on
 3. At the school, staff tick each child on the room phone. This page shows where each child is.
 
 *Example:* Afterschool, 14:40: the list shows 1st Class, 3 children. Tick each one as they come out. Anyone not collected stands out.
+
+Two more ways in:
+
+- **Add many children from a spreadsheet**: download the template (today's pick-ups are filled in), add lines, and upload it. Every line is checked first, problems at the top, and nothing is saved until you press save. Lines left out stay on screen with the reason.
+- Parents see a line on their child's day page in the [parent app]({{ site.baseurl }}/docs/app/parent-app/#see-your-childs-day): "We collect Ella from school today, by 14:30", then collected and arrived times, or "Not collected from school today. Call the centre."
 
 ## Daily records
 
@@ -79,6 +92,8 @@ Rooms count staff from the rota. If your centre uses planned breaks, a person on
 *Example:* A parent asks how often Alfie was checked at nap on Friday. Pick Alfie, Friday, Sleep check. Each check shows the time, position, colour and who did it.
 
 Records are made on the room phone. This page reads them.
+
+Records are grouped by room. **Mood** (for example Tired) is a record type too, with its own filter.
 
 ## Incidents
 

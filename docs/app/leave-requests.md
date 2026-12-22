@@ -32,6 +32,8 @@ A manager whose **Can approve leave** box is unticked (a room leader) sees the c
 
 If approving would leave a room short of staff, the Approve button is amber or red. You are shown which days are short. To go ahead you press **Approve Anyway** and give a reason. The reason is kept in the audit log.
 
+If your organisation has a coverage rule that counts only qualified staff (for example "Registered pharmacist" on the dispensary), the card warns first: "Approving this leaves too few qualified staff on duty", with the day, the room and how many are left against how many are needed.
+
 If the figure changes between the card loading and your press (someone edited the person's terms or the rota), nothing is approved. The card shows the new figure and you press Approve again.
 
 **Example.** Mary Murphy books Monday to Wednesday. She is rostered 8h 15m (495 minutes) each day. The card says the leave takes 3 days, 24h 45m. You press Approve and her balance drops by 1,485 minutes.

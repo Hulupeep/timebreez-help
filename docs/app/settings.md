@@ -17,7 +17,7 @@ Type in the search box at the top to find a setting by the task, or by a room's 
 | **Leave** | Leave Setup, Leave Types, Country Rules, Wallchart |
 | **Pay** | Pay Rules |
 | **Rota and rooms** | Rooms, Operating Hours, Scheduler, Staffing Rules, Programs (only when you have more than one), Attendance |
-| **Staff and messages** | Credentials, Messaging, Org Notifications |
+| **Staff and messages** | Credentials, Messaging, Support tickets (managers and admins), Security, Org Notifications |
 | **How Timebreez looks** | Vocabulary, Navigation, Features, Simple Mode |
 | **My settings** | My Notifications, Calendar |
 
@@ -147,6 +147,12 @@ Times are your organisation's local time. A message goes out within 15 minutes o
 
 ## Operating Hours
 
+### Logo
+
+At the top of the tab, add your organisation's logo: a PNG, JPEG or WebP image, under 1 MB. Replace it with **Replace image**, or take it away with **Remove logo**. For now the logo shows here only.
+
+If saving your opening hours fails, the page now says why.
+
 ### Special dates
 
 Public holidays, one-off closures and days with altered hours. Press **Add Date**, pick the date, choose **Public Holiday**, **Closure** or **Altered Hours**, give it a name, and add it. The list shows every date from 1 January this year on, so a closure for next January stays listed after you add it.
@@ -159,6 +165,10 @@ Each date can have one special date. If you add a date that already has one, you
 
 **Close the week automatically when the new week starts.** Off unless an admin turns it on. When on, at midnight on Monday last week's roster closes itself if nobody closed it, and payroll sees **Closed automatically**. A week someone reopened stays open until a person closes it. Set the time zone for "midnight on Monday" in the box below it (Europe/Dublin unless you change it), then press **Save**. Only admins can change it. See [Close the week]({{ site.baseurl }}/docs/app/roster/#close-the-week).
 
+### Roster notice
+
+**How many days of notice should managers give before the first shift?** Off until an admin sets a number of days. When set, sharing a rota whose first shift is sooner than that shows "This rota gives less than the configured N-day notice before its first shift. You can still continue." The rota still shares.
+
 ### On-call cover
 
 **Out-of-hours cover required** sets the hours that need someone on call, for example weekends all day. When it is on, the roster warns about hours with nobody on call. **On-call shift templates** lets you mark a template as on-call. Off until an admin turns it on. See [On-call shifts]({{ site.baseurl }}/docs/app/roster/#on-call-shifts).
@@ -166,6 +176,16 @@ Each date can have one special date. If you add a date that already has one, you
 ### Night premium and 48-hour roster cycle
 
 For organisations that pay a night premium. Tick **Enable night-premium shift flags and 48-hour roster-cycle average**, choose the **Roster cycle length** (1 to 6 weeks) and the date it starts, and press **Save night and cycle rules**. Shifts that qualify get a badge on the roster and are counted per person in payroll and its downloads, and anyone whose average week goes over 48 hours across the cycle is flagged. The card shows the rule it uses and its source. Leave the amount blank to count shifts only. Off until an admin turns it on.
+
+## Security
+
+Your own two-step sign-in, and for admins the switch **Everyone here must use two-step sign-in**. See [Two-step sign-in]({{ site.baseurl }}/docs/app/signing-in/#two-step-sign-in).
+
+## Support tickets
+
+When staff send `/support` to the Timebreez bot on Telegram, each message becomes a ticket for your workplace. Your hired support agent answers it. **Settings**, **Support tickets** is a logbook for admins and managers: what staff sent and what the agent did. The one thing you can do there is **Mark the visit as done** on a ticket that needed someone to walk over and help.
+
+If support tickets are off, `/support` tells staff to email support@timebreez.com instead. If they are on but no support agent is hired yet, the page says so. Ask Timebreez to set either up.
 
 ## Features
 
@@ -184,11 +204,12 @@ Live floor and Insights are on for every organisation until an admin switches th
 
 ## Childcare
 
-**Childcare module: on** or **off**. It decides whether the child screens are in the menu. When it is on, they sit together in one **Childcare** section of the menu, in six groups: **Day to day**, **Children's records**, **Parents**, **Learning**, **Safety and compliance**, and **Money and funding**. The line under it says where the setting came from: the default for your business type, or the admin who set it and why. To change it, press **Switch on** or **Switch off**, type why, and confirm.
+**Childcare module: on** or **off**. It decides whether the child screens are in the menu. When it is on, they sit together in one **Childcare** section of the menu, in six groups that follow the day: **Every day**, **Parents**, **Children's records**, **Every week**, **Learning**, and **Checks and records**. Each group folds. Until you choose, **Every day** is open, and the group of the page you are on opens by itself. The line under it says where the setting came from: the default for your business type, or the admin who set it and why. To change it, press **Switch on** or **Switch off**, type why, and confirm.
 
-When it is on, these parts show:
+When it is on, more parts show. An **On this page** list at the top jumps to each one.
 
 - **Country rules (policy pack):** the country rules your ratios are checked against. Pick one under **Use a pack**, choose the date it applies from, and press **Select pack**. It says whether a named reviewer has checked the rules, and lists any house rule that is stricter than the pack, with who approved it and why. With no pack, ratio checks show "no pack".
 - **Breaks and cover:** how staff breaks are planned and covered in the rooms. It is on the **Scheduler** tab. See [Breaks and cover]({{ site.baseurl }}/docs/app/break-cover/).
 - **Room phones and teams, the week's menu and learning set-up** moved to their own places in December 2026. The **Elsewhere in Childcare** card links to each: [Room phones and teams]({{ site.baseurl }}/docs/app/childcare-checks/#room-phones-and-teams), [Week's menu]({{ site.baseurl }}/docs/app/childcare-every-week/#weeks-menu), and **Set up** on [Learning stories]({{ site.baseurl }}/docs/app/childcare-learning/#learning-stories).
+- **Staff messages and family groups:** two switches, off by default: staff can message each other, and staff can make a group with several families. See [Parents]({{ site.baseurl }}/docs/app/childcare-parents/#families).
 - **Centre settings:** for example how long a tablet check-in has to be confirmed, when a child counts as not arrived, and how many wrong PIN tries lock it.

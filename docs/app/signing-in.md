@@ -58,6 +58,10 @@ Anyone can add a second step to their own login in **My Settings**, under **Two-
 
 An admin can ask it of everyone in **Settings**, but only after turning it on for their own login first. Anyone without it is then taken through the set-up the next time they open Timebreez. It is off unless someone turns it on. Lost or changed your phone? Ask your manager to contact Timebreez support.
 
+## A sign-in link for your website
+
+Childcare centres can put one link on their own website: `timebreez.com/sign-in`. It opens **Sign in to Timebreez**, which asks **Which are you?**: a parent or guardian goes to the [parent sign-in]({{ site.baseurl }}/docs/app/parent-app/), and **I work here** goes to the staff sign-in. Copy it from **Families**, **Parents** (see [Parents]({{ site.baseurl }}/docs/app/childcare-parents/#families)).
+
 ## Starting a new organisation
 
 Signing up a new organisation is paused for now: the sign-up page says so. Invitations from your manager still work as before.

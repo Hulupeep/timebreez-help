@@ -37,6 +37,8 @@ The phone must be able to reach timebreez.com on your network.
 
 The PIN is not your login. It only confirms what you do on the shared phone. Never share it: a record made with your PIN is your record.
 
+On the phone, the save goes as soon as you type the sixth digit. A wrong PIN shows its message under the box, which is cleared for you to try again.
+
 If your name is not on the phone's list, ask a manager to add you to the **Room team** for that room (**Childcare**, then **Room phones and teams**).
 
 ## Forgotten or locked PIN
@@ -98,6 +100,8 @@ Only children booked for today are counted as expected.
 
 *Example:* Alice's dad texts that she has a temperature. Mark her absent, reason Sick. No health details go here, just the reason.
 
+You can add one photo to the absence, for example a note from home, before you save. The absence saves first; if the photo fails, the absence is still recorded.
+
 Parents can also tell the room from the parent app; it shows on the register.
 
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-absent.jpg" alt="Room phone: Mark a child absent" width="260">
@@ -138,7 +142,7 @@ The ratio is checked against the Irish rules and kept every 15 minutes (see Rati
 
 *Example:* Cian and Alfie go down at 12:30. The phone says check every 10 minutes. At 12:40 tap Check all, Back, Normal, Normal, PIN. If anyone is pale, close and record that child on their own.
 
-The check interval comes from the Irish rule pack. An overdue check shows on the phone.
+The Sleep tab says how often to check, for example "Check every 10 minutes". The interval comes from your country's rule pack. An overdue child shows "check overdue" across the whole row, and no next time.
 
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-sleep.jpg" alt="Room phone: Do a sleep check" width="260">
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-sleep-check.jpg" alt="Room phone: Do a sleep check" width="260">
@@ -248,7 +252,9 @@ Different from TeachKloud: the parent does not sign on their phone yet. Staff re
 
 *Example:* Zach builds a tower taller than himself and counts the blocks. Write it, link it to Aistear "Exploring and thinking".
 
-Photos on stories are coming after the data protection check, not dated yet.
+The story also has the learning you noticed, the child's interests and a reflection for staff only. Photos on stories show once a manager switches them on.
+
+If your centre turned on AI drafts, type a few **Quick notes** and tap **Draft the story**. The draft fills in the story and suggests goals. Check every word, change anything, then save with your PIN. Children's names never go to the AI.
 
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-learning.jpg" alt="Room phone: Write a learning story" width="260">
 
@@ -260,10 +266,28 @@ Photos on stories are coming after the data protection check, not dated yet.
 2. Pick who is collecting. Only people on the child's collection list are shown.
 3. Tap your name, type your PIN.
 
+If your centre turned on signatures, the phone then asks the adult to sign with a finger. Staff can tap Skip. The check-out is saved first.
+
 *Example:* Granny comes for Cian. She is on his list, so she shows. Someone not on the list? Do not hand over; call the person in charge, as the phone says.
 
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-checkout.jpg" alt="Room phone: Check a child out" width="260">
 <img src="{{ site.baseurl }}/docs/assets/images/teachkloud-switch/room-after-checkout.jpg" alt="Room phone: Check a child out" width="260">
+
+## Messages from families
+
+**Where:** Room phone: Messages tab.
+
+Before anyone opens it, the tab only shows how many messages are waiting, never names or words.
+
+1. Tap **Messages**, pick your name and type your PIN.
+2. This room's children are listed, unread first. Tap a child to read and answer the family.
+3. Messages close by themselves after 10 minutes, or tap **Lock now**.
+
+A message sent from the room is the same message the office and the parent see. A conversation refreshes every few seconds.
+
+## Moods
+
+Record how a child seems as a care record: Care tab, pick the children, **Mood**, then your PIN. The office sees it in Daily records.
 
 ## Collect children from school
 
