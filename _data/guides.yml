@@ -42,6 +42,30 @@
   - rooms
   articlePath: /roster/#before-the-first-week
   updatedAt: '2026-12-12'
+- id: change-room-colour
+  title: Change a room's roster colour
+  phrases:
+  - change room colour
+  - change room color
+  - room colour
+  - roster colour
+  - colour of a room
+  roles:
+  - admin
+  - manager
+  access: Use a Timebreez admin or manager account in the right organisation.
+  steps:
+  - Open **Settings**. Under **Rota and rooms**, select **Rooms**.
+  - On the room's card, select **Configure**.
+  - Under **Roster colour**, pick a colour, or select **Use your own colour**.
+  - Select **Save room settings**. The roster shows the new colour straight away.
+  note: Leave and cover keep their own colours on the roster.
+  appPath: /settings?tab=rooms
+  context:
+  - role
+  - rooms
+  articlePath: /rooms/#configure-room
+  updatedAt: '2026-12-15'
 - id: roster-full-screen
   title: Show the roster full screen or on a second screen
   phrases:
@@ -239,17 +263,17 @@
   steps:
   - Open **Payroll** and select the week. The page shows **This week's pay, in four steps**.
   - 'Step 1, **Roster week closed**: if it is not green, the manager closes the week on the Roster. **Open the Roster** takes you there.'
-  - 'Step 2, **Check each person''s hours**: check each person''s line in the list below.'
+  - 'Step 2, **Check each person''s hours**: read each line. If one is wrong, press **Fix hours** on it, change the roster, close the week again and press **Back to Payroll**.'
   - 'Step 3: select **Download pay file (CSV)** and import the file into your payroll system.'
   - 'Step 4: after the file is imported and staff are paid, select **Mark done: imported and paid**.'
-  note: If a line is wrong, fix the shift on the Roster, close the week again, then download the file again. If the button says **Not yet**, the reason is beside it.
+  note: When the week is closed, a card under the week status says **All OK, ready to key into the payroll system** or lists what to check first. If the download button says **Not yet**, the reason is beside it.
   appPath: /payroll
   context:
   - role
   - week_close
   - payroll_system
   articlePath: /payroll/
-  updatedAt: '2026-12-19'
+  updatedAt: '2026-12-22'
 - id: connect-telegram
   title: Connect Telegram
   phrases:
@@ -308,11 +332,11 @@
   steps:
   - Go to timebreez.com/portal on your phone.
   - Type your email and select **Email me a sign-in link**.
-  - Open the email on the same phone and tap the link.
+  - Type the **6-digit code** from the email and select **Sign in**, or tap the link in the email on the same phone.
   note: If nothing arrives, check spam, then ask the centre which email address they hold for you. Only that address can sign in.
   appPath: /portal/sign-in
   articlePath: /parent-app/#signing-in-again-later
-  updatedAt: '2026-12-12'
+  updatedAt: '2026-12-14'
 - id: parent-report-absence
   title: Tell the room my child won't be in
   phrases:
@@ -738,4 +762,30 @@
   note: Nothing on this page changes the rota or pay. Someone who came in without a shift is not listed.
   appPath: /whos-in
   articlePath: /attendance/#whos-in-todays-rooms-live
+  updatedAt: '2026-12-22'
+- id: turn-on-two-step-sign-in
+  title: Turn on two-step sign-in
+  phrases:
+  - two-step sign-in
+  - two factor
+  - 2fa
+  - authenticator app
+  - extra security on my login
+  - require two-step for everyone
+  roles:
+  - admin
+  - manager
+  - staff
+  - payroll
+  access: Anyone who signs in with their own login.
+  steps:
+  - Open **My Settings** and select **Sign-in**. In the staff app, open **Settings**.
+  - Select **Turn on two-step sign-in**.
+  - Scan the square with an authenticator app such as Google Authenticator or Microsoft Authenticator. On the same phone, copy the **Setup key** into the app instead.
+  - Type the 6 numbers the app shows and select **Confirm code**.
+  note: To ask everyone to use it, an admin turns it on for their own login first, then turns on **Everyone here must use two-step sign-in** in **Settings**, **Security**. A lost phone needs Timebreez support.
+  appPath: /my-settings
+  context:
+  - role
+  articlePath: /signing-in/#two-step-sign-in
   updatedAt: '2026-12-22'

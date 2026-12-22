@@ -24,6 +24,16 @@ These screens are in the **Childcare** section of the menu. They show when the c
 
 Parents can pay by card only after fees are entered and your centre's own Stripe account is connected.
 
+More on this screen:
+
+- **Extras**: what is waiting for the next bill. Start or stop a weekly extra from a date, or add a one-off line (extra charge, discount, fee waiver, deposit) with a reason.
+- On **Bills**, tick several unpaid bills and record one payment date, method and reference for them all.
+- On **Payments**, **Add balance brought forward** for a family that owed money or was in credit before Timebreez. A correction needs a reason.
+- A bill says when temporary funded hours were used that week.
+- A one-off line (for example a deposit before a child's first week) reaches the bill even when the child has no booking that week.
+- When you add a one-off line for a child nobody is set to pay for, **Extras** says so there and then, with **Set who pays**. On **Bills**, such a child is listed once with **Set who pays for** their name. The bill run stops on that child until someone is set to pay.
+- When a child's funding is paused for a whole week, Monday to Friday, no subsidy is claimed for that week. A child booked for the funded session only pays nothing that week by default, and the bill notes that the funded place is paused. A child with paid hours pays the fee for the booked hours, with no funded reduction taken off.
+
 ## Funding
 
 **What it is for:** ECCE, NCS and CCSP: each child's scheme and hours, and who is below their funded hours.
@@ -34,6 +44,8 @@ Parents can pay by card only after fees are entered and your centre's own Stripe
 *Example:* Week 8 of term: two ECCE children are under their hours, so you ring the families before the claim.
 
 Your centre needs the Irish rule pack that includes the schemes. Schemes are typed in per child.
+
+On a child's scheme you can **Pause for a holiday or absence**, set temporary weekly hours for a date range, or record timed sessions. A paused week counts like a closed week: never below. A week counts as paused only when the pause covers a weekday; a pause on a Sunday alone does not skip the week. A pause that has not started yet shows as "Pause booked from" its date. To give a pause with no return date its return date, use the resume box under it. If a pause is refused, the message says what is in the way. NCS weeks from your previous system can be carried in, and the import report shows each child's funding line.
 
 ## Occupancy
 

@@ -44,6 +44,8 @@ Message the bot directly, not in a group. Type **/** in the chat to see the list
 | `/carry` | Your unused days, the carry-over limit and any request. `/carry 2` asks to carry 2, `/carry withdraw` takes back a waiting request. [Carry-over]({{ site.baseurl }}/docs/app/carry-over/) |
 | `/whosout` | Managers only: who is off today. `/whosout week` shows the next 7 days |
 | `/demo` | A practice run before you use the bot for real, with **My shifts**, **Time off**, **Off sick** and **My balance** buttons. Every screen is the real one, but nothing reaches your manager, the rota or payroll. Each reply starts with "DEMO, nothing is booked." After a practice booking, **Skip ahead: your manager approves** shows the approval message. Works before you link Telegram (with made-up data). To type in the demo, put `/demo` first, for example `/demo off fri`. `/practice` and `/tour` do the same |
+| `/support` | Something wrong? Tell support: type it, or send a voice note, screenshot or file, then press **Send**. It becomes a ticket for your workplace, and your workplace's support agent answers you here. If someone needs to come over and help, the agent says so. Your admins can read the tickets in [Settings, Support tickets]({{ site.baseurl }}/docs/app/settings/#support-tickets). If support isn't switched on for your workplace, the bot gives you the email address instead |
+| `/tickets` | Your support tickets and where they are |
 | `/help` | Lists what you can send |
 | `/stop` | Unlinks Telegram |
 
@@ -132,6 +134,10 @@ Admins and managers also get an email for each new request, unless they switched
 ## Calendar
 
 The **Calendar** tab gives you a feed address. Add it to Google Calendar, Outlook or Apple Calendar and your shifts and approved leave appear there automatically.
+
+## Sign-in
+
+Shown when you sign in with your own login. Turn on two-step sign-in here: a code from an authenticator app on your phone, asked for each time you sign in. See [Two-step sign-in]({{ site.baseurl }}/docs/app/signing-in/#two-step-sign-in).
 
 ## Room tablet PIN
 
