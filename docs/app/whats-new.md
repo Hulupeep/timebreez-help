@@ -10,6 +10,17 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 22 December 2026
+
+- **Public holidays on the roster:** a public holiday or closed day now shows at the top of its column in **By Staff** and **By Room**, with its name and whether you are **Closed** or **Open**. [Roster]({{ site.baseurl }}/docs/app/roster/#public-holidays-on-the-roster)
+- **Who's in:** a new page for managers shows each room now, who is in, late or out, and which rooms are short. **Find cover** opens the roster form with the room filled in. It appears once a door reader or clock-ins are set up. [Attendance]({{ site.baseurl }}/docs/app/attendance/#whos-in-todays-rooms-live)
+- **Excel export and leave by the hour:** someone with a few hours of leave now keeps their shift and its hours in the **By Staff** export. Before, they showed as off all day. [Roster]({{ site.baseurl }}/docs/app/roster/#leave-by-the-hour-in-the-excel-export)
+
+## 21 December 2026
+
+- **Paid and unpaid breaks together:** **Breaks in paid hours** now has a **Paid break** list and an **Unpaid break** list, so a shift can have a paid tea break and an unpaid lunch. Only the unpaid part comes off paid hours, and off the hours that earn leave for staff paid by the hour. [Settings]({{ site.baseurl }}/docs/app/settings/#pay-rules) · [Payroll]({{ site.baseurl }}/docs/app/payroll/#breaks-and-public-holidays)
+- **Night shift times:** a finish typed for a shift that runs past midnight now lands on the right morning, not 12 hours before the arrival. [Attendance]({{ site.baseurl }}/docs/app/attendance/#finishes-taken-from-the-rota)
+
 ## 20 December 2026
 
 - **Programme calendars:** put a funded programme's year and breaks (for example ECCE 2026/27) in once, by pasting lines or choosing a CSV file. Every room service on that programme follows the same dates. [Childcare checks]({{ site.baseurl }}/docs/app/childcare-checks/#programme-calendars)

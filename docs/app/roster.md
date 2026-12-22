@@ -44,6 +44,16 @@ When you sign in again, Timebreez takes you back to the page you were last on, a
 
 There is no Publish button. A shift shows in the person's [My Schedule]({{ site.baseurl }}/docs/app/my-schedule/) as soon as you create it. When the week is over and the roster matches what really happened, [close the week](#close-the-week).
 
+### Public holidays on the roster
+
+In **By Staff** and **By Room**, a public holiday or closed day is marked at the top of its column, and the column is tinted. The mark gives three things:
+
+- what it is: **Bank holiday** (a national public holiday), **Holiday** (one your organisation added) or **Closure**
+- its name, for example Christmas Day
+- **Closed** or **Open**, from your **Operating Hours** in **Settings**
+
+If the closure is one where staff must use leave, it also says **Staff take leave**. In **By Staff**, an empty cell on a closed day says **Closed** in place of the **+**. You can still press it to add one shift for one person, as in [Closed dates](#closed-dates).
+
 ### Closed dates
 
 A date your organisation is closed (in **Settings**, **Operating Hours**) takes no ordinary shifts. **Fill from Last Week** skips it and says so, and the **Create Shift** card says **Closed on** the date and why, with a link to **Review closures in Operating Hours**. If one person really has to work that day, a manager or admin ticks **Schedule Mary Murphy for this shift only**. That covers that one shift, for that person, on that date. [On-call shifts](#on-call-shifts) can still go on closed dates.
@@ -131,6 +141,10 @@ If Timebreez cannot check the person's leave for that day, Add Shift, Edit Shift
 - **Copy image**, **Copy link** and **Download** work for everyone.
 - **Send to Telegram group** opens Telegram so you can pick the staff group. **Send to Slack** and **Send to Teams** post to the staff channel set up in Settings. These buttons work as soon as Share opens; you do not need to press Copy link first.
 - You only see the apps an admin switched on in **Settings, Messaging**. If none is on, Share says **Choose your messaging app in Settings → Messaging**.
+
+## Leave by the hour in the Excel export
+
+In the **By Staff** Excel export, someone with a few hours of leave keeps their shift in the cell, with the leave beside it, for example "08:00-16:00 (Baby Room); Annual Leave 14:00–16:00 (2h)". The full shift counts in **Total Hours**, so the leave hours are not taken off there. A full day of leave shows only the leave type and adds no hours.
 
 ## Rooms in By Room
 
