@@ -43,9 +43,33 @@ Press **Record arrival** on their line to put in the time they arrived. Pick a r
 
 When someone had no card to swipe out, their day ends at the rota finish. The card **Finishes taken from the rota** lists them with **To confirm**. Change the time for anyone who left at a different time, then press **Confirm … at rota end** to confirm the rest in one go.
 
+On a night shift that runs past midnight, a time you type is put on whichever day lands nearest the shift. For example, an 08:00 finish on a 20:00 to 08:00 shift counts as 08:00 the next morning, not the morning before. This also applies to **Record arrival**.
+
 ### A reminder to swipe at the front door
 
 On [Paxton Setup]({{ site.baseurl }}/docs/app/paxton-discovery/), an admin can tick **Remind staff to swipe at the front door**. Timebreez then sends one private reminder a day to someone who clocks in without a front-door swipe.
+
+## Who's in: today's rooms, live
+
+**Who's in** is its own page, for managers and admins. Open it from the menu, or press **Open Who's in** at the top of the roster. Both appear once Timebreez has something to read: a door reader that has reported, or clock-ins switched on in **Settings**, **Attendance**. It checks every minute.
+
+The figures at the top include **Rooms short now**, **Rostered staff in now** (for example "9 of 11"), **Late**, **On site, not clocked in** and **Off today**. Below them is a card for each room, with the rooms that need attention first:
+
+| Label on the room | Means |
+|---|---|
+| **Short 1 staff now**, or **Below ratio** | Too few staff for the children in the room. Only with childcare switched on. |
+| **Ratio unconfirmed** | Timebreez can't be sure of the ratio right now |
+| **Rostered staff unconfirmed** | Someone rostered now has not been recorded as in. The card names them. |
+| **All in** | Everyone rostered now is in |
+| **Not open yet** or **Nobody rostered now** | No shift is running in that room |
+
+Each person has their shift times, a mark such as "Clocked in 07:58", "Late 12 min" or "Out 13:02, back 14:00", and a line for the day from 07:00 to 19:00. On the line, an outline is the rota, green is in, dashed amber is on site, red is missing, a gap is out, and the blue line is now.
+
+- **Find cover for Baby Room** opens the roster's shift form with that room filled in. If someone is missing, the times run from now to the end of their shift. Nothing is saved until you press **Create Shift**. A closed week has to be reopened first.
+- **Call** rings the person, if Timebreez has their number.
+- **Clock in** records an arrival by hand, with a reason, for someone who forgot to swipe. It is the same form as **Record arrival** above. You can use it from 30 minutes before their shift.
+
+Someone who came in without a shift is not listed. If the door system has gone quiet, the page says **Out of date** and how long ago it last reported.
 
 ## Late and missed swipe rules
 

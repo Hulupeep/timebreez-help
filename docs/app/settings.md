@@ -75,7 +75,7 @@ The payroll system you use, the three rules only the payroll file reads, and you
 | Rule | The question it answers | Answers |
 |---|---|---|
 | Gross pay in the payroll file | Should the payroll file work out gross pay (paid hours x rate), or carry hours only so your payroll system applies its own rates? | No, hours only. Or yes, paid hours x rate, for hourly staff only |
-| Breaks in paid hours | How long is the break on a shift of a given length, and is it paid? | One or more bands, for example "worked longer than 360 minutes: 45 minute break", and a tick if the break is paid |
+| Breaks in paid hours | How long is the break on a shift of a given length, and which part of it is paid? | Two lists of bands, **Paid break** and **Unpaid break**. Each band is **Shift longer than (minutes)** and **Break (minutes)**, for example "longer than 360: 30" |
 | Public holidays in the payroll file | When a public holiday falls in a pay period, how many hours go in the file's bank holiday column? | None, your payroll system works it out. Or each person's weekly contracted hours divided by a number you choose, for example 5. With that choice, also pick who qualifies: everyone with a working week on the day, or only people who worked enough hours in the weeks before the holiday |
 
 ### Sick pay
@@ -103,7 +103,12 @@ Until you set them, the payroll file has hours only (no gross pay), takes no bre
 
 **Who qualifies for public holiday hours.** If you choose **Only people who worked enough hours in the weeks before the holiday**, fill in **At least this many hours** and **In this many weeks before the holiday** (for example 40 and 5), and tick **Full-time staff qualify without the hours test** if that applies. There is no built-in number. Put where the rule comes from in the **Why** box. Hours come from the rota or clock records in Timebreez. When those do not cover every week, the person is listed on [Payroll]({{ site.baseurl }}/docs/app/payroll/#who-qualifies-for-bank-holiday-hours) for you to confirm, with no bank holiday hours until you decide.
 
-For breaks, the longest band a day's worked time is over decides the break. On a part day of leave, only the worked part counts. There is no built-in break length.
+For breaks, a shift can have a paid part and an unpaid part. For example, a 15-minute paid tea break and a 30-minute unpaid lunch on the same shift.
+
+- **Paid break:** still paid. It shows as break time and nothing comes off paid hours.
+- **Unpaid break:** taken off paid hours. For staff who earn leave by the hour, it also comes off the hours that earn leave.
+
+In each list, the longest band a shift is over decides that part of the break. On a part day of leave, only the worked part counts. There is no built-in break length. Press **Add a paid band** or **Add an unpaid band** to start a list, and **Add a longer-shift band** for the next one. Under the lists, **What this does** works out an example shift for each band, for example "7h00 shift: 15 min paid break, 30 min unpaid, so 6h30 is paid." To save, every band needs both numbers, each longer band must start after the one above it, and there must be at least one band. A rule saved before this change still works.
 
 ### Payroll system
 

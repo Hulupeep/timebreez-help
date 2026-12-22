@@ -18,7 +18,7 @@ Shows, for one pay period, each person's hours and leave, lists the exceptions t
 
 A box above the table says how breaks and public holidays are paid this period, from your settings (**Breaks in paid hours** and **Public holidays in the payroll file**):
 
-- With a break rule, it reads for example "Breaks: Over 6h00 worked: 45 min. Unpaid: taken off paid hours." An unpaid break comes off hours worked. Scheduled hours stay as rostered.
+- With a break rule, it reads for example "Breaks: Paid (nothing comes off paid hours): over 4h30 worked, 15 min. Unpaid (taken off paid hours): over 6h00 worked, 30 min." Only the unpaid part comes off hours worked. The rule is looked up for each day. Scheduled hours stay as rostered.
 - With no break rule: "each shift is paid from start to end".
 - If a public holiday falls in the period, it is named, with how it is paid. With no rule set, this line is amber and the file has no bank holiday hours.
 - Anyone with no confirmed working week is named, with no bank holiday hours: their weekly hours are unknown, so nothing is guessed.

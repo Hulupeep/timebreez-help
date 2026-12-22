@@ -528,6 +528,26 @@
   appPath: /compliance/policies
   articlePath: /policies-and-risk/#change-a-policy
   updatedAt: '2026-12-13'
+- id: payroll-break-rule
+  title: Set paid and unpaid breaks for payroll
+  phrases:
+  - unpaid lunch break
+  - paid tea break
+  - break taken off hours
+  - breaks in paid hours
+  - payroll break rule
+  roles:
+  - admin
+  access: An admin, on Settings.
+  steps:
+  - Open **Settings**, then **Pay Rules**, and select **Change** beside **Breaks in paid hours**.
+  - Under **Paid break**, select **Add a paid band** for a break that is still paid. Fill in **Shift longer than (minutes)** and **Break (minutes)**.
+  - Under **Unpaid break**, select **Add an unpaid band** for a break taken off paid hours, and fill in both numbers.
+  - Check the examples under **What this does**, then fill in **Applies from** and **Why**, and select **Save**.
+  note: Only the unpaid part comes off paid hours. In each list, the longest band a shift is over decides that part of the break.
+  appPath: /settings?tab=pay
+  articlePath: /settings/#pay-rules
+  updatedAt: '2026-12-21'
 - id: break-cover-switch-on
   title: Switch on planned breaks and break cover
   phrases:
@@ -699,3 +719,23 @@
   appPath: /child-device/room
   articlePath: /room-phone/#check-a-child-in
   updatedAt: '2026-12-13'
+- id: see-who-is-in-now
+  title: See who is in now and which rooms are short
+  phrases:
+  - who is in now
+  - who's in today
+  - which rooms are short
+  - who is late
+  - has everyone arrived
+  roles:
+  - admin
+  - manager
+  access: A manager or admin, once a door reader or clock-ins are set up.
+  steps:
+  - Open **Who's in** in the menu, or press **Open Who's in** at the top of the roster.
+  - Rooms that need attention are at the top. Read the label beside the room name.
+  - Press **Find cover for** the room to open the roster form with that room filled in, then save the shift.
+  note: Nothing on this page changes the rota or pay. Someone who came in without a shift is not listed.
+  appPath: /whos-in
+  articlePath: /attendance/#whos-in-todays-rooms-live
+  updatedAt: '2026-12-22'
