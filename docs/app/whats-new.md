@@ -12,6 +12,8 @@ Changes to the app that you will notice, newest first.
 
 ## 23 December 2026
 
+- **Swipes on a person's page, for admins:** each day's front door, check-in and check-out, with lates, gaps and missing swipes, and how each was worked out. Mark people who don't have to swipe. [Employees]({{ site.baseurl }}/docs/app/employees/#swipes-tab-ins-outs-gaps-and-lates)
+- **My swipes, for staff:** see your own ins and outs in the staff app, and spot a missing one the same day. [Staff App]({{ site.baseurl }}/docs/app/staff-app/#my-swipes)
 - **Paid leave is never saved at 0 by mistake:** when someone on paid leave isn't on the rota and has no working week on file, the request asks for their hours, or for a tick on **Not a working day**. Payroll no longer leaves out a paid day saved at 0. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#hours-needed-paid-leave-when-they-are-not-on-the-rota)
 - **Leave types, clearer and with Archive:** each type is listed once and says what it does, how much it is used and whether it came from Timetastic. **Archive** the ones you don't use. Leave already booked is kept. [Leave Types]({{ site.baseurl }}/docs/app/leave-types/#archive-a-type-you-dont-use)
 - **Fill the roster from the last full week:** **Fill from Last Week** is now **Fill from Last Full Week**. After a closure it skips the closed or half week, and you can choose another week or pick a date. [Roster]({{ site.baseurl }}/docs/app/roster/#fill-from-last-week)
