@@ -196,6 +196,19 @@ A room that is **Not set** is not counted as compliant, and the banner says how 
 
 To take someone off a day, press the **×** on their chip, or drag the chip onto the **Drop here to take Mary Murphy off** strip that shows while you drag. A person can't be moved onto a day they already work.
 
+### Rooms with more than one service
+
+When a room runs two or more services, for example full day care and a morning ECCE session, **By Room** shows one line for the room and a line under it for each service.
+
+- The room line says, for example, **1 room, 2 services**. It carries the cover check, which is for the whole room and counts each person once.
+- Each service line shows its hours, its ratio when your country's rules have one for that room's ages, and the people on it. Press **Add staff** on a line, or **+** when someone is already there, and the form opens with that service's hours.
+- People are listed under the service their shift hours fit best. Someone there from 08:00 to 17:00 is under full day care, and the ECCE line adds "Also in the room" with their initials. To list a person under the other service, change their shift times.
+- **Not running** means the service has no session that day.
+
+The By Room export has the same lines. Set up a room's services in [Rooms and services]({{ site.baseurl }}/docs/app/childcare-checks/#rooms-and-services). To go back to one line for each room, see [Settings]({{ site.baseurl }}/docs/app/settings/#rooms-with-more-than-one-service).
+
+*Example:* The Naíonra runs full day care from 07:30 to 17:45 and ECCE from 09:30 to 12:30. You no longer need a second room called "Naíonra ECCE" to see who is on the morning session.
+
 ## Someone has asked for a day off
 
 A leave request that is waiting for a decision shows on the roster straight away. The person stays on the rota until it is approved.

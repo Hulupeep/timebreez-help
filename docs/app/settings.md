@@ -169,6 +169,10 @@ Each date can have one special date. If you add a date that already has one, you
 
 **How many days of notice should managers give before the first shift?** Off until an admin sets a number of days. When set, sharing a rota whose first shift is sooner than that shows "This rota gives less than the configured N-day notice before its first shift. You can still continue." The rota still shares.
 
+### Rooms with more than one service
+
+**Show each service on its own line.** On unless you turn it off. A room that runs, for example, full day care and a morning session shows a line for each on **By Room**, under the one room. Staff are counted once, for the whole room. Press **Save Changes** after changing it. See [Roster]({{ site.baseurl }}/docs/app/roster/#rooms-with-more-than-one-service).
+
 ### On-call cover
 
 **Out-of-hours cover required** sets the hours that need someone on call, for example weekends all day. When it is on, the roster warns about hours with nobody on call. **On-call shift templates** lets you mark a template as on-call. Off until an admin turns it on. See [On-call shifts]({{ site.baseurl }}/docs/app/roster/#on-call-shifts).
