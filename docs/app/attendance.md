@@ -77,6 +77,26 @@ An admin, or a manager allowed to, sets these in **Settings**, **Attendance**, u
 
 You can choose, for example, a grace before an arrival counts as late, when a reminder goes and when it is escalated, and whether a no-card finish takes the **Rostered finish** or a finish time you enter. A **Worked example** shows what your figures would do. Saving these rules never deducts pay or sends a reminder by itself. With no policy saved, monitoring is off.
 
+## Lates: review them with management
+
+**Lates** is for admins only. Managers and staff do not see it in the menu, and opening the link shows them a message instead. It appears in the menu under the same condition as **Who's in**. The number beside it is how many people are over the limit.
+
+A late is measured from the check-in at the clock, never from the front door. Someone who came in the front door on time but checked in upstairs six minutes after their start was six minutes late. The page shows your own rule in words, and **Change the rule in Settings** opens it. Until you set a limit, people are still ranked but nobody is over.
+
+**Rank by** has four orders: **Over the limit first**, **Most recent late**, **Longest single late** and **Most lates**.
+
+To review someone:
+
+1. Select their name. Each late shows the rostered start, the check-in and the minutes.
+2. If a late should not count, select **Excuse** and choose a reason. It stays on the list, crossed out, with who excused it and when. **Undo** puts it back.
+3. Type **What was agreed**, if anything, and select **Mark as reviewed**. If they are late again, the page says there has been a new late since.
+
+**Check before these count** holds what may not be a late at all: a day with no check-in, or about the same large gap several times, which often means the roster is wrong. Nothing there counts until you choose.
+
+These are never listed: people who don't have to swipe, and time covered by approved leave. After leave with set hours, the late is measured from when the leave ended.
+
+Nothing on this page changes pay or messages staff.
+
 ## Log
 
 The **Log** tab lists every clock-in and clock-out, newest first. Each line shows the time, **IN** or **OUT**, the person, where it happened, and where it came from: Paxton Net2, NFC Badge, Manual Entry, CSV Import, TeachKloud or API.
