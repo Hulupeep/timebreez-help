@@ -12,6 +12,7 @@ Changes to the app that you will notice, newest first.
 
 ## 23 December 2026
 
+- **Services on their own line:** a room that runs more than one service, such as full day care and ECCE, now shows a line for each on **By Room**, with one cover check for the whole room. An admin can turn it off. [Roster]({{ site.baseurl }}/docs/app/roster/#rooms-with-more-than-one-service)
 - **Swipes on a person's page, for admins:** each day's front door, check-in and check-out, with lates, gaps and missing swipes, and how each was worked out. Mark people who don't have to swipe. [Employees]({{ site.baseurl }}/docs/app/employees/#swipes-tab-ins-outs-gaps-and-lates)
 - **My swipes, for staff:** see your own ins and outs in the staff app, and spot a missing one the same day. [Staff App]({{ site.baseurl }}/docs/app/staff-app/#my-swipes)
 - **Lates, for admins:** a new page ranks who has been late against your own rule, from the check-in at the clock and never the front door. Excuse a late with a reason, note what was agreed and mark the person as reviewed. Nothing on it changes pay. [Attendance]({{ site.baseurl }}/docs/app/attendance/#lates-review-them-with-management)
