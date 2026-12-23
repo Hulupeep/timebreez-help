@@ -226,13 +226,25 @@ Above the figures, an amber box lists:
 
 It does not stop the download, but fix it before you send the file. See [Works No.]({{ site.baseurl }}/docs/app/employees/#works-no).
 
+## Surname and First name
+
+The pay file has the full name in **Name**, and also **Surname** and **First name** in two columns of their own, at the end of the file.
+
+A name with two parts, such as Mary Murphy, is split for you. A longer name, such as Anna Lee Walsh, is never guessed. An amber box above the figures asks **Which part is the surname?** and lists each person. Tap the right one, for example **Walsh** or **Lee Walsh**. It is remembered for every later pay file.
+
+- Until you choose, Surname and First name are blank for that person. Their full name is still in the file, and the download still works.
+- To change a choice, open **Surnames already chosen** and tap a different one. It shows who chose it and when.
+- If someone's full name changes on Employees and no longer ends with the chosen surname, the page asks again.
+- If only one name is on record, add the surname to **Full Name** on [Employees]({{ site.baseurl }}/docs/app/employees/).
+
 ## What is in the CSV
 
 - The first two columns are **Works No.** (the person's payroll ID) and **Name**. These are the two fields Collsoft needs to match each person.
 - Then the hours, rate, gross pay, period dates and leave totals, in the same order as before. Gross pay is blank unless you chose to include it.
 - Then **pay_type** and **pay_frequency** from the person's pay record on [Employees]({{ site.baseurl }}/docs/app/employees/) (blank if none), **bank_holiday_hours** and **unpaid_break_hours** (blank when no rule puts any in the file). Then **salaried_hours**, filled only for salaried staff. Hours worked already have the unpaid break taken off.
 - Then the five sick pay columns, filled only when you have set [Sick pay]({{ site.baseurl }}/docs/app/settings/#sick-pay): **sick_statutory_hours** (map this to Collsoft's SSP tab), **sick_company_hours**, **sick_unpaid_hours**, **sick_pending_hours**, and **sick_pay_note** with one note per sick day, for example "Mon 23 Nov: statutory day 5 of 5; Tue 24 Nov: unpaid: statutory days used up". An unpaid sick day is counted in unpaid_leave_hours, whatever the leave type's own paid setting says. The page lists the same notes under **Sick days this period**.
-- Last, one **"&lt;leave type&gt; hours"** column for each leave type on your [Leave Types]({{ site.baseurl }}/docs/app/leave-types/) list (archived types left out), in that list's order. For example **Annual Leave hours** and **Sick Leave hours**. If someone has leave of a type that is not on the list, its column is added at the end, so no hours are dropped.
+- Then one **"&lt;leave type&gt; hours"** column for each leave type on your [Leave Types]({{ site.baseurl }}/docs/app/leave-types/) list (archived types left out), in that list's order. For example **Annual Leave hours** and **Sick Leave hours**. If someone has leave of a type that is not on the list, its column is added after those, so no hours are dropped.
+- The last two columns are **Surname** and **First name**. See [Surname and First name](#surname-and-first-name).
 - In Collsoft's import wizard, map each column once (for example Annual Leave hours to annual leave). Collsoft only imports the columns you map.
 - A name that starts with = + - or @ gets a ' in front, so a spreadsheet shows it as text.
 

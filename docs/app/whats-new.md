@@ -12,6 +12,7 @@ Changes to the app that you will notice, newest first.
 
 ## 23 December 2026
 
+- **Surname and First name in the pay file:** the file now has the two names in separate columns, at the end. For a longer name, Payroll asks you which part is the surname, once. [Payroll]({{ site.baseurl }}/docs/app/payroll/#surname-and-first-name)
 - **Balance after a decision:** when you approve or cancel leave, the person's balance on their staff card updates straight away. Before, it could show the old figure for up to 5 minutes. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/)
 
 ## 22 December 2026
