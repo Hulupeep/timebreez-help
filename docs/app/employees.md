@@ -136,7 +136,7 @@ Once they join, Timebreez opens your workplace for them as staff. It no longer s
 
 ## A person's page
 
-Click a name to open their page. Tabs: **Schedule**, **Leave**, **Compliance**, and for admins and managers **Payroll** and **History**. A manager with **Can see pay and payroll** unticked gets no **Payroll** tab.
+Click a name to open their page. Tabs: **Schedule**, **Leave**, **Compliance**, for admins and managers **Payroll** and **History**, and for admins only **Swipes**. A manager with **Can see pay and payroll** unticked gets no **Payroll** tab.
 
 ### The login on a record
 
@@ -146,6 +146,36 @@ Admins see a **Login** box on each person's page:
 - "No login is connected" means nobody has joined as this person yet. Send an invite.
 
 If the wrong account joined as this person, press **Disconnect account**, add a reason if you like (it is kept in the audit trail), and confirm. The person's record, leave and history stay. That login no longer opens the record. Send the person a new invite to connect the right account. You cannot disconnect your own login.
+
+### Swipes tab: ins, outs, gaps and lates
+
+**Who can see it:** admins only. Managers, room leaders and payroll logins don't have the tab. Each person sees their own ins and outs on [My swipes]({{ site.baseurl }}/docs/app/staff-app/#my-swipes).
+
+**Front door and check-in are two different things.** The front door shows someone is in the building. The check-in reader shows they have started. Late is measured only from the check-in.
+
+**Example.** Mary is rostered at 08:00. She comes through the front door at 07:58 and checks in upstairs at 08:06. She is 6 minutes late. If she never touches the check-in reader, the day says **No check-in**. That is a missing swipe, not a late.
+
+Each day shows the rostered hours, **Front door**, **Check-in**, **Check-out**, and what happened:
+
+| Label | Means |
+|---|---|
+| **On time** | Checked in within the minutes your rule lets go |
+| **Late 9 min** | Checked in 9 minutes after the start |
+| **No check-in**, **No check-out** | That swipe is missing. No time is guessed. |
+| **25 min over the break** | Out for longer than the planned break |
+| **Out 30 min** | Out during the shift, with no break planned or set |
+
+Press a day to see every swipe and how each figure was worked out. **Period** changes how far back it goes. The buttons above the list show only the lates, or only the gaps and missing swipes.
+
+- **No swipes on file** means there is no record. It doesn't mean the person was absent or late.
+- If the tab says the card isn't matched, or no reader is set as the check-in, use the button beside it. Both are on [Paxton Setup]({{ site.baseurl }}/docs/app/paxton-discovery/).
+- If lunch shows as a gap, press **Set the break rule**. That rule also counts in pay, so check it first.
+
+#### Someone who doesn't have to swipe
+
+Owners and office managers often don't swipe. At the bottom of the tab, press **Stop requiring swipes**, choose whether it covers past days too, add a reason if you like, and save. Nothing is then marked missing, late or a gap for them. Any swipes they do make still show. The tab says who set it and when. **Require swipes** puts it back.
+
+Nothing on this tab changes pay or sends a message.
 
 ### Payroll tab
 

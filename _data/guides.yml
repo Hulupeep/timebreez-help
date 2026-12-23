@@ -820,3 +820,48 @@
   - role
   articlePath: /signing-in/#two-step-sign-in
   updatedAt: '2026-12-22'
+- id: see-a-persons-swipes
+  title: See a person's swipes, gaps and lates
+  phrases:
+  - see someone's swipes
+  - when did they check in
+  - who swiped in late
+  - gaps in someone's day
+  - missing check-out
+  - someone doesn't have to swipe
+  roles:
+  - admin
+  access: Admins only.
+  steps:
+  - Open **Employees** and select the person's name.
+  - Select **Swipes**. Each day shows the front door, the check-in and the check-out.
+  - Select a day to see every swipe and how a late or gap was worked out.
+  - For someone who doesn't have to swipe, select **Stop requiring swipes** at the bottom and save.
+  note: Late is measured only from the check-in reader. The front door only shows someone is in the building.
+  appPath: /employees
+  context:
+  - role
+  articlePath: /employees/#swipes-tab-ins-outs-gaps-and-lates
+  updatedAt: '2026-12-23'
+- id: see-my-swipes
+  title: See your own swipes
+  phrases:
+  - my swipes
+  - did my card work
+  - did my swipe go through
+  - what time did i check in
+  - i forgot to swipe
+  roles:
+  - admin
+  - manager
+  - staff
+  access: Anyone with a staff login, once readers are set up. You see only your own.
+  steps:
+  - In the staff app, open **Home** and select **My swipes**.
+  - Look at **Check-in** and **Check-out** for the day.
+  - If one says **Missing**, tell an admin what time it was.
+  appPath: /staff/swipes
+  context:
+  - role
+  articlePath: /staff-app/#my-swipes
+  updatedAt: '2026-12-23'

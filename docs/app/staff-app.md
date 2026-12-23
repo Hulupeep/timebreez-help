@@ -16,6 +16,16 @@ Press the **?** at the top of the screen to open help for the page you are on.
 
 Shows your shift today, or "No shift scheduled today", your leave balance, and quick actions: **View Schedule**, **Book time off** and **View Team**. **Book time off** (under your balance, or in the quick actions) opens the leave form straight away.
 
+## My swipes
+
+If your workplace has swipe readers, **Home** has a **My swipes** card. It already says your last one today, for example "Checked in at 07:58". Press it to see each day: when you came into the building, your check-in and your check-out.
+
+- **In the building from 07:55** is the front door. It isn't your check-in. You still need to use the check-in reader.
+- **Missing** means a check-in or check-out wasn't recorded. Tell an admin what time it was.
+- If it says your card isn't linked to you yet, ask an admin to match it.
+
+Only you and your admins can see your swipes. Your colleagues and managers who aren't admins can't.
+
 ## Schedule
 
 Your shifts for the week. Use the arrows to go to the previous or next week, or press **This Week**. **Add** on a shift downloads it as a calendar file you can open in your phone's calendar.
