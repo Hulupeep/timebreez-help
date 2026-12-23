@@ -115,12 +115,15 @@
   articlePath: /roster/#building-the-week
   updatedAt: '2026-12-12'
 - id: copy-last-week-roster
-  title: Copy last week’s roster
+  title: Copy an earlier week’s roster
   phrases:
   - copy rota
   - copy roster
   - copy last week
   - fill from last week
+  - fill from last full week
+  - copy last full week
+  - copy from another week
   - repeat last week
   - reuse last week
   - copy previous week
@@ -130,9 +133,9 @@
   access: Use a Timebreez admin or manager account.
   steps:
   - Open **Roster** and select the week you want to fill.
-  - Select **Fill from Last Week** and review the preview.
-  - If the destination week already has shifts, choose **Add to existing shifts** or **Replace all existing shifts**. Check any dates the preview will leave out.
-  - Confirm, then read what was left out, such as leave, closed dates or two shifts at the same time for one person. Review coverage warnings and adjust the roster.
+  - Select **Fill from Last Full Week**. The box names the week it will copy. To use a different one, change **Copy from**, or choose **Pick a date**.
+  - If the destination week already has shifts, choose **Add to existing shifts** or **Replace shifts on open days**.
+  - After copying, read what was left out, such as leave, closed dates or two shifts at the same time for one person. Review coverage warnings and adjust the roster.
   appPath: /scheduler
   context:
   - role

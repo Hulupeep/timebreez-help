@@ -30,7 +30,7 @@ flowchart LR
 **Before the week (by Friday of the week before)**
 
 1. Open [Roster]({{ site.baseurl }}/docs/app/roster/) and pick next week.
-2. Press **Fill from Last Week**, read what it left out and why, then fix the gaps. Or build it with drag and **+**.
+2. Press **Fill from Last Full Week**, check the week it names, read what it left out and why, then fix the gaps. Or build it with drag and **+**.
 3. Check the coverage warnings and fix any room that is short.
 4. Press **Share** if staff want it by WhatsApp, email or link. Staff also see their shifts in **My Schedule** as soon as you save them.
 

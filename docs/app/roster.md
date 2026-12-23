@@ -35,7 +35,7 @@ When you sign in again, Timebreez takes you back to the page you were last on, a
 
 ## Building the week
 
-1. Pick the week with the arrows at the top. **Fill from Last Week** starts you from last week's shifts. If this week already has shifts you choose **Add to existing shifts** or **Replace all existing shifts**. Copying never overwrites unless you choose Replace. See [Fill from Last Week](#fill-from-last-week) for what it copies and what it leaves out.
+1. Pick the week with the arrows at the top. **Fill from Last Full Week** starts you from the last week you were fully open and rostered, or from any week you pick. If this week already has shifts you choose **Add to existing shifts** or **Replace shifts on open days**. Copying never overwrites unless you choose Replace. See [Fill from Last Full Week](#fill-from-last-week) for what it copies and what it leaves out.
 2. In **By Staff**, press **+** in a person's cell for that day, or open **Staff Availability** on the left and drag them onto a day in their own row.
 3. A **Create Shift** card opens. Nothing is saved yet. The room is their home room if they have one; change it if they work elsewhere that day.
 4. The times start at 7:30am to 4:30pm. That is a suggestion only, not the person's own pattern. Set the shift they will actually work, then press **Create Shift**.
@@ -56,7 +56,7 @@ If the closure is one where staff must use leave, it also says **Staff take leav
 
 ### Closed dates
 
-A date your organisation is closed (in **Settings**, **Operating Hours**) takes no ordinary shifts. **Fill from Last Week** skips it and says so, and the **Create Shift** card says **Closed on** the date and why, with a link to **Review closures in Operating Hours**. If one person really has to work that day, a manager or admin ticks **Schedule Mary Murphy for this shift only**. That covers that one shift, for that person, on that date. [On-call shifts](#on-call-shifts) can still go on closed dates.
+A date your organisation is closed (in **Settings**, **Operating Hours**) takes no ordinary shifts. **Fill from Last Full Week** skips it and says so, and the **Create Shift** card says **Closed on** the date and why, with a link to **Review closures in Operating Hours**. If one person really has to work that day, a manager or admin ticks **Schedule Mary Murphy for this shift only**. That covers that one shift, for that person, on that date. [On-call shifts](#on-call-shifts) can still go on closed dates.
 
 ### On-call shifts
 
@@ -114,7 +114,7 @@ flowchart TD
 2. Press **Close week**, then **Close week** again on the card.
 3. It now says, for example, **Closed by Mary Murphy, Fri 11 Dec 15:42**. Payroll sees the same words.
 
-A closed week is locked. Adding, changing, moving or removing a shift is refused with a message, and **Fill from Last Week** and **Autofill** are hidden for that week.
+A closed week is locked. Adding, changing, moving or removing a shift is refused with a message, and **Fill from Last Full Week** and **Autofill** are hidden for that week.
 
 ### Changing a closed week
 
@@ -137,20 +137,28 @@ flowchart LR
     A -->|Monday midnight, if auto-close is on| C
 ```
 
-## Fill from Last Week
+## Fill from Last Full Week
+{: #fill-from-last-week}
 
-It copies last week's shifts onto the same days this week, and then lists everything it did not copy and why.
+It copies an earlier week's shifts onto the same days of the week you are filling, and then lists everything it did not copy and why.
 
-- **Leave last week:** a shift that was cancelled because the person was on leave last week is copied back. They are working this week.
-- **Leave this week:** a person on approved leave this week does not get that shift. The list names them.
+**Which week it copies.** It starts on the last full week, so after a Christmas closure it skips the closed week and any half week. The box names the week and how many shifts it has before you copy anything. A full week is one where no day you normally open was closed, and no day you normally roster was left empty. If none of the last 12 weeks was full, it starts on the most recent week with shifts and says what is missing.
+
+**To copy a different week,** open **Copy from** and choose one of the last 12 weeks. For an older week choose **Pick a date** and enter any day in it. The whole week, Monday to Sunday, is copied.
+
+What it copies and leaves out:
+
+- **Leave in the week you copy:** a shift that was cancelled because the person was on leave then is copied back, if they are not on leave in the week you are filling.
+- **Leave in the week you are filling:** a person on approved leave does not get that shift. The list names them.
 - **Closed days:** days you are closed this week, and public holidays, are left empty. The list says which days. If you open on public holidays, turn on **We open on public holidays** in **Settings, Operating Hours**. To open on one holiday only, add it there as altered hours.
 - **People who have left** are not copied.
 - **Shifts already there** are not added twice, so pressing it again is safe.
 - **Two shifts at the same time** for one person are not both copied. A shift with a room is kept over cover with no room. The list names the person, the day, what was kept and what was left out, so you can check it. A shift already on this week's roster is kept too.
+- **Roles for the day,** such as who is opening, are not copied. Set them again for the new week.
 
-The panel is green when everything was copied and amber when something was left out. The coverage warnings, the Timeline and the cover list update straight away after Fill from Last Week or Autofill; before, they showed the old week until the page was reloaded.
+The panel is green when everything was copied and amber when something was left out. The coverage warnings, the Timeline and the cover list update straight away after Fill from Last Full Week or Autofill; before, they showed the old week until the page was reloaded.
 
-**Example.** Last week Mary Murphy was on leave on Friday, so her Friday shift was cancelled. This week she is working, and Monday is a public holiday. Fill from Last Week copies her Friday shift back and leaves Monday empty for everyone, with a line saying so.
+**Example.** You are building the week of 4 January. You were closed from 24 December to 1 January. The box starts on 14 to 20 December, your last full week. Mary Murphy was on leave that Friday, so her Friday shift was cancelled. She is working on Friday 8 January, so her shift is copied back.
 
 ## A shift on a leave day
 
