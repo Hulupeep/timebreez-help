@@ -34,7 +34,7 @@ Message the bot directly, not in a group. Type **/** in the chat to see the list
 | Send | What happens |
 |---|---|
 | `/shifts` | Your shifts and leave for the next 7 days, one line a day, with the room. `/shifts next week`, `/shifts fri` or `/shifts 1-5 dec` work too. **Earlier** and **Next 7 days** move along a week |
-| `/off` | Asks which day, with **Today**, **Tomorrow** and **Another day…** buttons, then which leave type |
+| `/off` | Asks which day, with **Today**, **Tomorrow** and **Another day…** buttons, then which leave type. If yours isn't shown, press **See more types** when that button is there |
 | `/off today sick`, `/off fri am`, `/off 1-3 dec annual` | Type the day in plain words, and the leave type if you like. `am` or `pm` asks for a morning or afternoon. Dates like `2026-12-01` or `1/12/2026` work too |
 | `/off thu 2 hours`, `/off today 90 mins unpaid` | Part of one day, in hours. See [Booking part of a day in hours](#booking-part-of-a-day-in-hours) |
 | `/sick` | Off sick today, one tap to confirm. `/sick tomorrow` or `/sick am` work too |
