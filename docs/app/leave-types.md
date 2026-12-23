@@ -22,12 +22,43 @@ Different leave types can have different rules. Track them separately for accura
 
 ## How To Use It
 
-1. View existing **leave types** in the list
-2. Click **"+ Add Leave Type"** to create a new one
+1. View your **leave types** in the list. Each one is listed once, under who can pick it
+2. Click **Add leave type** to create a new one
 3. Set the **name and code**
 4. Choose a **color** for the wallchart
 5. Configure if it **deducts from entitlement**
 6. **Save** the leave type
+
+## What each type tells you
+
+Under each name, three lines say:
+
+- **What it does:** paid or unpaid, which allowance it comes off, and whether it needs approval. If your sick pay rule covers the type, it says the rule decides which days are paid.
+- **How much it is used:** the approved bookings, how many are current or still to come, and the last day booked.
+- **Where it came from:** **Imported from Timetastic**, **Standard Timebreez type** or **Added in Timebreez**. If Timetastic called it something else, that name is shown too.
+
+## Archive a type you don't use
+
+1. Press **Archive** on the type.
+2. Read what stays and what changes.
+3. Press **Archive this type**.
+
+Nobody can pick it for new leave after that, admins included. Leave already booked under it goes ahead, and balances and pay stay as they are. The type moves to **Archived** at the bottom of the page, where **Restore** brings it back.
+
+**Example.** The import brought in "Paid Hourly Annual leave", but a few hours off is just Annual Leave. Archive it. Mary Murphy's old bookings keep their name, and new ones go under Annual Leave.
+
+**In the payroll file**, an archived type loses its fixed column. If someone still has hours on it in that period, its column is added after the other leave columns. If your payroll system reads columns by position, check its import setup after you archive.
+
+**It says the type can't be archived yet?** The message says why:
+
+| What it says | What to do |
+|---|---|
+| Requests are waiting for an answer | Approve or decline them |
+| Other leave comes off this allowance | Archive that other type first, or change what it comes out of |
+| Your sick pay rule or another leave rule uses it | Change the rule in Settings |
+| Staff can switch closure days to or from it | Turn that off under Closures & Public Holidays |
+
+**Importing from Timetastic again?** Match an archived type to one you still use.
 
 ## Requires approval
 
@@ -81,7 +112,7 @@ Staff can book part of a day in hours on Telegram, for example `/off thu 2 hours
 
 Use this for unpaid time off for appointments, where nothing should come off anyone's holiday.
 
-1. Open **Leave Types** and press **+ Add Leave Type**.
+1. Open **Leave Types** and press **Add leave type**.
 2. Name it, for example "Unpaid Hourly Leave", and pick a colour.
 3. Set **Comes out of** to **No balance (nothing is taken off)**.
 4. Turn **Paid leave** off.
@@ -96,20 +127,18 @@ Use this for unpaid time off for appointments, where nothing should come off any
 
 ## What staff see when they book
 
-Staff don't need to read every leave type your centre has. In **What staff see when they book**, an admin chooses where each type goes:
+Staff don't need to read every leave type your centre has. **Who can pick it**, beside each type, decides where it goes:
 
 | Choice | What staff see |
 |---|---|
-| **Shown first** | In the list as soon as they open it |
-| **Under See more** | One tap away, behind a button such as **See 8 more types** |
+| **Staff, shown first** | In the list as soon as they open it |
+| **Staff, under See more** | One tap away, behind a button such as **See 8 more types** |
 | **Managers and admins only** | Not offered to staff |
 | **Admins only** | Not offered to staff or managers |
 
-1. Pick a choice beside each type.
-2. Check the line under the list, for example "Once you save, staff will see 5 types first, and 8 more under See more."
-3. Press **Save the staff list**.
+Your choice is saved straight away, and the type moves to that group. The line at the top says what staff see now, for example "Staff see 5 types first, and 8 more under See more." The arrows change the order inside a group.
 
-Every type starts as **Shown first**, so nothing changes until you save. Your bookings, balances and pay stay the same. Managers and admins booking for other people still see their full list.
+A new type starts as **Staff, shown first**. Bookings, balances and pay stay the same. Managers and admins booking for other people still see their full list.
 
 **Example.** Your centre has 16 types, and staff sometimes ask for "Service Closure" by mistake. Set it to **Admins only**. Mary Murphy no longer sees it, and an admin can still book the closure for everyone.
 
