@@ -10,8 +10,14 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 23 December 2026
+
+- **Balance after a decision:** when you approve or cancel leave, the person's balance on their staff card updates straight away. Before, it could show the old figure for up to 5 minutes. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/)
+
 ## 22 December 2026
 
+- **Cover with no room:** a cover shift that has no room yet now shows on the person's row in **By Staff**, marked **No room yet**. It was always paid, but it was hidden. [Roster]({{ site.baseurl }}/docs/app/roster/#cover-with-no-room-yet)
+- **Two shifts at the same time:** adding a shift that overlaps another for the same person now warns you that the hours would be paid twice, and can move the cover shift into the room instead. **Fill from Last Week** no longer copies both, and names what it left out. [Roster]({{ site.baseurl }}/docs/app/roster/#two-shifts-at-the-same-time)
 - **Public holidays on the roster:** a public holiday or closed day now shows at the top of its column in **By Staff** and **By Room**, with its name and whether you are **Closed** or **Open**. [Roster]({{ site.baseurl }}/docs/app/roster/#public-holidays-on-the-roster)
 - **Who's in:** a new page for managers shows each room now, who is in, late or out, and which rooms are short. **Find cover** opens the roster form with the room filled in. It appears once a door reader or clock-ins are set up. [Attendance]({{ site.baseurl }}/docs/app/attendance/#whos-in-todays-rooms-live)
 - **Excel export and leave by the hour:** someone with a few hours of leave now keeps their shift and its hours in the **By Staff** export. Before, they showed as off all day. [Roster]({{ site.baseurl }}/docs/app/roster/#leave-by-the-hour-in-the-excel-export)
