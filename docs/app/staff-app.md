@@ -25,7 +25,7 @@ Your shifts for the week. Use the arrows to go to the previous or next week, or 
 Your leave balance, a form to request time off, and your requests.
 
 1. Press **Book time off**.
-2. Pick the **Start Date** and **End Date**, then the **Leave Type**.
+2. Pick the **Start Date** and **End Date**, then the **Leave Type**. If yours isn't in the list, look for a **See more** button under it, for example **See 8 more types**.
 3. For one day only, pick a **Duration**: **Full day**, **Morning**, **Afternoon** or **Exact hours**. **Morning** and **Afternoon** are charged as half a day, and **My Requests** shows, for example, "Half day (morning)". For **Exact hours**, see [Booking part of a day](#booking-part-of-a-day).
 4. Add a note if you like, and press **Submit Request**. You see "Request submitted for approval".
 

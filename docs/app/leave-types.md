@@ -94,6 +94,28 @@ Use this for unpaid time off for appointments, where nothing should come off any
 
 **Came from Timetastic?** An imported type is not confirmed as paid or unpaid, or as coming off the allowance, until you press the buttons described above. Confirm both before staff use it.
 
+## What staff see when they book
+
+Staff don't need to read every leave type your centre has. In **What staff see when they book**, an admin chooses where each type goes:
+
+| Choice | What staff see |
+|---|---|
+| **Shown first** | In the list as soon as they open it |
+| **Under See more** | One tap away, behind a button such as **See 8 more types** |
+| **Managers and admins only** | Not offered to staff |
+| **Admins only** | Not offered to staff or managers |
+
+1. Pick a choice beside each type.
+2. Check the line under the list, for example "Once you save, staff will see 5 types first, and 8 more under See more."
+3. Press **Save the staff list**.
+
+Every type starts as **Shown first**, so nothing changes until you save. Your bookings, balances and pay stay the same. Managers and admins booking for other people still see their full list.
+
+**Example.** Your centre has 16 types, and staff sometimes ask for "Service Closure" by mistake. Set it to **Admins only**. Mary Murphy no longer sees it, and an admin can still book the closure for everyone.
+
+{: .note }
+The Telegram bot does not have **See more** yet. It lists every type the person is allowed to book, so a type set to **Admins only** is already left out there.
+
 ## Who can book it
 
 **Who can book it** is **Everyone**, **Managers and admins** or **Admins only**. Others can't pick it in the app, in the staff app or on Telegram. An admin can still book it for anyone.
