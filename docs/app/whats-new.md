@@ -12,6 +12,7 @@ Changes to the app that you will notice, newest first.
 
 ## 23 December 2026
 
+- **Fill the roster from the last full week:** **Fill from Last Week** is now **Fill from Last Full Week**. After a closure it skips the closed or half week, and you can choose another week or pick a date. [Roster]({{ site.baseurl }}/docs/app/roster/#fill-from-last-week)
 - **A shorter leave list for staff:** an admin can choose which leave types staff see first, which sit under **See more**, and which only managers or admins can book. [Leave Types]({{ site.baseurl }}/docs/app/leave-types/#what-staff-see-when-they-book)
 - **Book time off on a phone:** the round button on **My Schedule** and **Leave Map** now opens the form on the first tap.
 - **Surname and First name in the pay file:** the file now has the two names in separate columns, at the end. For a longer name, Payroll asks you which part is the surname, once. [Payroll]({{ site.baseurl }}/docs/app/payroll/#surname-and-first-name)
