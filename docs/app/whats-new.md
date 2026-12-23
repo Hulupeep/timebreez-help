@@ -12,6 +12,7 @@ Changes to the app that you will notice, newest first.
 
 ## 23 December 2026
 
+- **Lates, for admins:** a new page ranks who has been late against your own rule, from the check-in at the clock and never the front door. Excuse a late with a reason, note what was agreed and mark the person as reviewed. Nothing on it changes pay. [Attendance]({{ site.baseurl }}/docs/app/attendance/#lates-review-them-with-management)
 - **Paid leave is never saved at 0 by mistake:** when someone on paid leave isn't on the rota and has no working week on file, the request asks for their hours, or for a tick on **Not a working day**. Payroll no longer leaves out a paid day saved at 0. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#hours-needed-paid-leave-when-they-are-not-on-the-rota)
 - **Leave types, clearer and with Archive:** each type is listed once and says what it does, how much it is used and whether it came from Timetastic. **Archive** the ones you don't use. Leave already booked is kept. [Leave Types]({{ site.baseurl }}/docs/app/leave-types/#archive-a-type-you-dont-use)
 - **Fill the roster from the last full week:** **Fill from Last Week** is now **Fill from Last Full Week**. After a closure it skips the closed or half week, and you can choose another week or pick a date. [Roster]({{ site.baseurl }}/docs/app/roster/#fill-from-last-week)
