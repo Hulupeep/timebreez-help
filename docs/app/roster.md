@@ -30,7 +30,7 @@ When you sign in again, Timebreez takes you back to the page you were last on, a
 
 ## Before the first week
 
-1. Add your rooms in **Settings, Rooms**. Every shift belongs to a room, so with no rooms nothing can be saved. The roster shows an **Add your rooms first** banner until you do.
+1. Add your rooms in **Settings, Rooms**. A new shift needs a room, so with no rooms nothing can be saved. The roster shows an **Add your rooms first** banner until you do.
 2. Give each person a **home room** on their staff profile. New shifts for them then pick that room for you.
 
 ## Building the week
@@ -67,6 +67,29 @@ If an admin sets the hours that need on-call cover in **Settings**, **Scheduler*
 ### Night shifts
 
 A shift can run past midnight. Set an end time earlier than the start, for example 20:00 to 08:00, and the card says "Ends the next day. 12h shift." It counts as 12 hours on Payroll, the staff app, the Excel export and hours earned. The next-morning clock-out is matched to it, so it isn't shown as a missing clock-out. A start and end at the same time is refused: "Start and end times are the same. Change one of them."
+
+### Cover with no room yet
+
+A cover shift can be on the roster before anyone has chosen its room. In **By Staff** it shows on the person's row as a card with a dashed outline: **Cover**, its times and **No room yet**. It is paid like any other shift. **By Room** can't show it until it has a room.
+
+- **Give it a room:** click it, choose the room, then press **Save Changes**. You can also change its times and leave the room for later.
+- **Remove it:** hover and press the red **x**, as for any shift.
+
+**Need cover?** is not offered on it until it has a room, because cover is asked for a room.
+
+### Two shifts at the same time
+
+Payroll adds up every shift, so two shifts at the same time pay the shared hours twice. If you add a shift for someone who is already rostered then, the **Create Shift** card names the other shift, with its day and times, and won't save until you choose:
+
+- **Move the cover shift to Baby Room** (your room's name), when the other shift is cover with no room yet. It keeps its own times and no second shift is added.
+- Change the times so they don't overlap.
+- Tick **Add a second shift anyway**.
+
+One shift ending as the next starts is not an overlap. On-call is only compared with on-call, so an on-call shift can sit over an ordinary one.
+
+**Edit Shift** shows the same warning but lets you save. If it is there, change the times or remove one of the two shifts. Overlaps already on your roster are not removed for you.
+
+**Example.** Mary Murphy has a cover shift with no room on Tuesday, 09:00 to 14:00. You add her to Baby Room that day from 09:00 to 14:00. Press **Move the cover shift to Baby Room** and she has one shift, paid once.
 
 **Autofill** shows how many gaps the week has. Pressing it opens a preview of proposed assignments for understaffed rooms; nothing changes until you apply them.
 
@@ -123,6 +146,7 @@ It copies last week's shifts onto the same days this week, and then lists everyt
 - **Closed days:** days you are closed this week, and public holidays, are left empty. The list says which days. If you open on public holidays, turn on **We open on public holidays** in **Settings, Operating Hours**. To open on one holiday only, add it there as altered hours.
 - **People who have left** are not copied.
 - **Shifts already there** are not added twice, so pressing it again is safe.
+- **Two shifts at the same time** for one person are not both copied. A shift with a room is kept over cover with no room. The list names the person, the day, what was kept and what was left out, so you can check it. A shift already on this week's roster is kept too.
 
 The panel is green when everything was copied and amber when something was left out. The coverage warnings, the Timeline and the cover list update straight away after Fill from Last Week or Autofill; before, they showed the old week until the page was reloaded.
 
@@ -265,7 +289,11 @@ The week is probably closed: the chip next to the week says who closed it. Press
 
 ### Why does it ask me for a room?
 
-Every shift belongs to a room, because room ratios depend on it. Give each person a home room on their staff profile and it is chosen for you.
+A new shift needs a room, because room ratios depend on it. The one exception is [cover with no room yet](#cover-with-no-room-yet). Give each person a home room on their staff profile and it is chosen for you.
+
+### Why is someone paid twice for the same hours?
+
+Look at their row in **By Staff** for two shifts at the same time, often a room shift and a dashed **Cover** card. Remove one. See [Two shifts at the same time](#two-shifts-at-the-same-time).
 
 ### Where do the 7:30 to 4:30 times come from?
 

@@ -12,7 +12,7 @@ permalink: /docs/app/leave-requests/
 
 ## What it does
 
-Lists every time-off request for your organisation. You check what each request costs, then approve or deny it. Approving takes the time off the person's balance.
+Lists every time-off request for your organisation. You check what each request costs, then approve or deny it. Approving takes the time off the person's balance, and cancelling gives it back. Their card on [Employees]({{ site.baseurl }}/docs/app/employees/) shows the new balance straight away.
 
 ## Finding requests
 

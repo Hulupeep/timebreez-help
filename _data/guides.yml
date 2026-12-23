@@ -132,13 +132,41 @@
   - Open **Roster** and select the week you want to fill.
   - Select **Fill from Last Week** and review the preview.
   - If the destination week already has shifts, choose **Add to existing shifts** or **Replace all existing shifts**. Check any dates the preview will leave out.
-  - Confirm, then review coverage warnings and adjust the roster.
+  - Confirm, then read what was left out, such as leave, closed dates or two shifts at the same time for one person. Review coverage warnings and adjust the roster.
   appPath: /scheduler
   context:
   - role
   - week_close
   articlePath: /roster/#fill-from-last-week
-  updatedAt: '2026-12-12'
+  updatedAt: '2026-12-23'
+- id: cover-shift-no-room
+  title: Give a cover shift a room, or fix two shifts at the same time
+  phrases:
+  - no room yet
+  - cover with no room
+  - give cover a room
+  - move cover shift to a room
+  - paid twice for the same hours
+  - two shifts at the same time
+  - overlapping shifts
+  - duplicate shift
+  roles:
+  - admin
+  - manager
+  access: Use a Timebreez admin or manager account.
+  steps:
+  - Open **Roster**, select the week, and switch to **By Staff**.
+  - Find the person's row. Cover without a room has a dashed outline and says **No room yet**.
+  - If it is their only shift at that time, click it, choose the room and select **Save Changes**.
+  - If they also have a room shift at the same time, remove the one they are not working with the red x on its corner.
+  note: Payroll counts every shift, so two at the same time pay the shared hours twice. A closed week has to be reopened with a reason first.
+  appPath: /scheduler
+  context:
+  - role
+  - rooms
+  - week_close
+  articlePath: /roster/#cover-with-no-room-yet
+  updatedAt: '2026-12-23'
 - id: close-reopen-roster-week
   title: Close or reopen a roster week
   phrases:
