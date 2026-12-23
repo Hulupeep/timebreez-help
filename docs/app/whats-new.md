@@ -12,6 +12,7 @@ Changes to the app that you will notice, newest first.
 
 ## 23 December 2026
 
+- **Paid leave is never saved at 0 by mistake:** when someone on paid leave isn't on the rota and has no working week on file, the request asks for their hours, or for a tick on **Not a working day**. Payroll no longer leaves out a paid day saved at 0. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#hours-needed-paid-leave-when-they-are-not-on-the-rota)
 - **Leave types, clearer and with Archive:** each type is listed once and says what it does, how much it is used and whether it came from Timetastic. **Archive** the ones you don't use. Leave already booked is kept. [Leave Types]({{ site.baseurl }}/docs/app/leave-types/#archive-a-type-you-dont-use)
 - **Fill the roster from the last full week:** **Fill from Last Week** is now **Fill from Last Full Week**. After a closure it skips the closed or half week, and you can choose another week or pick a date. [Roster]({{ site.baseurl }}/docs/app/roster/#fill-from-last-week)
 - **A shorter leave list for staff:** an admin can choose which leave types staff see first, which sit under **See more**, and which only managers or admins can book. [Leave Types]({{ site.baseurl }}/docs/app/leave-types/#what-staff-see-when-they-book)
