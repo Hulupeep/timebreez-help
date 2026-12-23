@@ -67,7 +67,8 @@ When someone has no employment terms (or no confirmed working week) for the date
 | Day | Counts as |
 |---|---|
 | They are on the rota that day | Their shift, less any unpaid break your break rule gives |
-| There is a rota that day but they are not on it | 0 |
+| There is a rota that day but they are not on it, unpaid leave | 0 |
+| There is a rota that day but they are not on it, **paid** leave | Not guessed. You are asked for the hours, see below |
 | No rota has been made that far ahead | Your organisation's full-time day (set in [Settings]({{ site.baseurl }}/docs/app/settings/)) |
 | Saturday, Sunday or a public holiday | 0 |
 
@@ -76,6 +77,19 @@ When someone has no employment terms (or no confirmed working week) for the date
 1. **Best: set their employment terms.** Press **Set Mary Murphy's employment terms** in the box. It opens their Staff card. After that every leave for them is worked out exactly and the box goes away.
 2. **For this request, Approve is fine.** The estimate is saved with your name and how it was worked out, so anyone can see later where the figure came from.
 3. **Only if you know their real hours differ on these days,** press the small **Change the hours** link under the card. Type the hours for each day (`7.5`, `7,5`, `7.333` or `7:30`; a blank day counts as 0). If a day can't be read, the box names that day and what you typed, keep or edit the reason, and press **Save hours**. Then approve.
+
+### Hours needed: paid leave when they are not on the rota
+
+Someone who is off sick has often been taken off the rota already, so an empty rota doesn't mean they don't work that day. For paid leave Timebreez asks you instead of saving 0, because a paid day at 0 is a day nobody gets paid for. The box is labelled **Hours needed** and **Approve** waits.
+
+For each day, do one of these, then press **Save hours**:
+
+- **They would have worked:** type the hours.
+- **They never work that day:** leave it blank and tick **Not a working day**.
+
+**Example.** Mary Murphy is out sick Monday to Wednesday and was taken off the rota. She works Monday and Tuesday but never Wednesday. You type 8 for Monday, 8 for Tuesday, and tick **Not a working day** for Wednesday. Payroll pays 16 hours of sick leave.
+
+If an older booking was saved at 0, **Payroll** works the day out from the person's working week. If they have none for that date, the pay file stops and names the person and the day. Set a working week that covers the date and the file opens again.
 
 Press **Why an estimate, and what should I do?** in the box for the same advice on the card itself.
 
@@ -104,6 +118,7 @@ Timed leave shows on the roster for just those hours, so the person is still cou
 | The figure changed since this card loaded | Something the cost depends on changed (dates, terms, rota, a rule) | Check the new figure on the card and press Approve again |
 | Your account is not linked to an employee record | Your login has no staff record, so the approval cannot be put in your name | Ask an admin to link your login to your staff record |
 | Estimated: no employment terms | The person has no employment terms for these dates, so the figure is an estimate | See [Leave for someone with no employment terms](#leave-for-someone-with-no-employment-terms) |
+| Hours needed: no employment terms | It is paid leave and the person is not on the rota, so Timebreez can't tell what to pay | See [Hours needed](#hours-needed-paid-leave-when-they-are-not-on-the-rota) |
 | Days not calculated | Timebreez could not work out or estimate what this request costs. The **Why** line says what is missing | Do what the **Fix** line says |
 | No figure yet for someone whose allowance is in hours | The person has no employment terms, so the cost can't be worked out when booking | Submit it anyway, then open it here and type what each day costs: the hours box opens on its own when there is no estimate, otherwise press **Change the hours**. The form calls this **Enter hours**. Approval waits for those hours. Staff are told their manager types the hours |
 | Not enough leave: this needs 3 days (24h) and the balance is 2 days (16h), so it is 1 day (8h) short | The booking needs more than the person has left. Amounts are in the person's own unit: days with the hours when they have a confirmed working day, hours otherwise. A booking in next year names that leave year | Shorten the booking, book a type that does not come out of the allowance, or authorise an overdraft with a reason |
