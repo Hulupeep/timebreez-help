@@ -113,8 +113,7 @@ Every type starts as **Shown first**, so nothing changes until you save. Your bo
 
 **Example.** Your centre has 16 types, and staff sometimes ask for "Service Closure" by mistake. Set it to **Admins only**. Mary Murphy no longer sees it, and an admin can still book the closure for everyone.
 
-{: .note }
-The Telegram bot does not have **See more** yet. It lists every type the person is allowed to book, so a type set to **Admins only** is already left out there.
+On Telegram, `/off` shows the same short list, with a **See more types** button under it.
 
 ## Who can book it
 
