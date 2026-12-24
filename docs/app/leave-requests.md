@@ -51,6 +51,16 @@ Managers and admins still see it first. It shows at the top of the page under **
 
 To undo one, use **Cancel leave** on the approved card. The manager's Telegram message says **Leave booked** instead of Leave request, with no Approve or Decline, and names any shift that is now empty.
 
+## Sick reports
+
+This panel shows only if your organisation has turned on the rule for [how people report sick]({{ site.baseurl }}/docs/app/settings/#how-people-report-sick). It is for people who approve leave.
+
+- **I spoke to them** records that you talked, with your name and the time.
+- **See what was said** opens their words or voice note. It is private to people who approve leave, and is deleted after the days set in the rule.
+- **Record cert**: copy the first and last day written on the doctor's cert, not the day you got it, then press **Save cert**. If it doesn't cover all the days, the page says so.
+
+Where the rule says so, a sick day with no cert is unpaid. A cert that comes late still counts: payroll checks the sick pay again, even for a closed week. When a manager books sick leave for someone, that counts as having spoken to them.
+
 ## After you approve: fill the empty shift
 
 Approving leave in a week that is already rostered takes the person's shifts on those days off the rota. Under the approved message the page now says so, for example "Mary Murphy was rostered that day, so that shift is now off the rota. Fill it:", and lists each shift, such as "Baby Room, Thu 10 Dec 08:00-16:00 is now empty."
@@ -131,6 +141,10 @@ Timed leave shows on the roster for just those hours, so the person is still cou
 A refusal stays on screen until you close it, so you can read it.
 
 When you book leave, the form names the leave year its balance is for, for example **Annual Leave 2027**. Leave in next year is checked against next year's balance, not this year's. A booking that runs across two leave years shows one year's part, labelled for example **This request, 2026 part:**.
+
+## Closure days someone wants unpaid
+
+If an admin has turned on [closure days that can be made unpaid]({{ site.baseurl }}/docs/app/settings/#closures-and-public-holidays), staff switch their own until the day before. The people who approve leave get one message each time. After that, or once pay for the week is closed, someone who approves leave does it from the person's page on **Employees**. If pay is already closed or the file was already made, the page warns you to correct your payroll system too.
 
 ## Downloads
 

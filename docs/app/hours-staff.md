@@ -22,9 +22,19 @@ The top of the page shows the rule in force, for example "8% of hours worked, ca
 
 ## Adding someone (admin)
 
-Under **Add someone who earns leave from hours**, choose the **Person**, the **Leave type credited**, **From** (moves to its Monday), optionally **To**, the **Weekly hours for the cap**, and **Why**. Press **Save**.
+Under **Add someone who earns leave from hours**, choose the **Person**, the **Leave type credited**, **From** (moves to its Monday), optionally **To**, the **Weekly hours for the cap**, and **Why**. Press **Start earning from hours**.
 
 Without weekly hours, the cap in the rule is not checked for that person, and the working says so. To change someone, add them again with the new dates. Every change is kept with who made it and why.
+
+### If only earned leave can be booked
+
+An admin can tick **Only leave they have earned can be booked** in the hours rule in [Settings]({{ site.baseurl }}/docs/app/settings/#leave-calculation-rules). It is off until then. With it on, hourly staff start each leave year at 0 and build up leave as they work. A full year's allowance can't be given to them up front.
+
+When you add someone, the form then asks for **Leave already earned this leave year (hours)**. Get the figure from payroll, and type 0 if there is none. It replaces the leave given up front. Before you save, the form shows **Given up front**, **Leave taken and other changes**, **Balance now** and **Balance after**.
+
+**Example.** Tom Byrne was given 80 hours in January and has taken 30, so his balance is 50 hours. Payroll says he has earned 40. After you save, his balance is 10 hours.
+
+If they have taken more than they earned, the balance goes below zero, and the leave they earn from then on pays that back first.
 
 ## Recording a week
 

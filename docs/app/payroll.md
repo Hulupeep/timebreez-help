@@ -66,7 +66,7 @@ The certified file is named after the Monday of the pay week, for example `payro
 
 ## Leave lines
 
-Every day of approved leave in the period gets a leave line, even when the person had no shift that day. Leave imported from Timetastic counts too. On a day with a shift, the leave hours come off the shift and the rest is paid as worked. A whole-day booking takes the whole shift; a half day takes only its hours.
+Every day of approved leave in the period gets a leave line, even when the person had no shift that day. Leave imported from Timetastic counts too. On a day with a shift, the leave hours come off the shift and the rest is paid as worked. Leave with set times comes off by the clock: only the part of the shift outside the leave is worked time, and an unpaid break that falls inside the leave isn't taken off a second time. A whole-day booking takes the whole shift; a half day takes only its hours.
 
 Press **Why** under a person's leave to see each day: the date, the leave type, the hours, and where the hours came from:
 
@@ -123,6 +123,21 @@ Each line has **Fix hours** (on a phone, under the name). It opens the Roster fo
 4. Press **Back to Payroll**. The line shows the new hours, and step 1 lists who reopened the week and why.
 
 If a shift was changed while the week was closed, step 1 goes red and lists the change. Once the manager closes the week again, step 1 goes green: the change was accepted. It stays listed under the week as a change accepted when the week was closed again.
+
+## Pay corrections
+
+For a day in an earlier week that was already paid wrongly. The correction changes the hours in this week's file. The roster and leave stay as they happened. For a day in this week, use **Fix hours** instead.
+
+1. Under **Pay corrections**, press **Add pay correction**.
+2. Choose the person and the **Day that was paid wrongly**.
+3. Choose **Paid, but didn't work: take hours off** or **Worked, but not paid: add hours**.
+4. Type the hours as they were paid, after breaks, for example 8.25. Then say why.
+5. Check the line that shows their hours before and after, and press **Save correction**.
+6. If you had already downloaded the pay file, download it again and import the new one.
+
+The person's line shows the correction and the hours in the file. **Withdraw** cancels a correction, and both names and times stay on record. You can't correct the same day twice in the same direction, correct a salaried person, or change anything once the week is marked done. If you already fixed it by hand in your payroll system, don't add it here too.
+
+**Example.** Tom Byrne was paid 8.25 hours for a Friday he didn't work. This week he worked 24.75 hours. You take 8.25 off, so the file has 16.50.
 
 ## Help panel on the side
 

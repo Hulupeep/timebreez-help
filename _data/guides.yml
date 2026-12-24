@@ -865,3 +865,143 @@
   - role
   articlePath: /staff-app/#my-swipes
   updatedAt: '2026-12-23'
+- id: set-cover-days
+  title: 'Set the days a cover person can work'
+  phrases:
+  - 'cover person only works mondays'
+  - 'student cover days'
+  - 'cover availability'
+  - 'days they can work'
+  - 'who can cover on this day'
+  roles:
+  - admin
+  - manager
+  access: 'Use a Timebreez admin or manager account.'
+  steps:
+  - 'Open **Roster** and switch to **By Room**. In the **Cover** row, select **Days they can work**.'
+  - 'Find the person and select the button to set their days.'
+  - 'Pick the days and the **First day**. Leave **Last day (optional)** empty for their usual days.'
+  - 'Select **Save days**. For college holidays, select **Add different days** and give it a last day.'
+  note: 'It is a guide, not a block. You can still put someone on another day with one tick. Leave and pay are not affected.'
+  appPath: /scheduler
+  context:
+  - role
+  articlePath: /roster/#days-cover-people-can-work
+  updatedAt: '2026-12-24'
+- id: choose-who-opens
+  title: 'Choose who opens each day'
+  phrases:
+  - 'who is opening'
+  - 'who has the keys'
+  - 'set the opener'
+  - 'opening rota'
+  - 'remind someone to take the keys'
+  roles:
+  - admin
+  - manager
+  access: 'Use a Timebreez admin or manager account.'
+  steps:
+  - 'Open **Settings**, **Scheduler** and find **Roles and duties**.'
+  - 'Select **Add opener**, check the duties and the message time, then select **Save role**.'
+  - 'Open **Roster**. Above the week, choose a person under each day.'
+  note: 'The person gets a Telegram message on the last open day before. If they are not on Telegram, the roster says to tell them yourself.'
+  appPath: /settings?tab=scheduler
+  context:
+  - role
+  - messaging
+  articlePath: /roster/#who-opens-each-day
+  updatedAt: '2026-12-24'
+- id: pay-correction-earlier-week
+  title: 'Correct a day that was already paid wrongly'
+  phrases:
+  - 'paid for a day they did not work'
+  - 'overpaid last week'
+  - 'underpaid last week'
+  - 'take back hours'
+  - 'pay correction'
+  - 'fix a paid week'
+  roles:
+  - admin
+  - payroll
+  access: 'Use an account with payroll access.'
+  steps:
+  - 'Open **Payroll** and select this week. Under **Pay corrections**, select **Add pay correction**.'
+  - 'Choose the person and the **Day that was paid wrongly**.'
+  - 'Choose whether to take hours off or add them, type the hours, and say why.'
+  - 'Check the new figure and select **Save correction**. If you already downloaded the pay file, download it again.'
+  note: 'The roster and leave stay as they happened. If you already fixed it by hand in your payroll system, do not add it here too.'
+  appPath: /payroll
+  context:
+  - role
+  - payroll_system
+  articlePath: /payroll/#pay-corrections
+  updatedAt: '2026-12-24'
+- id: make-closure-day-unpaid
+  title: 'Make a closure day unpaid and keep the leave'
+  phrases:
+  - 'closure day unpaid'
+  - 'christmas closure unpaid'
+  - 'keep my leave at christmas'
+  - 'do not use my leave for closed days'
+  - 'swap closure day'
+  roles:
+  - admin
+  - manager
+  - staff
+  access: 'Any staff login, if an admin has turned this on.'
+  steps:
+  - 'In the staff app, open **Leave** and find **Closure days**.'
+  - 'Select **Make unpaid** on the day and read what it changes.'
+  - 'Select **Make this day unpaid**.'
+  note: 'You are off either way. You can change it back until the day before, if you have enough leave.'
+  appPath: /staff/leave
+  context:
+  - role
+  - leave_types
+  articlePath: /staff-app/#make-a-closure-day-unpaid
+  updatedAt: '2026-12-24'
+- id: holiday-day-off
+  title: 'Give a day off for a public holiday that falls on a closed day'
+  phrases:
+  - 'public holiday on a saturday'
+  - 'bank holiday at the weekend'
+  - 'day in lieu for public holiday'
+  - 'st stephens day on a saturday'
+  roles:
+  - admin
+  - manager
+  access: 'Use a Timebreez admin or manager account.'
+  steps:
+  - 'Open **Settings**, then **Closures & Public Holidays**.'
+  - 'Beside the holiday, select **Set a day off** and pick the day.'
+  - 'Select **Save day off**, and read whether anyone has leave or shifts on it.'
+  note: 'Leave over that day then costs nothing for it. Leave already booked keeps its charge. Pay for the holiday stays on its own date.'
+  appPath: /settings?tab=closures
+  context:
+  - role
+  articlePath: /settings/#closures-and-public-holidays
+  updatedAt: '2026-12-24'
+- id: record-stepping-out
+  title: 'Record someone stepping out or finishing early'
+  phrases:
+  - 'left for an appointment'
+  - 'someone went home early'
+  - 'record departure'
+  - 'stepped out'
+  - 'back from appointment'
+  roles:
+  - admin
+  - manager
+  access: 'Use a Timebreez admin or manager account. The person must be checked in today.'
+  steps:
+  - 'Open **Attendance**, then **Ins and outs**.'
+  - 'On the persons line, select **Record departure**.'
+  - 'Choose **Coming back this shift** or **Finishing early**, then put in the time and the reason, and save.'
+  - 'When they are back, select **Record return** and put in the actual time.'
+  note: 'Room cover leaves them out until they are back.'
+  appPath: /attendance
+  context:
+  - role
+  - rooms
+  articlePath: /attendance/#someone-steps-out-or-finishes-early
+  updatedAt: '2026-12-24'

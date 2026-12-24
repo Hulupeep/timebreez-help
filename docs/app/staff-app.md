@@ -26,6 +26,10 @@ If your workplace has swipe readers, **Home** has a **My swipes** card. It alrea
 
 Only you and your admins can see your swipes. Your colleagues and managers who aren't admins can't.
 
+## If you are opening, or hold another role
+
+If your manager has chosen you for a role on a day, such as opening, **Home** tells you on the day you need to get ready, for example to take the keys home. On **Schedule**, press **What to do** under the shift to see the duties.
+
 ## Schedule
 
 Your shifts for the week. Use the arrows to go to the previous or next week, or press **This Week**. **Add** on a shift downloads it as a calendar file you can open in your phone's calendar.
@@ -71,6 +75,24 @@ Leave types that don't come out of an allowance (for example Sick Leave or Unpai
 Once next year is open, a line under the card shows next year's balance, for example "2027: 20 days left (carry-over added at year end)". Leave you book in next year comes off that, not this year's balance. You can cancel a pending request with **Cancel Request**: it says **Request cancelled**, and you can book the same dates again straight away. Its hours come off "awaiting approval" on the card straight away. Cancelling leave that is already approved puts the time back on your balance: "Approved leave cancelled — balance credited back". If a cancel is refused, for example on a closure day only a manager can cancel, the page shows the reason.
 
 Prefer your phone's chat app? [Link Telegram]({{ site.baseurl }}/docs/app/my-settings/) and send `/off` with a date.
+
+### Make a closure day unpaid
+
+If your workplace allows it, **Leave** has a **Closure days** card. It lists the days your centre is closed that are booked from your leave. You are off either way. A paid day uses your leave. An unpaid day doesn't, so you can use that leave another time.
+
+1. Press **Make unpaid** on the day.
+2. Read what changes: you won't be paid for that day, and what your leave goes from and to.
+3. Press **Make this day unpaid**. Nothing is saved until you do.
+
+You can change it back with **Make paid** until the day before, if you have enough leave left. After that, ask a manager. While this is on, you can't cancel a closure day yourself.
+
+**Example.** Aoife has 2 days left and Tuesday 29 December is a closure day. She makes it unpaid. Now she has 3 days to use in January, and that Tuesday isn't in her pay.
+
+### Reporting sick, if your workplace has a rule
+
+Some workplaces ask you to do more than one tap when you are sick. If yours does, the form and the Telegram bot tell you who to ring. Then you send a voice note or write a few words: when it started, when you think you'll be back, and if you could do part of the day. You don't have to name the illness. After that you can book the day.
+
+Your workplace may also keep the day unpaid until your manager has a doctor's cert that covers it. If so, you are told before you book. Give the cert to your manager; the bot can't take photos. Only managers who approve leave can read or hear what you said, and it is deleted later.
 
 ## Team
 

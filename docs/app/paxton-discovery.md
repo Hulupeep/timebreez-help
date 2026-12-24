@@ -18,7 +18,16 @@ It connects your Paxton Net2 door system to Timebreez: which reader is which doo
 
 ## Show who's actually in
 
-At the top, **Show who's actually in** adds today's check-in marks to the rota and a **Today at the door** tab on [Attendance]({{ site.baseurl }}/docs/app/attendance/). It only shows information. The rota, no-show marking and pay don't change.
+At the top, **Show who's actually in** adds today's check-in marks to the rota and an **Ins and outs** tab on [Attendance]({{ site.baseurl }}/docs/app/attendance/). It only shows information. The rota, no-show marking and pay don't change.
+
+## Tell admins when Paxton is not connected {#paxton-alert}
+
+If the Paxton computer stops, new swipes don't reach Timebreez. With **Tell admins when Paxton is not connected** ticked, every admin gets a notification in Timebreez, and a Telegram message if they have linked it. It is on unless you untick it.
+
+- **Tell them after** sets how long to wait. It starts at 30 minutes.
+- There is one message a day while it is down, and one when it is back. They only go out in working hours, never on a closed day.
+- A day with no swipes is not a fault, and sends nothing.
+- While it is down, admins see a banner on every page saying since when and what to check. **See the connection** opens **Connector Status**.
 
 ## Reader Mappings
 
