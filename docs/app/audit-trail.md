@@ -14,7 +14,7 @@ permalink: /docs/app/audit-trail/
 
 It puts what happened on the floor on one timeline, newest first: door swipes, changes in who is present, and escalations. Use it to answer "what happened, and when?" after the event, for example for an inspector or a complaint.
 
-It only shows records. Nothing here can be changed.
+It only shows records. Nothing here can be changed. Only admins see door swipes and past arrival times here. A manager who isn't an admin sees the other records.
 
 ## Filters
 

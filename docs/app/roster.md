@@ -48,7 +48,7 @@ There is no Publish button. A shift shows in the person's [My Schedule]({{ site.
 
 In **By Staff** and **By Room**, a public holiday or closed day is marked at the top of its column, and the column is tinted. The mark gives three things:
 
-- what it is: **Bank holiday** (a national public holiday), **Holiday** (one your organisation added) or **Closure**
+- what it is: **Public holiday** (a national one, or the day off you gave for one), **Holiday** (one your organisation added) or **Closure**
 - its name, for example Christmas Day
 - **Closed** or **Open**, from your **Operating Hours** in **Settings**
 
@@ -76,6 +76,29 @@ A cover shift can be on the roster before anyone has chosen its room. In **By St
 - **Remove it:** hover and press the red **x**, as for any shift.
 
 **Need cover?** is not offered on it until it has a room, because cover is asked for a room.
+
+### Someone on cover: into a room and back
+
+**By Room** has a **Cover** row for the week, with the people who are in but have no room yet. Press **+ Add cover** on a day to add someone. In the shift form, the room to choose is **Cover (no room yet)**. If the person already has a room shift at that time, the form offers to put that shift on cover instead of adding a second one.
+
+1. Drag the person from the **Cover** row, or from the **Cover Pool**, into the room that is short.
+2. They show in that room marked **Cover**.
+3. When they are done there, press the arrow on their name, or **Back to cover** in the **Cover Pool**. You can also drag them back. Their shift is kept.
+
+The **Cover Pool** shows how many people are free and how many are in a room. Staff who are on cover see **On cover** in their own roster.
+
+### Days cover people can work
+
+For cover people who can't work every day, such as students. Press **Days they can work** in the **Cover** row or the **Cover Pool**.
+
+1. Find the person and press **Set Mary Murphy's days** (it shows their own name). Only people ticked as **Cover Staff** on their staff record are listed.
+2. Pick the days and the **First day**. With no **Last day**, these are their usual days.
+3. Press **Save days**.
+4. For a spell such as college holidays, press **Add different days** and give it a last day. Their usual days come back after it.
+
+When you add cover, the form then lists who **Can work** that day. People already rostered or on leave are left out. If you choose someone on another day, tick **They can work this day** to save. The **Cover** row also names anyone who is in on a day that isn't theirs, and Find cover on Telegram doesn't ask them. Someone with no days set gets no warnings. Leave and pay are not affected.
+
+**Example.** Tom Byrne can work Mondays from September, and any weekday from 21 December to 8 January. You set both once. On Tuesday 5 January he is offered. On Tuesday 12 January he is not.
 
 ### Two shifts at the same time
 
@@ -137,6 +160,18 @@ flowchart LR
     A -->|Monday midnight, if auto-close is on| C
 ```
 
+### Tell staff their hours when the week closes
+
+If an admin has turned it on in [Settings]({{ site.baseurl }}/docs/app/settings/#staff-check-their-hours-before-payroll), closing the week sends each person their own hours on Telegram, day by day, with who to contact and by when. It never shows pay. No reply means the hours are right.
+
+- Before you confirm **Close week**, the card says how many people will be told, and names anyone who isn't on Telegram.
+- Afterwards, a card on the roster and on **Payroll** says how many were told. It lists the people to tell yourself, with their hours.
+- If you reopen, fix and close again, only people whose hours changed get a new message.
+- A week that closes itself sends nothing, because nobody has checked it. Check the roster, then press the **Send** button on the card.
+- If something stops the pay file, nothing is sent and the card says why.
+
+Only someone who can see pay can send the hours. Salaried staff are not sent a message.
+
 ## Fill from Last Full Week
 {: #fill-from-last-week}
 
@@ -166,6 +201,12 @@ If you create, edit or add a cover shift for someone with approved leave that da
 
 If Timebreez cannot check the person's leave for that day, Add Shift, Edit Shift and Add Cover say "Couldn't check this person's leave for this day. Check the leave calendar before saving." It does not mean they have no leave.
 
+### Time off in the middle of a shift
+
+When someone takes a few hours off with set times, the roster shows their day in order: work, leave, work. For example 08:00 to 10:30, Annual Leave 10:30 to 11:45, then 11:45 to 17:00.
+
+It is still one shift. Press either work card to change the whole shift. If the leave covers all of it, the card says **Off for all of this shift**. Leave with no set times sits above the shift and doesn't split it. The person's own schedule and the Timeline view still show the whole shift.
+
 ## Share the week
 
 **Share** opens a picture of the week. Choose **Full roster (all rooms)** or **Room-by-room**.
@@ -177,7 +218,7 @@ If Timebreez cannot check the person's leave for that day, Add Shift, Edit Shift
 
 ## Leave by the hour in the Excel export
 
-In the **By Staff** Excel export, someone with a few hours of leave keeps their shift in the cell, with the leave beside it, for example "08:00-16:00 (Baby Room); Annual Leave 14:00–16:00 (2h)". The full shift counts in **Total Hours**, so the leave hours are not taken off there. A full day of leave shows only the leave type and adds no hours.
+In the **By Staff** Excel export, a day with a few hours of leave reads in time order, the same as on the roster: work, leave, then work. **Total Hours** leaves the hours off out. A full day of leave shows only the leave type and adds no hours.
 
 ## Rooms in By Room
 
@@ -192,7 +233,7 @@ Each day cell reads, for example, **4 on / 3 needed**. Hover it for the reason, 
 | Under | Fewer staff than the ratio needs. Add staff to this room |
 | Not set (grey) | The room has no number of children, so cover can't be checked. Click the room name to set it |
 
-A room that is **Not set** is not counted as compliant, and the banner says how many rooms can't be checked.
+A room that is **Not set** is not counted as compliant, and the card above the grid names the rooms that can't be checked.
 
 To take someone off a day, press the **×** on their chip, or drag the chip onto the **Drop here to take Mary Murphy off** strip that shows while you drag. A person can't be moved onto a day they already work.
 
@@ -230,7 +271,7 @@ Hover any locked cell to see the reason.
 
 ## Who's actually in today
 
-If an admin has switched on **Show who's actually in** (on the Paxton door setup page), shifts on the roster carry a small mark from the door and clock swipes. Today and the earlier days of the week you are looking at have marks; future days have none. A split shift gets a mark for each part, so a late return after lunch shows as **Late back 10 min**.
+If an admin has switched on **Show who's actually in** (on the Paxton door setup page), shifts on the roster carry a small mark from the door and clock swipes. Today and the earlier days of the week you are looking at have marks; future days have none. A split shift gets a mark for each part, so a late return after lunch shows as **Late back 10 min**. Only admins see marks for earlier days. A manager who isn't an admin sees today's, and those of a night shift still running.
 
 | Mark | Means |
 |---|---|
@@ -248,7 +289,18 @@ Approving or cancelling leave now shows on the roster straight away, without rel
 
 ## Availability
 
-The **Staff Availability** panel lists who is free. Search by name, or press **Show Available Only**. Click a name to see that person's week. A cancelled shift does not count towards anyone's hours, so someone whose leave was approved (which cancels their shifts) no longer looks full.
+The **Staff Availability** panel shows who has their full hours this week and who still needs shifts. Search by name, or press **Show people short of hours**. Click a name to see that person's week.
+
+| Card | Means |
+|---|---|
+| Green, **Full hours** or **No shifts needed** | Their week is full. Nothing to add |
+| Orange, for example **8 h short** | They need more shifts |
+| Red, for example **2 h over** | They have more than their contract hours |
+| No colour, **Working week not confirmed** | Timebreez doesn't know their working week, so it doesn't guess. Press **Set working week** |
+
+Approved leave, public holidays and closed days fill the day up to the person's contract hours, and the card names those days. Leave still waiting for a decision doesn't count. Unpaid breaks are taken off, and the card says how much. A cancelled shift doesn't count.
+
+An admin can choose other colours in [Settings]({{ site.baseurl }}/docs/app/settings/#staff-hours-colours).
 
 Each card shows **FT** or **PT**, worked out from the person's contracted hours against your full-time day in [Settings]({{ site.baseurl }}/docs/app/settings/#leave-calculation-rules) times 5. If Timebreez doesn't know, it shows **?**, never a guess. A QQI badge shows only when a qualification is recorded.
 
@@ -269,9 +321,38 @@ Press **Full screen** at the top of the roster:
 
 Each choice is remembered in this browser. The roster also remembers whether you last used By Staff, By Room or Timeline.
 
+## Who opens each day
+
+If your organisation has set up a role that one person holds each day, such as an opener, a strip above the roster has one choice for each open day. Nothing shows until a role is set up in [Settings]({{ site.baseurl }}/docs/app/settings/#roles-and-duties).
+
+- Pick the person under each day. People whose shift covers the time you need them are listed first.
+- The strip says when nobody is chosen, when the person's shift starts too late, when they aren't working on the day to prepare, and when they are **Not on Telegram, so tell them yourself**.
+- The person gets a Telegram message on the last open day before, for example on Friday for a Monday, if the role is set to send one.
+
+**Example.** You choose Aoife to open on Monday 11 January. On Friday at 13:00 she gets a message to take the keys home.
+
 ## Coverage warnings
 
-If a room falls below the staff it needs, a warning shows on the roster. The warnings and the count start from today; days already gone are left out. Fix it before the day, or the same warning appears when someone's leave is approved.
+One card above the grid sums up the week. It names each short room once, with its days, for example "Tue and Wed: 1 more needed". Press a room to go to it. Days already gone are left out.
+
+Under the short rooms it also says:
+
+- which rooms have nobody rostered all week, with a link to turn them off if they aren't in use
+- which rooms have no staff number, so they can't be checked
+- which rooms have fewer staff at some times of day. This is folded, and it is fine if fewer children are in then
+
+### Let Timebreez suggest the changes
+
+When Timebreez can help, the card says how many changes it found. There are two kinds: put back someone who usually works that day and is missing, and move a cover person with no room into a short room.
+
+1. Press **Review 3 changes** (the number is how many it found). Each change is ticked, with the reason for it.
+2. Untick any you don't want.
+3. Press **Make 3 changes**. Nothing moves until you do.
+4. To put them all back, press **Undo** before you leave the page. A shift someone has edited since stays as it is.
+
+It never suggests someone who is on leave, has asked for that day off, or was taken off that day by a manager. It doesn't check qualifications, so make sure each person suits the room.
+
+### Coverage rules
 
 Coverage rules are set on **Compliance**, under **Coverage Rules**. A rule can run overnight, for example Reception, at least 1, 23:00 to 07:00 ("Ends 07:00 the next day."). It counts the people rostered on that room at that moment, in your organisation's time zone. A rule can also count only people with a job title or a verified credential, for example "Registered pharmacist". The roster, Compliance and leave approval all use the same count. Below the minimum is a breach; exactly the minimum is a warning.
 

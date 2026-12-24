@@ -10,8 +10,30 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 24 December 2026
+
+- **Also off, counted once:** on a leave request, someone with two types of leave in those dates now counts as one person off, not two. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#approving-a-request)
+
 ## 23 December 2026
 
+- **Ins and outs:** **Today at the door** has a new name and shows each person once, from when they came into the building to every check-in and check-out. Admins can look back at earlier days. [Attendance]({{ site.baseurl }}/docs/app/attendance/#today-at-the-door)
+- **Past swipes are for admins only:** managers still see who is in today, and staff see their own. [Attendance]({{ site.baseurl }}/docs/app/attendance/)
+- **Someone steps out or finishes early:** record when they left and when they came back, and room cover follows. [Attendance]({{ site.baseurl }}/docs/app/attendance/#someone-steps-out-or-finishes-early)
+- **Paxton not connected:** admins are told when the door system stops, and when it is back. [Paxton Setup]({{ site.baseurl }}/docs/app/paxton-discovery/#paxton-alert)
+- **One summary above the roster:** each short room is named once, with its days. Timebreez can suggest changes, which you review, confirm and can undo. [Roster]({{ site.baseurl }}/docs/app/roster/#coverage-warnings)
+- **Staff Availability colours:** green is full, orange is short, red is over. Leave, public holidays and closed days now count, and unpaid breaks come off. [Roster]({{ site.baseurl }}/docs/app/roster/#availability)
+- **Cover, into a room and back:** a cover person taken out of a room goes back on cover. Before, their shift was deleted. [Roster]({{ site.baseurl }}/docs/app/roster/#someone-on-cover-into-a-room-and-back)
+- **Days cover people can work:** set them once, with dates, and the roster offers the right people. [Roster]({{ site.baseurl }}/docs/app/roster/#days-cover-people-can-work)
+- **Time off in the middle of a shift:** the roster shows work, leave, work, and payroll takes the leave off by the clock. [Roster]({{ site.baseurl }}/docs/app/roster/#time-off-in-the-middle-of-a-shift) · [Payroll]({{ site.baseurl }}/docs/app/payroll/#leave-lines)
+- **Who opens each day:** write down what each role does, choose the opener above the roster, and they get a Telegram message to take the keys. Off until you add a role. [Roster]({{ site.baseurl }}/docs/app/roster/#who-opens-each-day) · [Settings]({{ site.baseurl }}/docs/app/settings/#roles-and-duties)
+- **Tell staff their hours:** closing the week can send each person their own hours on Telegram, so mistakes are found before payday. Off until an admin turns it on. [Roster]({{ site.baseurl }}/docs/app/roster/#tell-staff-their-hours-when-the-week-closes)
+- **Pay corrections:** put right a day that was paid wrongly in an earlier week, in this week's file. [Payroll]({{ site.baseurl }}/docs/app/payroll/#pay-corrections)
+- **Imported closure days:** three cases where correct closure bookings held up the pay file are fixed. [Payroll]({{ site.baseurl }}/docs/app/payroll/)
+- **Make a closure day unpaid:** staff can keep that leave for another time. Off until an admin turns it on. [Staff App]({{ site.baseurl }}/docs/app/staff-app/#make-a-closure-day-unpaid) · [Settings]({{ site.baseurl }}/docs/app/settings/#closures-and-public-holidays)
+- **A day off for a public holiday:** when one falls on a day you never open, give another day. Leave over it costs nothing for that day. [Settings]({{ site.baseurl }}/docs/app/settings/#closures-and-public-holidays)
+- **How people report sick:** a rule can ask staff to ring, say why, and hand in a doctor's cert before the day is paid. Off until an admin sets it up. [Settings]({{ site.baseurl }}/docs/app/settings/#how-people-report-sick) · [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#sick-reports)
+- **Hourly staff, only earned leave:** a setting stops a full year's leave being given up front. The week that spans New Year is also now credited correctly. Off until an admin turns it on. [Hours staff]({{ site.baseurl }}/docs/app/hours-staff/#if-only-earned-leave-can-be-booked)
+- **Cancelling imported leave across New Year** now gives the right days back to each year. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/)
 - **Services on their own line:** a room that runs more than one service, such as full day care and ECCE, now shows a line for each on **By Room**, with one cover check for the whole room. An admin can turn it off. [Roster]({{ site.baseurl }}/docs/app/roster/#rooms-with-more-than-one-service)
 - **Swipes on a person's page, for admins:** each day's front door, check-in and check-out, with lates, gaps and missing swipes, and how each was worked out. Mark people who don't have to swipe. [Employees]({{ site.baseurl }}/docs/app/employees/#swipes-tab-ins-outs-gaps-and-lates)
 - **My swipes, for staff:** see your own ins and outs in the staff app, and spot a missing one the same day. [Staff App]({{ site.baseurl }}/docs/app/staff-app/#my-swipes)

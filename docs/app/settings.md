@@ -16,7 +16,7 @@ Type in the search box at the top to find a setting by the task, or by a room's 
 |---|---|
 | **Leave** | Leave Setup, Leave Types, Country Rules, Wallchart |
 | **Pay** | Pay Rules |
-| **Rota and rooms** | Rooms, Operating Hours, Scheduler, Staffing Rules, Programs (only when you have more than one), Attendance |
+| **Rota and rooms** | Rooms, Operating Hours, Closures & Public Holidays, Scheduler, Staffing Rules, Programs (only when you have more than one), Attendance |
 | **Staff and messages** | Credentials, Messaging, Support tickets (managers and admins), Security, Org Notifications |
 | **How Timebreez looks** | Vocabulary, Navigation, Features, Simple Mode |
 | **My settings** | My Notifications, Calendar |
@@ -58,6 +58,8 @@ A rule shown as "Not decided yet" stops any booking that needs it until you set 
 
 Each rule is your organisation's own, so two organisations can answer differently.
 
+Inside **Leave earned from hours worked**, an admin can also tick **Only leave they have earned can be booked**. See [Hours staff]({{ site.baseurl }}/docs/app/hours-staff/#if-only-earned-leave-can-be-booked).
+
 There is no built-in rate for leave earned from hours. Until you set it, people on the **Hours staff** page earn nothing and recording their hours is refused.
 
 **Example.** Your full-time day is 495 minutes and half days round up. A half day costs 248 minutes, so two half days cost 496 minutes: one minute more than a full day. The booking's calculation shows that minute and why.
@@ -67,6 +69,20 @@ There is no built-in rate for leave earned from hours. Until you set it, people 
 ### Templates
 
 **Choose a template** for your kind of business and press **Apply template**. It only fills rules you have not decided yet. Anything you already set is kept.
+
+### How people report sick
+
+Off until an admin sets it up. Until then, staff report sick with one tap and sick pay doesn't wait for a cert. Press **Set this up**, tick **Use this rule**, then choose:
+
+| Choice | What it does |
+|---|---|
+| **They must ring, not only message** | Staff are told who to ring, with the number if you give one |
+| **A voice note is fine instead of typing** | They can send a voice note. You set the shortest length, and the fewest words if they type |
+| **Days to keep what they said, then delete it** | What they said is deleted after this many days |
+| **Unpaid until a doctor's cert covers the day** | A sick day isn't paid until a manager records a cert for it, even if it comes late |
+| **Ask for a cert once they are off for a few days** | You choose the day it is needed from |
+
+**What this does** puts your choices in plain words. Set **Starts on**, say why, and press **Save the rule**. Check the wording with your HR adviser first. How many days are paid is set under [Sick pay](#sick-pay). Managers follow up on [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#sick-reports).
 
 ## Pay Rules
 
@@ -159,11 +175,46 @@ Public holidays, one-off closures and days with altered hours. Press **Add Date*
 
 Each date can have one special date. If you add a date that already has one, you are told, for example, "2 January 2027 already has a special date. Remove it from the list first, or pick another date." Only managers and admins can add them.
 
+## Closures & Public Holidays {#closures-and-public-holidays}
+
+A calendar of the year's centre closures and public holidays. **Enter a shutdown** adds a closure.
+
+**A day off for a public holiday.** Some public holidays fall on a day you never open. Press **Set a day off** beside the holiday, pick the day and press **Save day off**. The centre closes that day and it counts as a public holiday, so leave booked over it costs nothing for that day. Pay for the holiday stays on its own date. If people already have leave booked or shifts that day, the page says how many. Leave already booked keeps its charge, so check it in [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/).
+
+**Example.** St Stephen's Day is Saturday 26 December and you close at weekends. You give Monday 28 December as the day off.
+
+**Let staff make a closure day unpaid.** Off until an admin turns it on. Choose the leave type closure days are booked as, and the unpaid type a switched day becomes, then press **Turn on for staff**. Staff can then [make a closure day unpaid]({{ site.baseurl }}/docs/app/staff-app/#make-a-closure-day-unpaid) and get the leave back. If you turn it off, days already switched stay as they are.
+
 ## Scheduler
 
 ### Close week
 
 **Close the week automatically when the new week starts.** Off unless an admin turns it on. When on, at midnight on Monday last week's roster closes itself if nobody closed it, and payroll sees **Closed automatically**. A week someone reopened stays open until a person closes it. Set the time zone for "midnight on Monday" in the box below it (Europe/Dublin unless you change it), then press **Save**. Only admins can change it. See [Close the week]({{ site.baseurl }}/docs/app/roster/#close-the-week).
+
+### Staff check their hours before payroll
+
+Tick **Tell staff their hours when a manager closes the week** to send each person their own hours on Telegram when the week is closed. Off until an admin turns it on.
+
+- **Reply by, the week after:** the last day to say something is wrong. Choose a day before you run payroll.
+- **If something is wrong, contact:** the person named in the message.
+
+Press **Save hours check**. See [Tell staff their hours]({{ site.baseurl }}/docs/app/roster/#tell-staff-their-hours-when-the-week-closes).
+
+### Roles and duties
+
+Write down what each role does, so someone new can follow it. People see the duties for the roles they hold. A role doesn't change what anyone can open in Timebreez.
+
+1. Press **Add opener**, or **Add another role** for anything else.
+2. Choose who holds it: one person each day, the people you name, or everyone on a shift in a room.
+3. Write the duties, one per line. For a role held by one person each day, there is also a list **To do the working day before**.
+4. For a daily role, tick **Send a Telegram message the working day before** and set the time. Managers on Telegram are told if nobody is chosen, or if the person can't be reached.
+5. Press **Save role**.
+
+For a daily role, you then choose the person [above the roster]({{ site.baseurl }}/docs/app/roster/#who-opens-each-day). A role can also be part of another, for example Training as part of Room leader.
+
+### Staff hours colours
+
+The colours of the **Staff Availability** cards on the roster: **Full hours**, **Short of hours** and **Over hours**. They start as green, orange and red. Press **Save Changes** after changing them.
 
 ### Roster notice
 

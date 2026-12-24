@@ -12,30 +12,43 @@ permalink: /docs/app/attendance/
 
 ## What it does
 
-It shows who clocked in and out, from badge readers and from clock-ins entered by hand. If your organisation has switched on **Show who's actually in**, it also has a **Today at the door** tab for the morning.
+It shows who clocked in and out, from badge readers and from clock-ins entered by hand. If your organisation has switched on **Show who's actually in**, it also has an **Ins and outs** tab for the day.
+
+Only admins can look back at other people's past swipes, arrival times and lates. Managers see who is in today. Staff see [their own]({{ site.baseurl }}/docs/app/staff-app/#my-swipes).
 
 Nothing on this page changes the rota or pay. It only shows what was recorded.
 
-## Today at the door
+## Ins and outs {#today-at-the-door}
 
-This tab is there only when an admin has ticked **Show who's actually in** on [Paxton Setup]({{ site.baseurl }}/docs/app/paxton-discovery/). It lists everyone rostered today, once each, in four groups:
+This tab used to be called **Today at the door**. It is there only when an admin has ticked **Show who's actually in** on [Paxton Setup]({{ site.baseurl }}/docs/app/paxton-discovery/). It lists each person once, with when they came into the building and then every check-in and check-out.
 
-| Group | What the line says |
+- A time with a door's name means they are in the building. It never counts as a check-in.
+- **In** and **Out** mean they checked in and out at the staff reader.
+- **No door swipe** and **No check-out** mean that swipe is missing.
+
+People are in groups, the ones to look at first:
+
+| Group | Who is in it |
 |---|---|
-| **Waiting for** | "due 08:00", or "not in · 12 min late". The latest are at the top. |
-| **On site, not clocked in** | "on site 07:52, not clocked in": they came through a door but haven't clocked in. |
-| **Clocked in** | "in 07:58" |
-| **Gone home** | "gone 16:05" |
+| **Needs checking** | Their shift has started and they haven't checked in, or they never checked out |
+| **In the building, not checked in** | They came through a door but haven't checked in |
+| **Checked in** | At work now |
+| **Out for now** | Checked out and due back |
+| **Not due yet** | Their shift hasn't started |
+| **Checked out** | Finished, or left the building |
+| **No swipe record** | Nothing to judge by. The line says why, for example "Not matched to a card yet." |
+| **Doesn't have to check in** | An admin has marked them as not having to swipe |
+| **On leave** | Off that day |
 
-Each line also shows the shift times and the room. A door swipe only means the person is on site. It never counts as a clock-in. The board updates every minute.
+Each line also shows the shift times and the room. Press a name to open that person's page. Only admins see how late someone was. Today's page updates every minute.
 
-If the door system hasn't been heard from in the last 15 minutes, a yellow banner says the door data may be out of date. Clock-ins entered by hand still show. Check **Connector Status** on Paxton Setup.
+**Earlier days** are for admins only. Use the arrows or the date at the top. Managers see today.
 
-"Nobody is rostered today" means there is no rota for today, so there is nobody to wait for.
+If the door system has gone quiet, a banner says **Door data out of date**. Times a manager recorded still show. If your building doors aren't set up, the page shows check-ins only, with a link to **Set up doors**.
 
 ### Someone came in but the door has no swipe
 
-A line can say **No front-door swipe**: the person clocked in upstairs but nothing came through the front door. The upstairs clock-in still decides whether they are in and how late they were. It is only there so you can check.
+A line can say **No door swipe**: the person clocked in upstairs but nothing came through the front door. The upstairs clock-in still decides whether they are in and how late they were. It is only there so you can check.
 
 Press **Record arrival** on their line to put in the time they arrived. Pick a reason under **Why is the swipe missing?**, then press **Save arrival**. If you pick **Something else**, add a short note. This is recorded once, with your name and the time you saved it. If a real swipe turns up later, the real swipe counts.
 
@@ -44,6 +57,17 @@ Press **Record arrival** on their line to put in the time they arrived. Pick a r
 When someone had no card to swipe out, their day ends at the rota finish. The card **Finishes taken from the rota** lists them with **To confirm**. Change the time for anyone who left at a different time, then press **Confirm … at rota end** to confirm the rest in one go.
 
 On a night shift that runs past midnight, a time you type is put on whichever day lands nearest the shift. For example, an 08:00 finish on a 20:00 to 08:00 shift counts as 08:00 the next morning, not the morning before. This also applies to **Record arrival**.
+
+### Someone steps out or finishes early
+
+For someone who is checked in today, press **Record departure** on their line.
+
+1. Choose **Coming back this shift** or **Finishing early**.
+2. Put in the time they left and the reason. If they are coming back, add the time you expect them. If they booked part of the day off, you can link that leave.
+3. Press **Save departure** or **Save early finish**.
+4. When they are back, press **Record return**, put in the actual time and press **Save return**.
+
+Room cover doesn't count them from when they left until they are back. If the shift ends with no return recorded, the line says "Shift ended. Check when they returned."
 
 ### A reminder to swipe at the front door
 
@@ -99,7 +123,7 @@ Nothing on this page changes pay or messages staff.
 
 ## Log
 
-The **Log** tab lists every clock-in and clock-out, newest first. Each line shows the time, **IN** or **OUT**, the person, where it happened, and where it came from: Paxton Net2, NFC Badge, Manual Entry, CSV Import, TeachKloud or API.
+The **Log** tab is for admins only. It lists every clock-in and clock-out, newest first. Each line shows the time, **IN** or **OUT**, the person, where it happened, and where it came from: Paxton Net2, NFC Badge, Manual Entry, CSV Import, TeachKloud or API.
 
 - **Date Range** picks **Today** or **This Week**.
 - **Filter by Employee** shows one person, or **All Staff**.
