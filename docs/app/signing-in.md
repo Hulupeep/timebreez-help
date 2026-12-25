@@ -64,7 +64,18 @@ Childcare centres can put one link on their own website: `timebreez.com/sign-in`
 
 ## Starting a new organisation
 
-Signing up a new organisation is paused for now: the sign-up page says so. Invitations from your manager still work as before.
+If you run a business and it isn't on Timebreez yet, you can start it yourself. **Joining a team? Don't do this.** Open the link in your invitation, or ask your manager for one.
+
+1. Open `timebreez.com/signup`. Press **Continue with Google**, or type your work email, press **Email me a sign-in code** and type the code from the email.
+2. On **Start your business**, fill in **Your name**, **Business name** and **Where it is**.
+3. Choose your **Sector**, for example a nursing home, a pharmacy, childcare, a restaurant or a shop. If none fits, choose **Something else**. The page lists what is **Ready from the first day**, how leave starts, and what Timebreez does not do for that sector.
+4. Press **Start my business**. You become its first admin. You can change all of this later in [Settings]({{ site.baseurl }}/docs/app/settings/).
+
+If leave rules for your country aren't in Timebreez yet, the page says so. You can still start, but staff leave can't be worked out there.
+
+One login starts one business. If your email already has a workplace, a staff record or an invitation, the page says so and doesn't make another. Press **Go to my workplace**, or **Use a different email**.
+
+Signing in never makes a business by itself. If you sign in and nobody has your email, press **I run a business: start it on Timebreez**.
 
 ## "You already have a staff record"
 
