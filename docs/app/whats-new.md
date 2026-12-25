@@ -10,7 +10,20 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 25 December 2026
+
+- **Working days on Request Leave:** the line now shows only the days the person works. Before, it could count weekends too, or show a number when the real one wasn't known. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#booking-leave-for-part-of-a-day)
+
 ## 24 December 2026
+
+- **Start a business on Timebreez:** sign-up is open again. Name your business, choose its sector, and its rules and staff file are ready when it opens. [Signing in]({{ site.baseurl }}/docs/app/signing-in/#starting-a-new-organisation)
+- **Your sector:** nursing homes, disability centres and pharmacies can add their own rules and staff file, and see every hour of the roster with no nurse or pharmacist on duty. Nothing changes until an admin chooses a sector. [Settings]({{ site.baseurl }}/docs/app/settings/#your-sector)
+- **Print the roster:** **Export** now has **Print or save as PDF**, with shift times you can read, day names on every page and no row cut in half. It opens your print window instead of downloading a file. [Roster]({{ site.baseurl }}/docs/app/roster/#print-or-save-the-week)
+- **Attendance checks, for admins:** one list of short rooms, missing clock-ins and past arrivals to put right, each with its action beside it. Missing clock-ins are listed only once monitoring is turned on. [Attendance]({{ site.baseurl }}/docs/app/attendance/#attendance-checks)
+- **Leave that was stuck waiting:** confirming someone's working week now works out the requests they already sent, so you can approve them. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#leave-for-someone-with-no-employment-terms)
+- **A working day that changes length:** someone with an allowance in days keeps the same number of days. [Employees]({{ site.baseurl }}/docs/app/employees/#the-list)
+- **Bookings on paper:** **Download CSV** and **Print** are now on the children's **Bookings** page. [Children]({{ site.baseurl }}/docs/app/childcare-children/#bookings)
+- **Closed days on the roster** keep saying **Closed** when you point at them or tap them. [Roster]({{ site.baseurl }}/docs/app/roster/#public-holidays-on-the-roster)
 
 - **Also off, counted once:** on a leave request, someone with two types of leave in those dates now counts as one person off, not two. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#approving-a-request)
 

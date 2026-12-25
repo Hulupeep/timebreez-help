@@ -22,6 +22,8 @@ To find someone, type their name or email in **Find a person** at the top. Press
 
 Open a person's card to see their **Employment Terms**: status, hours per week, and their working pattern. Choose the **Allowance unit** (days, hours or minutes), enter the scheduled minutes for each weekday, and press **Confirm working pattern**. Leave costs are worked out from this pattern, so confirm it before approving their leave.
 
+**If their working day changes length.** For someone whose allowance is in days, the days they have left stay the same. Timebreez posts an adjustment for this year's leave, which you can see in **Balance history & adjustments**. For example, Mary Murphy has 3 days left and her day goes from 8 hours to 6. She still has 3 days. This happens when you change her current terms. If you use **Add New Term** instead, check her balance yourself.
+
 ### Fixing a wrong employment status
 
 If the status on someone's current terms is wrong (for example a part-time person shows as Full-Time), an admin presses **Change** beside **Status**. Pick the right **Employment status**, say **Why was it wrong?** (for example "Contracted 25 hours a week"), and press **Save status**. The card then shows who corrected it, when, and why. The working week and allowance stay as they are.

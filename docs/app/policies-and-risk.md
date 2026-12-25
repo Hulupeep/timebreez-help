@@ -8,7 +8,7 @@ permalink: /docs/app/policies-and-risk/
 
 # Policies and risk assessments
 
-**Who uses it:** managers and admins publish and ask. Every member of staff signs. Open **Policies** or **Risk assessments** in the childcare menu, under Safety.
+**Who uses it:** managers and admins publish and ask. Every member of staff signs. Open **Policies** or **Risk assessments** in the childcare menu, under Safety. Nursing homes, disability centres and pharmacies have them in their own [sector]({{ site.baseurl }}/docs/app/settings/#your-sector) section of the menu.
 
 ## What it does
 

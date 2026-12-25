@@ -37,6 +37,7 @@ More on this screen:
 
 1. **By child**: set the weekly days and times.
 2. **Room month**: see the whole room, change one day or every Friday, and download the month.
+3. **Download CSV** or **Print** gives you the whole list: each child's days, hours, start and last day. Children with no booking come first. Who pays is included only if you are allowed to see it.
 
 *Example:* Ben drops Fridays from January: change every Friday from 8 January.
 

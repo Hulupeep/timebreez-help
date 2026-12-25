@@ -1005,3 +1005,108 @@
   - rooms
   articlePath: /attendance/#someone-steps-out-or-finishes-early
   updatedAt: '2026-12-24'
+- id: print-roster
+  title: Print the roster or save it as a PDF
+  phrases:
+  - print the roster
+  - print the rota
+  - save roster as pdf
+  - roster pdf
+  - export the roster
+  roles:
+  - admin
+  - manager
+  access: A manager or admin, on a computer.
+  steps:
+  - Open the roster and pick the week. Choose the view you want on paper.
+  - Press **Export**, then **Print or save as PDF**.
+  - In your browser's print window, pick a printer, or choose to save it as a PDF.
+  note: Only the week and the grid are printed. Menus, warnings and buttons are left off.
+  appPath: /scheduler
+  articlePath: /roster/#print-or-save-the-week
+  updatedAt: '2026-12-25'
+- id: start-new-business
+  title: Start a new business on Timebreez
+  phrases:
+  - sign up
+  - create an organisation
+  - start a business
+  - new organisation
+  - register my business
+  - add my nursing home
+  roles:
+  - admin
+  access: Anyone with a confirmed email that has no workplace, staff record or invitation yet.
+  steps:
+  - Open the sign-up page. Press **Continue with Google**, or type your work email and press **Email me a sign-in code**.
+  - Fill in **Your name**, **Business name** and **Where it is**.
+  - Choose your **Sector**, then read what is **Ready from the first day**.
+  - Press **Start my business**. You become its first admin.
+  note: Joining a team instead? Use the link in your invitation, or ask your manager for one.
+  appPath: /signup
+  articlePath: /signing-in/#starting-a-new-organisation
+  updatedAt: '2026-12-25'
+- id: choose-sector
+  title: Choose your sector
+  phrases:
+  - choose sector
+  - change sector
+  - nursing home rules
+  - disability centre rules
+  - pharmacy rules
+  roles:
+  - admin
+  access: Admins only.
+  steps:
+  - Open **Settings**, then **Your sector**.
+  - Pick a sector and read **What will change**.
+  - Press the button under the list to use that sector.
+  note: Words and opening hours you changed yourself are kept. No qualified person has reviewed the rules in Timebreez yet, so check them against your own advice.
+  appPath: /settings?tab=sector
+  context:
+  - role
+  articlePath: /settings/#your-sector
+  updatedAt: '2026-12-25'
+- id: check-nurse-cover
+  title: See when no nurse or pharmacist is on duty
+  phrases:
+  - no nurse on duty
+  - nurse cover
+  - pharmacist on duty
+  - who must be on duty
+  - gaps in nurse cover
+  roles:
+  - admin
+  - manager
+  access: A manager or admin in a nursing home, disability centre or pharmacy sector.
+  steps:
+  - Open **Who must be on duty** in your sector's section of the menu.
+  - Read the gaps, soonest first. Press **Check four weeks** to look further ahead.
+  - Press **Fix on the roster** beside a gap to open that week.
+  note: A nurse or pharmacist counts only when their registration is on their staff file, checked by a manager and in date. This checks the roster, not who turned up.
+  appPath: /compliance/cover
+  context:
+  - role
+  articlePath: /settings/#who-must-be-on-duty
+  updatedAt: '2026-12-25'
+- id: clear-attendance-check
+  title: Deal with a missing clock-in
+  phrases:
+  - attendance checks
+  - missing clock-in
+  - someone hasn't clocked in
+  - set expected arrival
+  - approve a swipe correction
+  roles:
+  - admin
+  access: Admins only. Missing clock-ins are listed only when monitoring is on in Settings, Attendance.
+  steps:
+  - Open **Attendance**. The list **Attendance checks** is at the top.
+  - If they are here, press **Confirm present** and put in when they arrived.
+  - If they are on the way, press **Set expected arrival**. If they are off for the day, press **Record absence**.
+  note: To turn monitoring on, tick **Monitor late and missed swipes** in **Settings**, **Attendance**, and save.
+  appPath: /attendance
+  context:
+  - role
+  articlePath: /attendance/#attendance-checks
+  updatedAt: '2026-12-25'

@@ -84,7 +84,7 @@ When someone has no employment terms (or no confirmed working week) for the date
 
 **What to do, in order of preference:**
 
-1. **Best: set their employment terms.** Press **Set Mary Murphy's employment terms** in the box. It opens their Staff card. After that every leave for them is worked out exactly and the box goes away.
+1. **Best: set their employment terms.** Press **Set Mary Murphy's employment terms** in the box. It opens their Staff card. After that every leave for them is worked out exactly and the box goes away. Confirming their working week also works out requests that are already waiting, if every day can be worked out. Nothing is approved for you: check the new figure, then press **Approve**. Hours you typed yourself stay as they are.
 2. **For this request, Approve is fine.** The estimate is saved with your name and how it was worked out, so anyone can see later where the figure came from.
 3. **Only if you know their real hours differ on these days,** press the small **Change the hours** link under the card. Type the hours for each day (`7.5`, `7,5`, `7.333` or `7:30`; a blank day counts as 0). If a day can't be read, the box names that day and what you typed, keep or edit the reason, and press **Save hours**. Then approve.
 
@@ -118,6 +118,8 @@ Press **Deny** and type the reason. The person sees it with the request.
 ## Booking leave for part of a day
 
 Press **Request Leave**. For one day, the **Duration** choices are **Full day**, **Morning**, **Afternoon** and **Exact hours**. With **Exact hours**, pick a **Start time** and a **Finish time** in 15-minute steps. The form shows the working time it costs before you send it.
+
+The **Working days** line counts only the days the person works, so weekends off are not in it. When Timebreez can't give a figure, the line says why, for example **Select a leave type** or **See the note below**. It never shows a guess.
 
 Timed leave shows on the roster for just those hours, so the person is still counted for the rest of the shift, and payroll and its downloads use the same minutes. Approving it leaves the shift on the roster. Times in a planned break, or overlapping other leave, are refused with the reason.
 

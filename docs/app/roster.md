@@ -52,7 +52,7 @@ In **By Staff** and **By Room**, a public holiday or closed day is marked at the
 - its name, for example Christmas Day
 - **Closed** or **Open**, from your **Operating Hours** in **Settings**
 
-If the closure is one where staff must use leave, it also says **Staff take leave**. In **By Staff**, an empty cell on a closed day says **Closed** in place of the **+**. You can still press it to add one shift for one person, as in [Closed dates](#closed-dates).
+If the closure is one where staff must use leave, it also says **Staff take leave**. In **By Staff**, an empty cell on a closed day says **Closed** in place of the **+**. In **By Room** it says **Closed** in place of **+ Add staff**. It keeps saying so when you point at it or tap it. You can still press it to add one shift for one person, as in [Closed dates](#closed-dates).
 
 ### Closed dates
 
@@ -215,6 +215,16 @@ It is still one shift. Press either work card to change the whole shift. If the 
 - **Send to Telegram group** opens Telegram so you can pick the staff group. **Send to Slack** and **Send to Teams** post to the staff channel set up in Settings. These buttons work as soon as Share opens; you do not need to press Copy link first.
 - If your organisation set a [roster notice]({{ site.baseurl }}/docs/app/settings/#roster-notice) and the week's first shift is sooner than that, Share warns "This rota gives less than the configured N-day notice before its first shift. You can still continue." You can still share it.
 - You only see the apps an admin switched on in **Settings, Messaging**. If none is on, Share says **Choose your messaging app in Settings → Messaging**.
+
+## Print or save the week
+
+Press **Export**, then **Print or save as PDF**. Your browser's print window opens. Pick a printer, or choose **Save as PDF** there to get a file. Printing from the browser menu gives the same pages.
+
+- The paper shows the dates of the week and the grid, with the room colours and shift times. The day names repeat on every page, and nobody's row is split between two pages.
+- Menus, warnings and buttons are left off, and it prints in light colours even if you use the dark look.
+- It prints the view you have open, so switch to **By Staff** or **By Room** first.
+
+**Image (.png)** in the same menu downloads the same content as one picture, all seven days wide. **Excel (.xlsx)** downloads a spreadsheet.
 
 ## Leave by the hour in the Excel export
 

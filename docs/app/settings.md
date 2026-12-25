@@ -18,7 +18,7 @@ Type in the search box at the top to find a setting by the task, or by a room's 
 | **Pay** | Pay Rules |
 | **Rota and rooms** | Rooms, Operating Hours, Closures & Public Holidays, Scheduler, Staffing Rules, Programs (only when you have more than one), Attendance |
 | **Staff and messages** | Credentials, Messaging, Support tickets (managers and admins), Security, Org Notifications |
-| **How Timebreez looks** | Vocabulary, Navigation, Features, Simple Mode |
+| **How Timebreez looks** | Vocabulary, Navigation, Features, Your sector, Childcare, Simple Mode |
 | **My settings** | My Notifications, Calendar |
 
 Managers and admins see every group. Staff see only **My settings**. Rooms is named the way your organisation calls them, for example **Rooms**.
@@ -256,6 +256,37 @@ Admins choose which parts of the app appear in the menu. **Leave Management** is
 **Children** and **Headcount** also need the childcare module on (see [Childcare](#childcare)).
 
 Live floor and Insights are on for every organisation until an admin switches them off. Switching a feature off removes it from the menu, and its screens say "This screen is switched off for your organisation". Nothing is deleted. Switch it back on here and everything is as it was.
+
+## Your sector
+
+A sector adds the rules, staff file and words for your kind of business. Until an admin chooses one, nothing changes. A business that [started itself]({{ site.baseurl }}/docs/app/signing-in/#starting-a-new-organisation) chose one then.
+
+1. Open **Settings**, then **Your sector**. Pick one from the list.
+2. Read **What will change**.
+3. Press the button that starts with **Use**, for example **Use Nursing home**.
+
+Your own words and opening hours are kept if you ever changed them. Documents already on staff files are kept too. Only an admin can change the sector.
+
+| Sector (Ireland) | What it adds |
+|---|---|
+| **Nursing home** | A check for a registered nurse on duty day and night, the nursing home staff file, policies and risk assessments |
+| **Disability centre** | A check for someone on duty day and night, the disability centre staff file, policies and risk assessments. A nurse check is there too, off until you turn it on |
+| **Pharmacy** | A check for a registered pharmacist whenever you are open, the pharmacy staff file, policies and risk assessments |
+
+The other sectors, such as hotel, restaurant, café and shop, set words, opening days and usual shift times only. The three in the table also get their own section in the menu for managers and admins.
+
+The rules are taken from the published law. No qualified person has reviewed them in Timebreez yet, and the page says so. Check them against your own advice.
+
+### Who must be on duty
+
+Managers and admins open **Who must be on duty** in the sector's menu section. It checks the roster for the next two weeks, hour by hour, across the whole building. **Check four weeks** looks further ahead.
+
+- Each gap is listed, soonest first, for example "Mon 4 Jan, 20:00 to midnight. No registered nurse on the roster." Press **Fix on the roster** to open that week.
+- People on leave, off sick or on call don't count.
+- A nurse or pharmacist counts only when their registration is on their [staff file]({{ site.baseurl }}/docs/app/childcare-checks/#staff-files), checked by a manager and in date. If nobody has one yet, the page says **Needs a registration** and links to **Open staff files**.
+- An admin can press **Turn this rule off** and give a reason. The name, date and reason are kept.
+
+This is the plan, not proof of who turned up. For that, use [Attendance]({{ site.baseurl }}/docs/app/attendance/).
 
 ## Childcare
 

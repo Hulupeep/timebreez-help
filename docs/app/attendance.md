@@ -101,6 +101,26 @@ An admin, or a manager allowed to, sets these in **Settings**, **Attendance**, u
 
 You can choose, for example, a grace before an arrival counts as late, when a reminder goes and when it is escalated, and whether a no-card finish takes the **Rostered finish** or a finish time you enter. A **Worked example** shows what your figures would do. Saving these rules never deducts pay or sends a reminder by itself. With no policy saved, monitoring is off.
 
+## Attendance checks
+
+**Attendance checks** is a list at the top of **Attendance**, for admins only. Admins can also open it from the **Attendance checks** link on the roster. It puts what needs an answer first, and refreshes every minute.
+
+| What you see | What to do |
+|---|---|
+| **Coverage risk** | A room has fewer staff than it needs, or the number it needs is not known. Press **Check room coverage** to open that room on the roster. |
+| **Missing clock-in · no reply** | Someone rostered now has no clock-in. Press **Confirm present**, **Record absence** or **Set expected arrival**. |
+| **Historical correction** | Someone has asked for a past arrival to be put right. Press **Review correction**, give a reason, then **Approve correction** or **Refuse correction**. |
+
+- **Confirm present** asks for the time they arrived and why there is no swipe, the same as **Record arrival**.
+- **Record absence** is for the full day. Choose **Sick** or **Emergency**.
+- **Set expected arrival** takes the person off the list until that time. It doesn't count as a clock-in.
+
+*Example:* Mary Murphy was due at 08:00 and rings to say 08:40. Press **Set expected arrival** and enter 08:40. If there is still no clock-in at 08:40, she is back on the list.
+
+Missing clock-ins are listed only when **Monitor late and missed swipes** is on in **Settings**, **Attendance**. It is off until someone allowed to change these rules turns it on.
+
+**On the way, not live yet:** a private message that asks the person "Are you here?" and lets them answer, for example that they forgot to swipe or are running late. Until it is switched on, check with the person yourself.
+
 ## Lates: review them with management
 
 **Lates** is for admins only. Managers and staff do not see it in the menu, and opening the link shows them a message instead. It appears in the menu under the same condition as **Who's in**. The number beside it is how many people are over the limit.
