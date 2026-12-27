@@ -1110,3 +1110,46 @@
   - role
   articlePath: /attendance/#attendance-checks
   updatedAt: '2026-12-25'
+- id: download-issued-bills
+  title: Download or print the list of bills
+  phrases:
+  - download bills
+  - print the bills list
+  - export unpaid bills
+  - list of unpaid bills
+  - who still owes us
+  roles:
+  - admin
+  - manager
+  access: A manager or admin who can open Billing, when the childcare module is on.
+  steps:
+  - Open **Billing** and stay on **Bills**.
+  - Go to **Issued bills**. For only the bills still owed, tick **Unpaid only**.
+  - Press **Download CSV** for a file, or **Print** for paper.
+  note: You get the list on screen, with each bill's number, payer, total and unpaid amount.
+  appPath: /children/billing
+  context:
+  - role
+  articlePath: /childcare-every-week/#billing
+  updatedAt: '2026-12-27'
+- id: download-consents-list
+  title: Download or print the list of consents
+  phrases:
+  - download consents
+  - print consents
+  - consent register
+  - who has not signed consents
+  - export parent consents
+  roles:
+  - admin
+  - manager
+  access: A manager or admin, when the childcare module is on.
+  steps:
+  - Open **Enrolment consents** and go to **Who has answered**.
+  - Press **Download CSV** for a file, or **Print** for paper.
+  note: The buttons show once consents have been sent. The list shows the answers and who still has to sign, with overdue ones first.
+  appPath: /children/consents
+  context:
+  - role
+  articlePath: /childcare-parents/#consents
+  updatedAt: '2026-12-27'
