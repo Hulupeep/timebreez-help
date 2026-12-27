@@ -10,6 +10,11 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 26 December 2026
+
+- **Four more childcare lists on paper:** **Download CSV** and **Print** are now on issued bills, funding forms, enrolment consents and family conversations. You get the list you see on screen. [Bills and funding forms]({{ site.baseurl }}/docs/app/childcare-every-week/#billing) · [Consents and conversations]({{ site.baseurl }}/docs/app/childcare-parents/#consents)
+- **Parents changing a consent answer:** the form no longer closes by itself when a parent changes an answer straight after signing. [Parent app]({{ site.baseurl }}/docs/app/parent-app/#sign-a-form-or-answer-consents)
+
 ## 25 December 2026
 
 - **Working days on Request Leave:** the line now shows only the days the person works. Before, it could count weekends too, or show a number when the real one wasn't known. [Leave Requests]({{ site.baseurl }}/docs/app/leave-requests/#booking-leave-for-part-of-a-day)

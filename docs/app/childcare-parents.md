@@ -23,6 +23,8 @@ These screens are in the **Childcare** section of the menu. They show when the c
 
 *Example:* Snow day: one message to all parents at 07:00. One mum replies "thanks" and it sits in her thread.
 
+**Download CSV** or **Print**, above **Conversations**, gives you the list for the room you have picked: child, room, who gets it, the last message and when, and how many new replies. It has the last message only, not the whole conversation. The buttons are hidden while you search.
+
 On the **Parents** tab:
 
 - each signed-in parent's row says whether they have the app on their phone. A parent without it gets at most two reminder emails, a day and three days after first signing in, where your centre emails parents;
@@ -60,5 +62,6 @@ On the **Parents** tab:
 1. Send the consents to a child's parents.
 2. They answer and sign on their phone.
 3. The page shows who has not answered. Send a reminder.
+4. **Download CSV** or **Print** gives you the list: each child, whether it is signed, waiting or overdue, the answers, and who still has to sign. Overdue ones come first.
 
 *Example:* New family: send the enrolment consents. The parent answers Yes or No to photos, outings and sun cream that evening.

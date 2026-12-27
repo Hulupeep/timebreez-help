@@ -28,6 +28,7 @@ More on this screen:
 
 - **Extras**: what is waiting for the next bill. Start or stop a weekly extra from a date, or add a one-off line (extra charge, discount, fee waiver, deposit) with a reason.
 - On **Bills**, tick several unpaid bills and record one payment date, method and reference for them all.
+- Under **Issued bills**, **Download CSV** or **Print** gives you the list on screen: number, payer, total and what is unpaid. Tick **Unpaid only** first to get just the bills still owed.
 - On **Payments**, **Add balance brought forward** for a family that owed money or was in credit before Timebreez. A correction needs a reason.
 - A bill says when temporary funded hours were used that week.
 - A one-off line (for example a deposit before a child's first week) reaches the bill even when the child has no booking that week.
@@ -46,6 +47,8 @@ More on this screen:
 Your centre needs the Irish rule pack that includes the schemes. Schemes are typed in per child.
 
 On a child's scheme you can **Pause for a holiday or absence**, set temporary weekly hours for a date range, or record timed sessions. A paused week counts like a closed week: never below. A week counts as paused only when the pause covers a weekday; a pause on a Sunday alone does not skip the week. A pause that has not started yet shows as "Pause booked from" its date. To give a pause with no return date its return date, use the resume box under it. If a pause is refused, the message says what is in the way. NCS weeks from your previous system can be carried in, and the import report shows each child's funding line.
+
+Under **Forms for parents to sign**, **Download CSV** or **Print** gives you the list of forms: each child, the form, whether it is signed, waiting or overdue, and who still has to sign. The buttons show once a form has been sent.
 
 ## Occupancy
 
