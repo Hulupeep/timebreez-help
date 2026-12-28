@@ -10,6 +10,10 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 28 December 2026
+
+- **Week to Month on a Sunday:** if the week runs into a new month, changing the leave wall from **Week** to **Month** on its Sunday now opens the month you are in. Before, it opened last month. [Wallchart]({{ site.baseurl }}/docs/app/wallchart/#month-2-weeks-or-week)
+
 ## 26 December 2026
 
 - **Four more childcare lists on paper:** **Download CSV** and **Print** are now on issued bills, funding forms, enrolment consents and family conversations. You get the list you see on screen. [Bills and funding forms]({{ site.baseurl }}/docs/app/childcare-every-week/#billing) · [Consents and conversations]({{ site.baseurl }}/docs/app/childcare-parents/#consents)
