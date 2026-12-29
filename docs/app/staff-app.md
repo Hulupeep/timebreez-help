@@ -74,6 +74,8 @@ Leave types that don't come out of an allowance (for example Sick Leave or Unpai
 
 Once next year is open, a line under the card shows next year's balance, for example "2027: 20 days left (carry-over added at year end)". Leave you book in next year comes off that, not this year's balance. You can cancel a pending request with **Cancel Request**: it says **Request cancelled**, and you can book the same dates again straight away. Its hours come off "awaiting approval" on the card straight away. Cancelling leave that is already approved puts the time back on your balance: "Approved leave cancelled — balance credited back". If a cancel is refused, for example on a closure day only a manager can cancel, the page shows the reason.
 
+Each request in your list has a coloured badge: amber **Pending** while it waits for a decision, green **Approved**, red **Denied** with the reason if one was given, and grey **Cancelled**.
+
 Prefer your phone's chat app? [Link Telegram]({{ site.baseurl }}/docs/app/my-settings/) and send `/off` with a date.
 
 ### Make a closure day unpaid
