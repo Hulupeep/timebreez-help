@@ -26,6 +26,14 @@ Under **Add someone who earns leave from hours**, choose the **Person**, the **L
 
 Without weekly hours, the cap in the rule is not checked for that person, and the working says so. To change someone, add them again with the new dates. Every change is kept with who made it and why.
 
+### Someone new, with no leave year yet
+
+A person you have just added has no leave year until they start here. When you choose them, the form says so, for example "Mary Murphy has no leave year yet. Saving this opens their first one, Fri 1 Jan 2027 to Fri 31 Dec 2027."
+
+Type **Leave already earned this leave year (hours)**, or 0 if there is none. Check **Balance now** and **Balance after**, then press **Start earning from hours**. That opens the leave year and starts them in one step.
+
+**Example.** Mary Murphy joins in December and is given the usual 160 hours when she is added. She takes one 8-hour day before Christmas, and starts here from Monday 4 January at 0 hours. The 160 hours come off. Her December day shows as **Kept in another leave year**, and her 2027 balance starts at 0.
+
 ### If only earned leave can be booked
 
 An admin can tick **Only leave they have earned can be booked** in the hours rule in [Settings]({{ site.baseurl }}/docs/app/settings/#leave-calculation-rules). It is off until then. With it on, hourly staff start each leave year at 0 and build up leave as they work. A full year's allowance can't be given to them up front.
@@ -59,6 +67,12 @@ After each week, the page shows what was credited now and the total earned this 
 **Example.** The rule is 8% of hours worked. Tom Byrne works 20 hours in the week of 2 March. 8% of 20 hours is 1.6 hours, so 96 minutes are credited to his Annual Leave.
 
 ## Common questions
+
+**The form says the person "has a leave year … that is not confirmed yet".**
+Someone has drafted that year but not confirmed it, so this page won't write over it. Confirm it on [Open next leave year]({{ site.baseurl }}/docs/app/leave-years/), or in the [Timetastic import]({{ site.baseurl }}/docs/app/timetastic-import/) if it came from there.
+
+**The form says the person "has no leave year open".**
+They have had a leave year before, but not one for the date you chose. Open it on [Open next leave year]({{ site.baseurl }}/docs/app/leave-years/) first.
 
 **Why was nothing credited?**
 Either the rule is not set yet, or the cap was reached. The working says which.
