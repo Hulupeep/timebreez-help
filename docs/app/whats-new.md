@@ -10,6 +10,10 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 29 December 2026
+
+- **Cancelled leave in the staff app:** a request you cancelled now has a grey **Cancelled** badge. Before, it was amber, so it looked as if it was still waiting for a decision. [Staff app]({{ site.baseurl }}/docs/app/staff-app/#leave)
+
 ## 28 December 2026
 
 - **Week to Month on a Sunday:** if the week runs into a new month, changing the leave wall from **Week** to **Month** on its Sunday now opens the month you are in. Before, it opened last month. [Wallchart]({{ site.baseurl }}/docs/app/wallchart/#month-2-weeks-or-week)
