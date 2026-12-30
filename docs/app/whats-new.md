@@ -12,6 +12,7 @@ Changes to the app that you will notice, newest first.
 
 ## 29 December 2026
 
+- **New hourly staff with leave already booked:** when you start someone new on hours, leave approved in December for January now comes out of January's leave year. Before, it stayed in December's year, so their new balance was too high. [Hours staff]({{ site.baseurl }}/docs/app/hours-staff/#someone-new-with-no-leave-year-yet)
 - **New hourly staff:** starting someone new on hours now opens their first leave year for them. Before, the form sent you to a page they weren't on. [Hours staff]({{ site.baseurl }}/docs/app/hours-staff/#someone-new-with-no-leave-year-yet)
 - **Cancelled leave in the staff app:** a request you cancelled now has a grey **Cancelled** badge. Before, it was amber, so it looked as if it was still waiting for a decision. [Staff app]({{ site.baseurl }}/docs/app/staff-app/#leave)
 
