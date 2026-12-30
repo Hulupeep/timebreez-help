@@ -34,6 +34,10 @@ Type **Leave already earned this leave year (hours)**, or 0 if there is none. Ch
 
 **Example.** Mary Murphy joins in December and is given the usual 160 hours when she is added. She takes one 8-hour day before Christmas, and starts here from Monday 4 January at 0 hours. The 160 hours come off. Her December day shows as **Kept in another leave year**, and her 2027 balance starts at 0.
 
+**Leave already approved for the new year.** Each booking counts in the leave year its days fall in, not the year it was approved. A booking that runs across the year end is shared between the two years. **Balance after** already includes this, so check it before you save.
+
+**Example.** Tom Byrne has no leave year yet. In December, his manager approves two 8-hour days for 4 and 5 February. An admin starts him here from Monday 4 January at 0 hours. **Balance after** says -16 hours, because those two days come out of 2027. The leave he earns from then on pays that back first. If the February days are cancelled later, the 16 hours go back to 2027.
+
 ### If only earned leave can be booked
 
 An admin can tick **Only leave they have earned can be booked** in the hours rule in [Settings]({{ site.baseurl }}/docs/app/settings/#leave-calculation-rules). It is off until then. With it on, hourly staff start each leave year at 0 and build up leave as they work. A full year's allowance can't be given to them up front.
