@@ -177,12 +177,13 @@ Only someone who can see pay can send the hours. Salaried staff are not sent a m
 
 It copies an earlier week's shifts onto the same days of the week you are filling, and then lists everything it did not copy and why.
 
-**Which week it copies.** It starts on the last full week, so after a Christmas closure it skips the closed week and any half week. The box names the week and how many shifts it has before you copy anything. A full week is one where no day you normally open was closed, and no day you normally roster was left empty. If none of the last 12 weeks was full, it starts on the most recent week with shifts and says what is missing.
+**Which week it copies.** It starts on the last full week, so after a Christmas closure it skips the closed week and any half week. The box names the week and how many shifts it has before you copy anything. A full week is one where no day you normally open was closed, and no day you normally roster was left empty. A week that has already been worked counts too, whether people clocked in, finished or didn't turn up. If none of the last 12 weeks was full, it starts on the most recent week with shifts and says what is missing.
 
 **To copy a different week,** open **Copy from** and choose one of the last 12 weeks. For an older week choose **Pick a date** and enter any day in it. The whole week, Monday to Sunday, is copied.
 
 What it copies and leaves out:
 
+- **Shifts already worked,** or that someone missed, are copied as ordinary new shifts. Nothing from the day itself, such as clock-in times, comes with them.
 - **Leave in the week you copy:** a shift that was cancelled because the person was on leave then is copied back, if they are not on leave in the week you are filling.
 - **Leave in the week you are filling:** a person on approved leave does not get that shift. The list names them.
 - **Closed days:** days you are closed this week, and public holidays, are left empty. The list says which days. If you open on public holidays, turn on **We open on public holidays** in **Settings, Operating Hours**. To open on one holiday only, add it there as altered hours.
