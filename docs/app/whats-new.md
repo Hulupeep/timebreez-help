@@ -10,6 +10,10 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 30 December 2026
+
+- **Fill from a week already worked:** **Fill from Last Full Week** now offers a week whose shifts have been worked. Before, that week could be greyed out as if it were empty, and the box started on an older one. [Roster]({{ site.baseurl }}/docs/app/roster/#fill-from-last-week)
+
 ## 29 December 2026
 
 - **New hourly staff with leave already booked:** when you start someone new on hours, leave approved in December for January now comes out of January's leave year. Before, it stayed in December's year, so their new balance was too high. [Hours staff]({{ site.baseurl }}/docs/app/hours-staff/#someone-new-with-no-leave-year-yet)
