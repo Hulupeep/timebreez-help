@@ -32,6 +32,14 @@ Managers press **Add TOIL** (one person) or use the **Bulk Add** tab (several pe
 
 **Date Earned** starts at today. Change it to the day the extra hours were worked; the TOIL is recorded on that day.
 
+### The month's report
+
+Managers can open the **Report** tab to see everyone's TOIL for the current calendar month: **Earned**, **Used**, **Expired**, **Balance** and **Expiring**. **Export CSV** downloads the same list.
+
+- It goes by the day the TOIL was **added to Timebreez**, not the **Date Earned**.
+- Every figure, **Balance** included, counts only TOIL added this month. It is not the person's full balance.
+- TOIL added on the last day of the month is not counted yet, so check that day by hand.
+
 ## Common Questions
 
 ### How is TOIL calculated?
