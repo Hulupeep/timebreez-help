@@ -10,6 +10,10 @@ permalink: /docs/app/whats-new/
 
 Changes to the app that you will notice, newest first.
 
+## 1 January 2027
+
+- **TOIL report in summer time:** from late March to late October, the month's report also counted TOIL added on the last day of the month before. It now starts on the 1st all year. [Time in Lieu]({{ site.baseurl }}/docs/app/toil/#the-months-report)
+
 ## 30 December 2026
 
 - **Fill from a week already worked:** **Fill from Last Full Week** now offers a week whose shifts have been worked. Before, that week could be greyed out as if it were empty, and the box started on an older one. [Roster]({{ site.baseurl }}/docs/app/roster/#fill-from-last-week)
